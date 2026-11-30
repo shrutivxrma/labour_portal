@@ -1,0 +1,507 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Labour Overview</title>
+<link rel="icon" href="data:,">
+<style>
+  :root {
+    color-scheme: light;
+    --page: #f6f6f6;
+    --surface: #ffffff;
+    --border: #e4e4e4;
+    --grid: #ececec;
+    --text: #191919;
+    --text-2: #666666;
+    --series-1: #257de0;
+    --series-2: #f47230;
+    --banner-bg: #fff6e0;
+    --banner-text: #5a4300;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:where(:not([data-theme="light"])) {
+      color-scheme: dark;
+      --page: #0f0f0f;
+      --surface: #191919;
+      --border: #2c2c2c;
+      --grid: #262626;
+      --text: #efefef;
+      --text-2: #9c9c9c;
+      --series-1: #338ced;
+      --series-2: #e76624;
+      --banner-bg: #2e2508;
+      --banner-text: #f1d78a;
+    }
+  }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --page: #0f0f0f; --surface: #191919; --border: #2c2c2c; --grid: #262626;
+    --text: #efefef; --text-2: #9c9c9c; --series-1: #338ced; --series-2: #e76624;
+    --banner-bg: #2e2508; --banner-text: #f1d78a;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--page); color: var(--text);
+    font: 14px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 24px 16px 48px; }
+  header h1 { margin: 0; font-size: 22px; font-weight: 650; }
+  header p { margin: 4px 0 0; color: var(--text-2); }
+  .banner {
+    margin: 16px 0 0; padding: 10px 14px; border-radius: 8px;
+    background: var(--banner-bg); color: var(--banner-text);
+  }
+  .filters { display: flex; gap: 8px; margin: 20px 0 16px; flex-wrap: wrap; align-items: center; }
+  .filters span { color: var(--text-2); margin-right: 4px; }
+  .chip {
+    appearance: none; border: 1px solid var(--border); background: var(--surface); color: var(--text);
+    padding: 6px 12px; border-radius: 999px; font: inherit; cursor: pointer;
+  }
+  .chip:hover { background: var(--grid); }
+  .chip[aria-pressed="true"] { border-color: var(--text); font-weight: 600; }
+  .chip:focus-visible { outline: 2px solid var(--series-1); outline-offset: 2px; }
+  .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+  .tile .label { color: var(--text-2); }
+  .tile .value { font-size: 28px; font-weight: 650; margin-top: 4px; letter-spacing: -0.01em; }
+  .tile .sub { color: var(--text-2); font-size: 12px; margin-top: 2px; }
+  .grid { display: grid; gap: 12px; margin-top: 12px; }
+  .card h2 { margin: 0; font-size: 15px; font-weight: 650; }
+  .card .desc { margin: 2px 0 12px; color: var(--text-2); font-size: 12px; }
+  .legend { display: flex; gap: 16px; margin: 0 0 8px; font-size: 12px; color: var(--text-2); }
+  .legend i { display: inline-block; width: 14px; height: 2px; vertical-align: middle; margin-right: 6px; border-radius: 1px; }
+  .chart { position: relative; width: 100%; }
+  .chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+  .tip {
+    position: absolute; pointer-events: none; z-index: 5; min-width: 150px;
+    background: var(--surface); border: 1px solid var(--border); border-radius: 8px;
+    padding: 8px 10px; box-shadow: 0 4px 16px rgba(0,0,0,.14); font-size: 12px; display: none;
+  }
+  .tip .t-head { color: var(--text-2); margin-bottom: 4px; }
+  .tip .t-row { display: flex; align-items: center; gap: 8px; margin-top: 2px; }
+  .tip .t-key { width: 10px; height: 2px; border-radius: 1px; flex: none; }
+  .tip .t-val { font-weight: 650; color: var(--text); }
+  .tip .t-name { color: var(--text-2); }
+  .axis text { fill: var(--text-2); font-size: 11px; }
+  .gridline { stroke: var(--grid); stroke-width: 1; }
+  table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  th, td { padding: 8px 10px; text-align: right; border-bottom: 1px solid var(--border); }
+  th:first-child, td:first-child { text-align: left; }
+  th { color: var(--text-2); font-weight: 500; font-size: 12px; }
+  tfoot td { font-weight: 650; border-bottom: 0; }
+  .scroll { overflow-x: auto; }
+  details summary { cursor: pointer; color: var(--text-2); margin-top: 12px; }
+  .error { padding: 16px; }
+  .opacity-load { opacity: .55; transition: opacity .15s; }
+  .bar { transition: opacity .1s; }
+  .bar:hover, .bar:focus { opacity: .8; outline: none; }
+  @media (min-width: 860px) { .grid.two { grid-template-columns: 1.4fr 1fr; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Labour overview</h1>
+    <p id="sub">Loading…</p>
+  </header>
+  <div id="banner"></div>
+
+  <div class="filters" role="group" aria-label="Date range">
+    <span>Date range</span>
+    <button class="chip" data-range="7"  aria-pressed="false">Last 7 days</button>
+    <button class="chip" data-range="30" aria-pressed="true">Last 30 days</button>
+    <button class="chip" data-range="90" aria-pressed="false">Last 90 days</button>
+    <button class="chip" data-range="all" aria-pressed="false">All data</button>
+  </div>
+
+  <main id="main" aria-live="polite">
+    <div class="tiles" id="tiles"></div>
+
+    <div class="grid two">
+      <section class="card">
+        <h2>Daily labour cost</h2>
+        <p class="desc">All venues combined. Scheduled is the roster; actual comes from approved timesheets.</p>
+        <div class="legend">
+          <span><i style="background:var(--series-1)"></i>Actual</span>
+          <span><i style="background:var(--series-2)"></i>Scheduled</span>
+        </div>
+        <div class="chart" id="lineChart"></div>
+      </section>
+      <section class="card">
+        <h2>Actual cost by venue</h2>
+        <p class="desc" id="barDesc"></p>
+        <div class="chart" id="barChart"></div>
+      </section>
+    </div>
+
+    <section class="card" style="margin-top:12px">
+      <h2>Venue detail</h2>
+      <p class="desc">Same figures as the charts, in table form.</p>
+      <div class="scroll"><table id="venueTable"></table></div>
+      <details>
+        <summary>Show daily totals table</summary>
+        <div class="scroll"><table id="dailyTable"></table></div>
+      </details>
+    </section>
+  </main>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  var state = { data: null, range: '30' };
+  var DATA_URL = 'data/summary.json';
+
+  var nInt = new Intl.NumberFormat('en-US', { maximumFractionDigits: 0 });
+  var nOne = new Intl.NumberFormat('en-US', { maximumFractionDigits: 1 });
+  var nTwo = new Intl.NumberFormat('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+
+  function $(id) { return document.getElementById(id); }
+  function css(name) { return getComputedStyle(document.documentElement).getPropertyValue(name).trim(); }
+  function el(tag, attrs, text) {
+    var e = document.createElement(tag);
+    if (attrs) Object.keys(attrs).forEach(function (k) { e.setAttribute(k, attrs[k]); });
+    if (text !== undefined) e.textContent = text;
+    return e;
+  }
+  function svgEl(tag, attrs) {
+    var e = document.createElementNS('http://www.w3.org/2000/svg', tag);
+    if (attrs) Object.keys(attrs).forEach(function (k) { e.setAttribute(k, attrs[k]); });
+    return e;
+  }
+
+  /* ---------- date helpers (ISO strings, UTC to avoid DST drift) ---------- */
+  function toMs(iso) { var p = iso.split('-'); return Date.UTC(+p[0], +p[1] - 1, +p[2]); }
+  function fromMs(ms) { return new Date(ms).toISOString().slice(0, 10); }
+  var MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  function shortDate(ms) { var d = new Date(ms); return d.getUTCDate() + ' ' + MON[d.getUTCMonth()]; }
+  function longDate(ms) {
+    var d = new Date(ms);
+    return ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][d.getUTCDay()] + ' ' + shortDate(ms) + ' ' + d.getUTCFullYear();
+  }
+
+  /* ---------- data ---------- */
+  function venueName(code) {
+    var v = (state.data.venues || []).filter(function (x) { return x.code === code; })[0];
+    return v ? v.name : code;
+  }
+
+  function currentRows() {
+    var rows = state.data.rows;
+    if (!rows.length) return [];
+    var max = rows.reduce(function (m, r) { return r.date > m ? r.date : m; }, rows[0].date);
+    if (state.range === 'all') return rows;
+    var cutoff = fromMs(toMs(max) - (Number(state.range) - 1) * 86400000);
+    return rows.filter(function (r) { return r.date >= cutoff; });
+  }
+
+  function sum(rows, f) { return rows.reduce(function (s, r) { return s + (r[f] || 0); }, 0); }
+
+  function byDay(rows) {
+    var m = {};
+    rows.forEach(function (r) {
+      var o = m[r.date] || (m[r.date] = { date: r.date, ah: 0, sh: 0, ac: 0, sc: 0 });
+      o.ah += r.actual_hours; o.sh += r.sched_hours; o.ac += r.actual_cost; o.sc += r.sched_cost;
+    });
+    return Object.keys(m).sort().map(function (k) { return m[k]; });
+  }
+
+  function byVenue(rows) {
+    var m = {};
+    rows.forEach(function (r) {
+      var o = m[r.venue] || (m[r.venue] = { code: r.venue, ah: 0, sh: 0, ac: 0, sc: 0 });
+      o.ah += r.actual_hours; o.sh += r.sched_hours; o.ac += r.actual_cost; o.sc += r.sched_cost;
+    });
+    return Object.keys(m).map(function (k) { return m[k]; }).sort(function (a, b) { return b.ac - a.ac; });
+  }
+
+  /* ---------- formatting ---------- */
+  function money(n) { return nInt.format(Math.round(n)); }
+  function axisFmt(max) {
+    return function (v) {
+      if (max >= 10000) return v >= 1000 ? nInt.format(v / 1000) + 'K' : nInt.format(v);
+      return nInt.format(v);
+    };
+  }
+  function niceTicks(max, count) {
+    if (max <= 0) return [0, 1];
+    var raw = max / count, mag = Math.pow(10, Math.floor(Math.log10(raw)));
+    var step = [1, 2, 2.5, 5, 10].map(function (m) { return m * mag; })
+      .filter(function (s) { return s >= raw; })[0];
+    var t = [];
+    for (var v = 0; v <= max + step * 0.999; v += step) t.push(Math.round(v * 1e6) / 1e6);
+    return t;
+  }
+
+  /* ---------- tooltip ---------- */
+  function makeTip(host) {
+    var tip = el('div', { 'class': 'tip', role: 'status' });
+    host.appendChild(tip);
+    return {
+      show: function (x, y, head, rows) {
+        tip.textContent = '';
+        tip.appendChild(el('div', { 'class': 't-head' }, head));
+        rows.forEach(function (r) {
+          var row = el('div', { 't-row': '', 'class': 't-row' });
+          if (r.color) { var k = el('span', { 'class': 't-key' }); k.style.background = r.color; row.appendChild(k); }
+          row.appendChild(el('span', { 'class': 't-val' }, r.value));
+          row.appendChild(el('span', { 'class': 't-name' }, r.name));
+          tip.appendChild(row);
+        });
+        tip.style.display = 'block';
+        var w = tip.offsetWidth, hostW = host.clientWidth;
+        var left = x + 14; if (left + w > hostW) left = x - w - 14; if (left < 0) left = 0;
+        tip.style.left = left + 'px';
+        tip.style.top = Math.max(0, y - 10) + 'px';
+      },
+      hide: function () { tip.style.display = 'none'; }
+    };
+  }
+
+  /* ---------- tiles ---------- */
+  function renderTiles(rows) {
+    var ac = sum(rows, 'actual_cost'), ah = sum(rows, 'actual_hours'), sh = sum(rows, 'sched_hours');
+    var diff = ah - sh, pct = sh ? diff / sh * 100 : 0;
+    var cur = state.data.currency || '';
+    var tiles = [
+      { label: 'Actual labour cost', value: (cur ? cur + ' ' : '') + money(ac), sub: 'Approved timesheets' },
+      { label: 'Actual hours', value: nInt.format(Math.round(ah)), sub: 'Scheduled ' + nInt.format(Math.round(sh)) },
+      { label: 'Hours vs roster',
+        value: (diff >= 0 ? '▲ +' : '▼ −') + nInt.format(Math.abs(Math.round(diff))),
+        sub: nOne.format(Math.abs(pct)) + '% ' + (diff >= 0 ? 'over' : 'under') + ' roster' },
+      { label: 'Cost per hour', value: ah ? (cur ? cur + ' ' : '') + nTwo.format(ac / ah) : '–', sub: 'Actual cost ÷ actual hours' }
+    ];
+    var host = $('tiles'); host.textContent = '';
+    tiles.forEach(function (t) {
+      var c = el('div', { 'class': 'card tile' });
+      c.appendChild(el('div', { 'class': 'label' }, t.label));
+      c.appendChild(el('div', { 'class': 'value' }, t.value));
+      c.appendChild(el('div', { 'class': 'sub' }, t.sub));
+      host.appendChild(c);
+    });
+  }
+
+  /* ---------- line chart ---------- */
+  function renderLine(days) {
+    var host = $('lineChart'); host.textContent = '';
+    if (!days.length) { host.appendChild(el('p', {}, 'No data in this range.')); return; }
+    var W = Math.max(host.clientWidth, 300), H = 280;
+    var m = { l: 46, r: 14, t: 10, b: 26 };
+    var pw = W - m.l - m.r, ph = H - m.t - m.b;
+    var maxV = Math.max.apply(null, days.map(function (d) { return Math.max(d.ac, d.sc); }));
+    var ticks = niceTicks(maxV, 4), top = ticks[ticks.length - 1];
+    var t0 = toMs(days[0].date), t1 = toMs(days[days.length - 1].date), span = Math.max(t1 - t0, 1);
+    var X = function (ms) { return m.l + (days.length === 1 ? pw / 2 : (ms - t0) / span * pw); };
+    var Y = function (v) { return m.t + ph - v / top * ph; };
+    var fmtAxis = axisFmt(top);
+
+    var svg = svgEl('svg', { viewBox: '0 0 ' + W + ' ' + H, role: 'img', tabindex: '0',
+      'aria-label': 'Line chart of daily actual and scheduled labour cost' });
+    var axis = svgEl('g', { 'class': 'axis' });
+    ticks.forEach(function (v) {
+      svg.appendChild(svgEl('line', { 'class': 'gridline', x1: m.l, x2: W - m.r, y1: Y(v), y2: Y(v) }));
+      var tx = svgEl('text', { x: m.l - 8, y: Y(v) + 4, 'text-anchor': 'end' }); tx.textContent = fmtAxis(v); axis.appendChild(tx);
+    });
+    var nx = Math.min(5, days.length);
+    for (var i = 0; i < nx; i++) {
+      var ms = nx === 1 ? t0 : t0 + span * i / (nx - 1);
+      var tx2 = svgEl('text', { x: X(ms), y: H - 6, 'text-anchor': i === 0 ? 'start' : (i === nx - 1 ? 'end' : 'middle') });
+      tx2.textContent = shortDate(ms); axis.appendChild(tx2);
+    }
+    svg.appendChild(axis);
+
+    var series = [
+      { name: 'Actual', color: 'var(--series-1)', key: 'ac' },
+      { name: 'Scheduled', color: 'var(--series-2)', key: 'sc' }
+    ];
+    // draw scheduled first so actual sits on top
+    series.slice().reverse().forEach(function (s) {
+      var d = days.map(function (p, i) { return (i ? 'L' : 'M') + X(toMs(p.date)).toFixed(1) + ' ' + Y(p[s.key]).toFixed(1); }).join(' ');
+      svg.appendChild(svgEl('path', { d: d, fill: 'none', stroke: s.color, 'stroke-width': 2, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' }));
+    });
+    // end dots with surface ring
+    series.forEach(function (s) {
+      var last = days[days.length - 1];
+      svg.appendChild(svgEl('circle', { cx: X(toMs(last.date)), cy: Y(last[s.key]), r: 4, fill: s.color, stroke: 'var(--surface)', 'stroke-width': 2 }));
+    });
+
+    var cross = svgEl('line', { y1: m.t, y2: m.t + ph, stroke: 'var(--text-2)', 'stroke-opacity': .5, 'stroke-width': 1, visibility: 'hidden' });
+    svg.appendChild(cross);
+    var dots = series.map(function (s) {
+      var c = svgEl('circle', { r: 4, fill: s.color, stroke: 'var(--surface)', 'stroke-width': 2, visibility: 'hidden' });
+      svg.appendChild(c); return c;
+    });
+    host.appendChild(svg);
+    var tip = makeTip(host);
+
+    var idx = days.length - 1;
+    function showAt(i) {
+      idx = Math.max(0, Math.min(days.length - 1, i));
+      var p = days[idx], x = X(toMs(p.date));
+      cross.setAttribute('x1', x); cross.setAttribute('x2', x); cross.setAttribute('visibility', 'visible');
+      series.forEach(function (s, k) {
+        dots[k].setAttribute('cx', x); dots[k].setAttribute('cy', Y(p[s.key])); dots[k].setAttribute('visibility', 'visible');
+      });
+      var scale = host.clientWidth / W;
+      tip.show(x * scale, Y(Math.max(p.ac, p.sc)) * scale, longDate(toMs(p.date)), [
+        { color: series[0].color, value: money(p.ac), name: 'Actual' },
+        { color: series[1].color, value: money(p.sc), name: 'Scheduled' }
+      ]);
+    }
+    function hide() {
+      cross.setAttribute('visibility', 'hidden'); dots.forEach(function (d) { d.setAttribute('visibility', 'hidden'); }); tip.hide();
+    }
+    svg.addEventListener('pointermove', function (e) {
+      var r = svg.getBoundingClientRect(), x = (e.clientX - r.left) / r.width * W;
+      var best = 0, bd = Infinity;
+      days.forEach(function (p, i) { var dx = Math.abs(X(toMs(p.date)) - x); if (dx < bd) { bd = dx; best = i; } });
+      showAt(best);
+    });
+    svg.addEventListener('pointerleave', hide);
+    svg.addEventListener('blur', hide);
+    svg.addEventListener('focus', function () { showAt(idx); });
+    svg.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowLeft') { showAt(idx - 1); e.preventDefault(); }
+      if (e.key === 'ArrowRight') { showAt(idx + 1); e.preventDefault(); }
+      if (e.key === 'Escape') hide();
+    });
+  }
+
+  /* ---------- bar chart ---------- */
+  function renderBars(venues) {
+    var host = $('barChart'); host.textContent = '';
+    if (!venues.length) { host.appendChild(el('p', {}, 'No data in this range.')); return; }
+    var W = Math.max(host.clientWidth, 280), rowH = 34, barH = 20;
+    var m = { l: 112, r: 64, t: 4, b: 4 };
+    var H = m.t + m.b + venues.length * rowH;
+    var max = Math.max.apply(null, venues.map(function (v) { return v.ac; })) || 1;
+    var pw = W - m.l - m.r;
+    var svg = svgEl('svg', { viewBox: '0 0 ' + W + ' ' + H, role: 'img', 'aria-label': 'Bar chart of actual labour cost by venue' });
+    var axis = svgEl('g', { 'class': 'axis' });
+    var tip = null;
+    venues.forEach(function (v, i) {
+      var y = m.t + i * rowH + (rowH - barH) / 2, w = Math.max(v.ac / max * pw, 2), x = m.l, r = Math.min(4, w);
+      var lbl = svgEl('text', { x: m.l - 10, y: y + barH / 2 + 4, 'text-anchor': 'end' });
+      lbl.textContent = venueName(v.code); axis.appendChild(lbl);
+      // 4px rounded data-end (right), square at the baseline (left)
+      var d = 'M' + x + ' ' + y + 'H' + (x + w - r) + 'Q' + (x + w) + ' ' + y + ' ' + (x + w) + ' ' + (y + r) +
+        'V' + (y + barH - r) + 'Q' + (x + w) + ' ' + (y + barH) + ' ' + (x + w - r) + ' ' + (y + barH) + 'H' + x + 'Z';
+      var bar = svgEl('path', { d: d, fill: 'var(--series-1)', 'class': 'bar', tabindex: '0',
+        'aria-label': venueName(v.code) + ': ' + money(v.ac) });
+      svg.appendChild(bar);
+      var val = svgEl('text', { x: x + w + 8, y: y + barH / 2 + 4, fill: 'var(--text)', 'font-size': 12, 'font-weight': 600 });
+      val.textContent = money(v.ac); svg.appendChild(val);
+      // generous invisible hit row
+      var hit = svgEl('rect', { x: 0, y: m.t + i * rowH, width: W, height: rowH, fill: 'transparent' });
+      function show() {
+        var s = host.clientWidth / W;
+        tip.show((x + w) * s, y * s, venueName(v.code), [
+          { value: money(v.ac), name: 'Actual cost' },
+          { value: money(v.sc), name: 'Scheduled cost' },
+          { value: nOne.format(v.ah) + ' h', name: 'Actual hours' }
+        ]);
+        bar.style.opacity = '.8';
+      }
+      function hide() { tip.hide(); bar.style.opacity = ''; }
+      hit.addEventListener('pointermove', show); hit.addEventListener('pointerleave', hide);
+      bar.addEventListener('focus', show); bar.addEventListener('blur', hide);
+      svg.appendChild(hit);
+    });
+    svg.insertBefore(axis, svg.firstChild);
+    host.appendChild(svg);
+    tip = makeTip(host);
+  }
+
+  /* ---------- tables ---------- */
+  function fillTable(table, headers, rows, footer) {
+    table.textContent = '';
+    var thead = el('thead'), hr = el('tr');
+    headers.forEach(function (h) { hr.appendChild(el('th', { scope: 'col' }, h)); });
+    thead.appendChild(hr); table.appendChild(thead);
+    var tb = el('tbody');
+    rows.forEach(function (r) {
+      var tr = el('tr'); r.forEach(function (c) { tr.appendChild(el('td', {}, c)); }); tb.appendChild(tr);
+    });
+    table.appendChild(tb);
+    if (footer) {
+      var tf = el('tfoot'), fr = el('tr');
+      footer.forEach(function (c) { fr.appendChild(el('td', {}, c)); }); tf.appendChild(fr); table.appendChild(tf);
+    }
+  }
+
+  function renderTables(rows, venues, days) {
+    var tot = { ah: 0, sh: 0, ac: 0, sc: 0 };
+    var body = venues.map(function (v) {
+      tot.ah += v.ah; tot.sh += v.sh; tot.ac += v.ac; tot.sc += v.sc;
+      var diff = v.ah - v.sh;
+      return [venueName(v.code), nOne.format(v.sh), nOne.format(v.ah), (diff >= 0 ? '+' : '−') + nOne.format(Math.abs(diff)),
+        money(v.sc), money(v.ac), v.ah ? nTwo.format(v.ac / v.ah) : '–'];
+    });
+    var td = tot.ah - tot.sh;
+    fillTable($('venueTable'),
+      ['Venue', 'Scheduled hours', 'Actual hours', 'Hours vs roster', 'Scheduled cost', 'Actual cost', 'Cost per hour'],
+      body,
+      ['Total', nOne.format(tot.sh), nOne.format(tot.ah), (td >= 0 ? '+' : '−') + nOne.format(Math.abs(td)),
+        money(tot.sc), money(tot.ac), tot.ah ? nTwo.format(tot.ac / tot.ah) : '–']);
+    fillTable($('dailyTable'),
+      ['Date', 'Scheduled hours', 'Actual hours', 'Scheduled cost', 'Actual cost'],
+      days.slice().reverse().map(function (d) {
+        return [longDate(toMs(d.date)), nOne.format(d.sh), nOne.format(d.ah), money(d.sc), money(d.ac)];
+      }));
+  }
+
+  /* ---------- page ---------- */
+  function render() {
+    var rows = currentRows();
+    var days = byDay(rows), venues = byVenue(rows);
+    renderTiles(rows);
+    renderLine(days);
+    renderBars(venues);
+    renderTables(rows, venues, days);
+    $('barDesc').textContent = 'All venues, ' + (days.length ? shortDate(toMs(days[0].date)) + ' – ' + shortDate(toMs(days[days.length - 1].date)) : '');
+    var s = state.data;
+    $('sub').textContent = 'Source: Deputy timesheet reports · updated ' +
+      (s.generated_at ? new Date(s.generated_at).toLocaleString('en-GB', { dateStyle: 'medium', timeStyle: 'short' }) : 'unknown');
+    $('banner').textContent = '';
+    if (s.sample) {
+      $('banner').appendChild(el('div', { 'class': 'banner' },
+        'Sample data: these figures are made up so you can see the layout. Your real figures replace them after the first daily run.'));
+    }
+  }
+
+  function fail(msg) {
+    var m = $('main'); m.textContent = '';
+    m.appendChild(el('div', { 'class': 'card error' }, msg));
+    $('sub').textContent = '';
+  }
+
+  document.querySelectorAll('.chip').forEach(function (b) {
+    b.addEventListener('click', function () {
+      state.range = b.getAttribute('data-range');
+      document.querySelectorAll('.chip').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+      if (state.data) render();
+    });
+  });
+
+  var resizeTimer;
+  window.addEventListener('resize', function () {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(function () { if (state.data) { renderLine(byDay(currentRows())); renderBars(byVenue(currentRows())); } }, 120);
+  });
+
+  fetch(DATA_URL + '?v=' + Date.now(), { cache: 'no-store' })
+    .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(function (data) {
+      if (!data || !Array.isArray(data.rows)) throw new Error('Unexpected file format');
+      state.data = data; render();
+    })
+    .catch(function (e) {
+      fail('Could not load ' + DATA_URL + ' (' + e.message + '). If you opened this file straight from your computer, ' +
+        'serve it instead (for example run "python -m http.server" in this folder) or open the GitHub Pages address.');
+    });
+})();
+</script>
+</body>
+</html>

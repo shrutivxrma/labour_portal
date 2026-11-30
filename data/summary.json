@@ -1,0 +1,6525 @@
+{
+ "sample": true,
+ "generated_at": "2026-11-27T22:00:00.000Z",
+ "currency": "AED",
+ "venues": [
+  {
+   "code": "JM",
+   "name": "Jimi Mall"
+  },
+  {
+   "code": "AM",
+   "name": "Al Quoz"
+  },
+  {
+   "code": "AC",
+   "name": "Arabian Centre"
+  },
+  {
+   "code": "AD",
+   "name": "Marina Mall"
+  },
+  {
+   "code": "MM",
+   "name": "Mercato"
+  },
+  {
+   "code": "MC",
+   "name": "Motor City"
+  },
+  {
+   "code": "NAS",
+   "name": "Nas Mall"
+  },
+  {
+   "code": "YM",
+   "name": "Yas Mall"
+  },
+  {
+   "code": "SM",
+   "name": "Street"
+  }
+ ],
+ "rows": [
+  {
+   "date": "2026-08-30",
+   "venue": "JM",
+   "sched_hours": 165.52,
+   "sched_cost": 1994.47,
+   "actual_hours": 156.33,
+   "actual_cost": 1883.78
+  },
+  {
+   "date": "2026-08-30",
+   "venue": "AM",
+   "sched_hours": 219.22,
+   "sched_cost": 2817.76,
+   "actual_hours": 235.13,
+   "actual_cost": 3022.23
+  },
+  {
+   "date": "2026-08-30",
+   "venue": "AC",
+   "sched_hours": 193.73,
+   "sched_cost": 2391.36,
+   "actual_hours": 185.14,
+   "actual_cost": 2285.3
+  },
+  {
+   "date": "2026-08-30",
+   "venue": "AD",
+   "sched_hours": 162.6,
+   "sched_cost": 2034.26,
+   "actual_hours": 159.24,
+   "actual_cost": 1992.27
+  },
+  {
+   "date": "2026-08-30",
+   "venue": "MM",
+   "sched_hours": 132.05,
+   "sched_cost": 1690.25,
+   "actual_hours": 128.86,
+   "actual_cost": 1649.33
+  },
+  {
+   "date": "2026-08-30",
+   "venue": "MC",
+   "sched_hours": 130.79,
+   "sched_cost": 1658.24,
+   "actual_hours": 128.13,
+   "actual_cost": 1624.54
+  },
+  {
+   "date": "2026-08-30",
+   "venue": "NAS",
+   "sched_hours": 157.88,
+   "sched_cost": 2070.13,
+   "actual_hours": 148.6,
+   "actual_cost": 1948.34
+  },
+  {
+   "date": "2026-08-30",
+   "venue": "YM",
+   "sched_hours": 255.72,
+   "sched_cost": 3020.32,
+   "actual_hours": 256.04,
+   "actual_cost": 3024.08
+  },
+  {
+   "date": "2026-08-30",
+   "venue": "SM",
+   "sched_hours": 68.93,
+   "sched_cost": 805.51,
+   "actual_hours": 68.97,
+   "actual_cost": 805.99
+  },
+  {
+   "date": "2026-08-31",
+   "venue": "JM",
+   "sched_hours": 118.9,
+   "sched_cost": 1510.96,
+   "actual_hours": 129.91,
+   "actual_cost": 1650.79
+  },
+  {
+   "date": "2026-08-31",
+   "venue": "AM",
+   "sched_hours": 182.95,
+   "sched_cost": 2300.12,
+   "actual_hours": 196.0,
+   "actual_cost": 2464.24
+  },
+  {
+   "date": "2026-08-31",
+   "venue": "AC",
+   "sched_hours": 151.22,
+   "sched_cost": 1905.99,
+   "actual_hours": 152.45,
+   "actual_cost": 1921.5
+  },
+  {
+   "date": "2026-08-31",
+   "venue": "AD",
+   "sched_hours": 139.78,
+   "sched_cost": 1848.42,
+   "actual_hours": 146.96,
+   "actual_cost": 1943.31
+  },
+  {
+   "date": "2026-08-31",
+   "venue": "MM",
+   "sched_hours": 109.95,
+   "sched_cost": 1274.54,
+   "actual_hours": 117.3,
+   "actual_cost": 1359.71
+  },
+  {
+   "date": "2026-08-31",
+   "venue": "MC",
+   "sched_hours": 96.86,
+   "sched_cost": 1129.37,
+   "actual_hours": 96.1,
+   "actual_cost": 1120.44
+  },
+  {
+   "date": "2026-08-31",
+   "venue": "NAS",
+   "sched_hours": 113.08,
+   "sched_cost": 1363.3,
+   "actual_hours": 108.35,
+   "actual_cost": 1306.29
+  },
+  {
+   "date": "2026-08-31",
+   "venue": "YM",
+   "sched_hours": 196.02,
+   "sched_cost": 2399.31,
+   "actual_hours": 197.13,
+   "actual_cost": 2412.91
+  },
+  {
+   "date": "2026-08-31",
+   "venue": "SM",
+   "sched_hours": 48.31,
+   "sched_cost": 646.05,
+   "actual_hours": 47.73,
+   "actual_cost": 638.34
+  },
+  {
+   "date": "2026-09-01",
+   "venue": "JM",
+   "sched_hours": 128.04,
+   "sched_cost": 1516.3,
+   "actual_hours": 134.4,
+   "actual_cost": 1591.57
+  },
+  {
+   "date": "2026-09-01",
+   "venue": "AM",
+   "sched_hours": 181.14,
+   "sched_cost": 2220.57,
+   "actual_hours": 175.6,
+   "actual_cost": 2152.65
+  },
+  {
+   "date": "2026-09-01",
+   "venue": "AC",
+   "sched_hours": 151.53,
+   "sched_cost": 1911.36,
+   "actual_hours": 159.89,
+   "actual_cost": 2016.87
+  },
+  {
+   "date": "2026-09-01",
+   "venue": "AD",
+   "sched_hours": 137.22,
+   "sched_cost": 1791.05,
+   "actual_hours": 149.81,
+   "actual_cost": 1955.31
+  },
+  {
+   "date": "2026-09-01",
+   "venue": "MM",
+   "sched_hours": 104.95,
+   "sched_cost": 1273.14,
+   "actual_hours": 99.26,
+   "actual_cost": 1204.11
+  },
+  {
+   "date": "2026-09-01",
+   "venue": "MC",
+   "sched_hours": 97.39,
+   "sched_cost": 1303.65,
+   "actual_hours": 95.25,
+   "actual_cost": 1274.94
+  },
+  {
+   "date": "2026-09-01",
+   "venue": "NAS",
+   "sched_hours": 123.04,
+   "sched_cost": 1576.22,
+   "actual_hours": 122.62,
+   "actual_cost": 1570.92
+  },
+  {
+   "date": "2026-09-01",
+   "venue": "YM",
+   "sched_hours": 189.91,
+   "sched_cost": 2358.31,
+   "actual_hours": 209.78,
+   "actual_cost": 2605.03
+  },
+  {
+   "date": "2026-09-01",
+   "venue": "SM",
+   "sched_hours": 48.68,
+   "sched_cost": 614.43,
+   "actual_hours": 47.92,
+   "actual_cost": 604.84
+  },
+  {
+   "date": "2026-09-02",
+   "venue": "JM",
+   "sched_hours": 121.65,
+   "sched_cost": 1617.48,
+   "actual_hours": 127.16,
+   "actual_cost": 1690.63
+  },
+  {
+   "date": "2026-09-02",
+   "venue": "AM",
+   "sched_hours": 173.49,
+   "sched_cost": 2341.23,
+   "actual_hours": 169.93,
+   "actual_cost": 2293.19
+  },
+  {
+   "date": "2026-09-02",
+   "venue": "AC",
+   "sched_hours": 142.51,
+   "sched_cost": 1652.31,
+   "actual_hours": 136.29,
+   "actual_cost": 1580.21
+  },
+  {
+   "date": "2026-09-02",
+   "venue": "AD",
+   "sched_hours": 127.06,
+   "sched_cost": 1662.45,
+   "actual_hours": 133.79,
+   "actual_cost": 1750.47
+  },
+  {
+   "date": "2026-09-02",
+   "venue": "MM",
+   "sched_hours": 107.72,
+   "sched_cost": 1321.05,
+   "actual_hours": 102.49,
+   "actual_cost": 1256.89
+  },
+  {
+   "date": "2026-09-02",
+   "venue": "MC",
+   "sched_hours": 107.05,
+   "sched_cost": 1438.96,
+   "actual_hours": 110.82,
+   "actual_cost": 1489.67
+  },
+  {
+   "date": "2026-09-02",
+   "venue": "NAS",
+   "sched_hours": 122.8,
+   "sched_cost": 1589.16,
+   "actual_hours": 115.68,
+   "actual_cost": 1497.1
+  },
+  {
+   "date": "2026-09-02",
+   "venue": "YM",
+   "sched_hours": 197.19,
+   "sched_cost": 2372.86,
+   "actual_hours": 204.41,
+   "actual_cost": 2459.84
+  },
+  {
+   "date": "2026-09-02",
+   "venue": "SM",
+   "sched_hours": 51.17,
+   "sched_cost": 632.94,
+   "actual_hours": 49.13,
+   "actual_cost": 607.68
+  },
+  {
+   "date": "2026-09-03",
+   "venue": "JM",
+   "sched_hours": 124.82,
+   "sched_cost": 1654.08,
+   "actual_hours": 138.76,
+   "actual_cost": 1838.82
+  },
+  {
+   "date": "2026-09-03",
+   "venue": "AM",
+   "sched_hours": 170.33,
+   "sched_cost": 2019.68,
+   "actual_hours": 175.46,
+   "actual_cost": 2080.48
+  },
+  {
+   "date": "2026-09-03",
+   "venue": "AC",
+   "sched_hours": 150.08,
+   "sched_cost": 1815.55,
+   "actual_hours": 164.6,
+   "actual_cost": 1991.1
+  },
+  {
+   "date": "2026-09-03",
+   "venue": "AD",
+   "sched_hours": 136.42,
+   "sched_cost": 1610.49,
+   "actual_hours": 143.18,
+   "actual_cost": 1690.39
+  },
+  {
+   "date": "2026-09-03",
+   "venue": "MM",
+   "sched_hours": 112.61,
+   "sched_cost": 1470.42,
+   "actual_hours": 116.79,
+   "actual_cost": 1524.96
+  },
+  {
+   "date": "2026-09-03",
+   "venue": "MC",
+   "sched_hours": 100.87,
+   "sched_cost": 1225.43,
+   "actual_hours": 94.83,
+   "actual_cost": 1152.03
+  },
+  {
+   "date": "2026-09-03",
+   "venue": "NAS",
+   "sched_hours": 109.78,
+   "sched_cost": 1455.42,
+   "actual_hours": 121.55,
+   "actual_cost": 1611.5
+  },
+  {
+   "date": "2026-09-03",
+   "venue": "YM",
+   "sched_hours": 201.0,
+   "sched_cost": 2334.75,
+   "actual_hours": 200.06,
+   "actual_cost": 2323.9
+  },
+  {
+   "date": "2026-09-03",
+   "venue": "SM",
+   "sched_hours": 52.74,
+   "sched_cost": 615.56,
+   "actual_hours": 58.57,
+   "actual_cost": 683.55
+  },
+  {
+   "date": "2026-09-04",
+   "venue": "JM",
+   "sched_hours": 199.09,
+   "sched_cost": 2592.44,
+   "actual_hours": 189.63,
+   "actual_cost": 2469.19
+  },
+  {
+   "date": "2026-09-04",
+   "venue": "AM",
+   "sched_hours": 289.04,
+   "sched_cost": 3598.77,
+   "actual_hours": 278.38,
+   "actual_cost": 3466.01
+  },
+  {
+   "date": "2026-09-04",
+   "venue": "AC",
+   "sched_hours": 227.54,
+   "sched_cost": 3013.78,
+   "actual_hours": 224.75,
+   "actual_cost": 2976.74
+  },
+  {
+   "date": "2026-09-04",
+   "venue": "AD",
+   "sched_hours": 210.6,
+   "sched_cost": 2649.07,
+   "actual_hours": 205.99,
+   "actual_cost": 2591.12
+  },
+  {
+   "date": "2026-09-04",
+   "venue": "MM",
+   "sched_hours": 178.11,
+   "sched_cost": 2159.35,
+   "actual_hours": 173.88,
+   "actual_cost": 2107.97
+  },
+  {
+   "date": "2026-09-04",
+   "venue": "MC",
+   "sched_hours": 170.0,
+   "sched_cost": 2103.93,
+   "actual_hours": 179.68,
+   "actual_cost": 2223.81
+  },
+  {
+   "date": "2026-09-04",
+   "venue": "NAS",
+   "sched_hours": 186.6,
+   "sched_cost": 2229.72,
+   "actual_hours": 179.47,
+   "actual_cost": 2144.5
+  },
+  {
+   "date": "2026-09-04",
+   "venue": "YM",
+   "sched_hours": 299.31,
+   "sched_cost": 3579.78,
+   "actual_hours": 313.04,
+   "actual_cost": 3744.07
+  },
+  {
+   "date": "2026-09-04",
+   "venue": "SM",
+   "sched_hours": 76.84,
+   "sched_cost": 980.63,
+   "actual_hours": 73.21,
+   "actual_cost": 934.33
+  },
+  {
+   "date": "2026-09-05",
+   "venue": "JM",
+   "sched_hours": 192.33,
+   "sched_cost": 2542.42,
+   "actual_hours": 212.13,
+   "actual_cost": 2804.23
+  },
+  {
+   "date": "2026-09-05",
+   "venue": "AM",
+   "sched_hours": 263.43,
+   "sched_cost": 3381.92,
+   "actual_hours": 258.91,
+   "actual_cost": 3323.89
+  },
+  {
+   "date": "2026-09-05",
+   "venue": "AC",
+   "sched_hours": 217.53,
+   "sched_cost": 2908.62,
+   "actual_hours": 209.66,
+   "actual_cost": 2803.38
+  },
+  {
+   "date": "2026-09-05",
+   "venue": "AD",
+   "sched_hours": 214.75,
+   "sched_cost": 2806.68,
+   "actual_hours": 220.14,
+   "actual_cost": 2877.08
+  },
+  {
+   "date": "2026-09-05",
+   "venue": "MM",
+   "sched_hours": 179.88,
+   "sched_cost": 2103.53,
+   "actual_hours": 175.26,
+   "actual_cost": 2049.41
+  },
+  {
+   "date": "2026-09-05",
+   "venue": "MC",
+   "sched_hours": 158.12,
+   "sched_cost": 1966.05,
+   "actual_hours": 160.69,
+   "actual_cost": 1997.98
+  },
+  {
+   "date": "2026-09-05",
+   "venue": "NAS",
+   "sched_hours": 191.79,
+   "sched_cost": 2583.14,
+   "actual_hours": 203.53,
+   "actual_cost": 2741.24
+  },
+  {
+   "date": "2026-09-05",
+   "venue": "YM",
+   "sched_hours": 289.63,
+   "sched_cost": 3527.32,
+   "actual_hours": 293.24,
+   "actual_cost": 3571.31
+  },
+  {
+   "date": "2026-09-05",
+   "venue": "SM",
+   "sched_hours": 83.59,
+   "sched_cost": 993.12,
+   "actual_hours": 82.32,
+   "actual_cost": 977.99
+  },
+  {
+   "date": "2026-09-06",
+   "venue": "JM",
+   "sched_hours": 161.42,
+   "sched_cost": 1946.29,
+   "actual_hours": 164.0,
+   "actual_cost": 1977.31
+  },
+  {
+   "date": "2026-09-06",
+   "venue": "AM",
+   "sched_hours": 220.02,
+   "sched_cost": 2725.25,
+   "actual_hours": 243.39,
+   "actual_cost": 3014.63
+  },
+  {
+   "date": "2026-09-06",
+   "venue": "AC",
+   "sched_hours": 192.98,
+   "sched_cost": 2238.79,
+   "actual_hours": 200.52,
+   "actual_cost": 2326.23
+  },
+  {
+   "date": "2026-09-06",
+   "venue": "AD",
+   "sched_hours": 184.78,
+   "sched_cost": 2483.12,
+   "actual_hours": 201.5,
+   "actual_cost": 2707.81
+  },
+  {
+   "date": "2026-09-06",
+   "venue": "MM",
+   "sched_hours": 148.78,
+   "sched_cost": 1760.47,
+   "actual_hours": 162.58,
+   "actual_cost": 1923.78
+  },
+  {
+   "date": "2026-09-06",
+   "venue": "MC",
+   "sched_hours": 129.77,
+   "sched_cost": 1596.49,
+   "actual_hours": 126.98,
+   "actual_cost": 1562.12
+  },
+  {
+   "date": "2026-09-06",
+   "venue": "NAS",
+   "sched_hours": 142.85,
+   "sched_cost": 1924.33,
+   "actual_hours": 144.03,
+   "actual_cost": 1940.14
+  },
+  {
+   "date": "2026-09-06",
+   "venue": "YM",
+   "sched_hours": 241.48,
+   "sched_cost": 2996.8,
+   "actual_hours": 261.07,
+   "actual_cost": 3239.94
+  },
+  {
+   "date": "2026-09-06",
+   "venue": "SM",
+   "sched_hours": 64.35,
+   "sched_cost": 868.13,
+   "actual_hours": 71.58,
+   "actual_cost": 965.63
+  },
+  {
+   "date": "2026-09-07",
+   "venue": "JM",
+   "sched_hours": 126.51,
+   "sched_cost": 1494.05,
+   "actual_hours": 135.28,
+   "actual_cost": 1597.61
+  },
+  {
+   "date": "2026-09-07",
+   "venue": "AM",
+   "sched_hours": 171.11,
+   "sched_cost": 2165.91,
+   "actual_hours": 190.67,
+   "actual_cost": 2413.62
+  },
+  {
+   "date": "2026-09-07",
+   "venue": "AC",
+   "sched_hours": 143.13,
+   "sched_cost": 1662.3,
+   "actual_hours": 153.81,
+   "actual_cost": 1786.37
+  },
+  {
+   "date": "2026-09-07",
+   "venue": "AD",
+   "sched_hours": 135.45,
+   "sched_cost": 1788.65,
+   "actual_hours": 139.58,
+   "actual_cost": 1843.23
+  },
+  {
+   "date": "2026-09-07",
+   "venue": "MM",
+   "sched_hours": 103.92,
+   "sched_cost": 1211.75,
+   "actual_hours": 115.66,
+   "actual_cost": 1348.6
+  },
+  {
+   "date": "2026-09-07",
+   "venue": "MC",
+   "sched_hours": 96.3,
+   "sched_cost": 1237.55,
+   "actual_hours": 100.84,
+   "actual_cost": 1295.84
+  },
+  {
+   "date": "2026-09-07",
+   "venue": "NAS",
+   "sched_hours": 113.12,
+   "sched_cost": 1502.28,
+   "actual_hours": 108.77,
+   "actual_cost": 1444.56
+  },
+  {
+   "date": "2026-09-07",
+   "venue": "YM",
+   "sched_hours": 186.12,
+   "sched_cost": 2370.91,
+   "actual_hours": 194.87,
+   "actual_cost": 2482.37
+  },
+  {
+   "date": "2026-09-07",
+   "venue": "SM",
+   "sched_hours": 49.7,
+   "sched_cost": 623.51,
+   "actual_hours": 51.94,
+   "actual_cost": 651.6
+  },
+  {
+   "date": "2026-09-08",
+   "venue": "JM",
+   "sched_hours": 132.79,
+   "sched_cost": 1717.33,
+   "actual_hours": 129.71,
+   "actual_cost": 1677.43
+  },
+  {
+   "date": "2026-09-08",
+   "venue": "AM",
+   "sched_hours": 169.76,
+   "sched_cost": 2180.28,
+   "actual_hours": 171.67,
+   "actual_cost": 2204.79
+  },
+  {
+   "date": "2026-09-08",
+   "venue": "AC",
+   "sched_hours": 138.58,
+   "sched_cost": 1802.0,
+   "actual_hours": 138.15,
+   "actual_cost": 1796.43
+  },
+  {
+   "date": "2026-09-08",
+   "venue": "AD",
+   "sched_hours": 126.4,
+   "sched_cost": 1706.04,
+   "actual_hours": 129.25,
+   "actual_cost": 1744.42
+  },
+  {
+   "date": "2026-09-08",
+   "venue": "MM",
+   "sched_hours": 115.97,
+   "sched_cost": 1383.08,
+   "actual_hours": 110.54,
+   "actual_cost": 1318.33
+  },
+  {
+   "date": "2026-09-08",
+   "venue": "MC",
+   "sched_hours": 97.36,
+   "sched_cost": 1291.12,
+   "actual_hours": 107.87,
+   "actual_cost": 1430.54
+  },
+  {
+   "date": "2026-09-08",
+   "venue": "NAS",
+   "sched_hours": 123.08,
+   "sched_cost": 1454.28,
+   "actual_hours": 123.88,
+   "actual_cost": 1463.75
+  },
+  {
+   "date": "2026-09-08",
+   "venue": "YM",
+   "sched_hours": 201.05,
+   "sched_cost": 2558.03,
+   "actual_hours": 214.45,
+   "actual_cost": 2728.49
+  },
+  {
+   "date": "2026-09-08",
+   "venue": "SM",
+   "sched_hours": 53.47,
+   "sched_cost": 615.69,
+   "actual_hours": 56.55,
+   "actual_cost": 651.22
+  },
+  {
+   "date": "2026-09-09",
+   "venue": "JM",
+   "sched_hours": 130.84,
+   "sched_cost": 1678.3,
+   "actual_hours": 130.04,
+   "actual_cost": 1668.04
+  },
+  {
+   "date": "2026-09-09",
+   "venue": "AM",
+   "sched_hours": 186.01,
+   "sched_cost": 2182.03,
+   "actual_hours": 179.34,
+   "actual_cost": 2103.85
+  },
+  {
+   "date": "2026-09-09",
+   "venue": "AC",
+   "sched_hours": 134.95,
+   "sched_cost": 1625.44,
+   "actual_hours": 140.29,
+   "actual_cost": 1689.78
+  },
+  {
+   "date": "2026-09-09",
+   "venue": "AD",
+   "sched_hours": 135.81,
+   "sched_cost": 1617.16,
+   "actual_hours": 145.21,
+   "actual_cost": 1729.02
+  },
+  {
+   "date": "2026-09-09",
+   "venue": "MM",
+   "sched_hours": 110.77,
+   "sched_cost": 1382.09,
+   "actual_hours": 109.39,
+   "actual_cost": 1364.84
+  },
+  {
+   "date": "2026-09-09",
+   "venue": "MC",
+   "sched_hours": 105.84,
+   "sched_cost": 1236.75,
+   "actual_hours": 115.61,
+   "actual_cost": 1350.9
+  },
+  {
+   "date": "2026-09-09",
+   "venue": "NAS",
+   "sched_hours": 116.03,
+   "sched_cost": 1335.2,
+   "actual_hours": 114.85,
+   "actual_cost": 1321.58
+  },
+  {
+   "date": "2026-09-09",
+   "venue": "YM",
+   "sched_hours": 199.46,
+   "sched_cost": 2398.27,
+   "actual_hours": 210.36,
+   "actual_cost": 2529.4
+  },
+  {
+   "date": "2026-09-09",
+   "venue": "SM",
+   "sched_hours": 51.83,
+   "sched_cost": 640.43,
+   "actual_hours": 53.87,
+   "actual_cost": 665.6
+  },
+  {
+   "date": "2026-09-10",
+   "venue": "JM",
+   "sched_hours": 117.46,
+   "sched_cost": 1558.25,
+   "actual_hours": 112.0,
+   "actual_cost": 1485.86
+  },
+  {
+   "date": "2026-09-10",
+   "venue": "AM",
+   "sched_hours": 185.2,
+   "sched_cost": 2438.88,
+   "actual_hours": 192.27,
+   "actual_cost": 2532.06
+  },
+  {
+   "date": "2026-09-10",
+   "venue": "AC",
+   "sched_hours": 143.88,
+   "sched_cost": 1691.32,
+   "actual_hours": 139.08,
+   "actual_cost": 1634.93
+  },
+  {
+   "date": "2026-09-10",
+   "venue": "AD",
+   "sched_hours": 130.57,
+   "sched_cost": 1709.45,
+   "actual_hours": 143.86,
+   "actual_cost": 1883.51
+  },
+  {
+   "date": "2026-09-10",
+   "venue": "MM",
+   "sched_hours": 114.02,
+   "sched_cost": 1359.18,
+   "actual_hours": 125.63,
+   "actual_cost": 1497.56
+  },
+  {
+   "date": "2026-09-10",
+   "venue": "MC",
+   "sched_hours": 97.15,
+   "sched_cost": 1268.79,
+   "actual_hours": 93.12,
+   "actual_cost": 1216.13
+  },
+  {
+   "date": "2026-09-10",
+   "venue": "NAS",
+   "sched_hours": 123.16,
+   "sched_cost": 1569.19,
+   "actual_hours": 124.78,
+   "actual_cost": 1589.82
+  },
+  {
+   "date": "2026-09-10",
+   "venue": "YM",
+   "sched_hours": 183.79,
+   "sched_cost": 2431.37,
+   "actual_hours": 203.52,
+   "actual_cost": 2692.45
+  },
+  {
+   "date": "2026-09-10",
+   "venue": "SM",
+   "sched_hours": 53.39,
+   "sched_cost": 708.13,
+   "actual_hours": 57.98,
+   "actual_cost": 768.99
+  },
+  {
+   "date": "2026-09-11",
+   "venue": "JM",
+   "sched_hours": 186.95,
+   "sched_cost": 2274.16,
+   "actual_hours": 200.52,
+   "actual_cost": 2439.22
+  },
+  {
+   "date": "2026-09-11",
+   "venue": "AM",
+   "sched_hours": 295.13,
+   "sched_cost": 3903.95,
+   "actual_hours": 320.03,
+   "actual_cost": 4233.46
+  },
+  {
+   "date": "2026-09-11",
+   "venue": "AC",
+   "sched_hours": 235.33,
+   "sched_cost": 3076.86,
+   "actual_hours": 232.51,
+   "actual_cost": 3040.02
+  },
+  {
+   "date": "2026-09-11",
+   "venue": "AD",
+   "sched_hours": 201.76,
+   "sched_cost": 2666.64,
+   "actual_hours": 221.32,
+   "actual_cost": 2925.28
+  },
+  {
+   "date": "2026-09-11",
+   "venue": "MM",
+   "sched_hours": 166.53,
+   "sched_cost": 2068.46,
+   "actual_hours": 181.02,
+   "actual_cost": 2248.39
+  },
+  {
+   "date": "2026-09-11",
+   "venue": "MC",
+   "sched_hours": 155.47,
+   "sched_cost": 1858.64,
+   "actual_hours": 168.4,
+   "actual_cost": 2013.21
+  },
+  {
+   "date": "2026-09-11",
+   "venue": "NAS",
+   "sched_hours": 174.46,
+   "sched_cost": 2120.84,
+   "actual_hours": 170.06,
+   "actual_cost": 2067.32
+  },
+  {
+   "date": "2026-09-11",
+   "venue": "YM",
+   "sched_hours": 320.55,
+   "sched_cost": 3865.27,
+   "actual_hours": 357.11,
+   "actual_cost": 4306.06
+  },
+  {
+   "date": "2026-09-11",
+   "venue": "SM",
+   "sched_hours": 81.27,
+   "sched_cost": 1094.15,
+   "actual_hours": 82.25,
+   "actual_cost": 1107.21
+  },
+  {
+   "date": "2026-09-12",
+   "venue": "JM",
+   "sched_hours": 200.42,
+   "sched_cost": 2351.02,
+   "actual_hours": 222.27,
+   "actual_cost": 2607.42
+  },
+  {
+   "date": "2026-09-12",
+   "venue": "AM",
+   "sched_hours": 296.58,
+   "sched_cost": 3981.66,
+   "actual_hours": 288.32,
+   "actual_cost": 3870.74
+  },
+  {
+   "date": "2026-09-12",
+   "venue": "AC",
+   "sched_hours": 219.06,
+   "sched_cost": 2709.58,
+   "actual_hours": 210.19,
+   "actual_cost": 2599.88
+  },
+  {
+   "date": "2026-09-12",
+   "venue": "AD",
+   "sched_hours": 219.18,
+   "sched_cost": 2786.28,
+   "actual_hours": 218.4,
+   "actual_cost": 2776.42
+  },
+  {
+   "date": "2026-09-12",
+   "venue": "MM",
+   "sched_hours": 173.13,
+   "sched_cost": 2190.62,
+   "actual_hours": 174.74,
+   "actual_cost": 2211.07
+  },
+  {
+   "date": "2026-09-12",
+   "venue": "MC",
+   "sched_hours": 154.4,
+   "sched_cost": 1776.17,
+   "actual_hours": 164.84,
+   "actual_cost": 1896.21
+  },
+  {
+   "date": "2026-09-12",
+   "venue": "NAS",
+   "sched_hours": 196.62,
+   "sched_cost": 2544.06,
+   "actual_hours": 203.88,
+   "actual_cost": 2637.99
+  },
+  {
+   "date": "2026-09-12",
+   "venue": "YM",
+   "sched_hours": 315.61,
+   "sched_cost": 3859.4,
+   "actual_hours": 334.77,
+   "actual_cost": 4093.72
+  },
+  {
+   "date": "2026-09-12",
+   "venue": "SM",
+   "sched_hours": 75.26,
+   "sched_cost": 915.15,
+   "actual_hours": 79.74,
+   "actual_cost": 969.66
+  },
+  {
+   "date": "2026-09-13",
+   "venue": "JM",
+   "sched_hours": 158.53,
+   "sched_cost": 2051.35,
+   "actual_hours": 173.22,
+   "actual_cost": 2241.39
+  },
+  {
+   "date": "2026-09-13",
+   "venue": "AM",
+   "sched_hours": 221.54,
+   "sched_cost": 2728.64,
+   "actual_hours": 220.58,
+   "actual_cost": 2716.83
+  },
+  {
+   "date": "2026-09-13",
+   "venue": "AC",
+   "sched_hours": 181.82,
+   "sched_cost": 2137.24,
+   "actual_hours": 180.59,
+   "actual_cost": 2122.75
+  },
+  {
+   "date": "2026-09-13",
+   "venue": "AD",
+   "sched_hours": 171.54,
+   "sched_cost": 2205.08,
+   "actual_hours": 190.28,
+   "actual_cost": 2446.02
+  },
+  {
+   "date": "2026-09-13",
+   "venue": "MM",
+   "sched_hours": 148.34,
+   "sched_cost": 1795.23,
+   "actual_hours": 155.88,
+   "actual_cost": 1886.42
+  },
+  {
+   "date": "2026-09-13",
+   "venue": "MC",
+   "sched_hours": 130.84,
+   "sched_cost": 1579.77,
+   "actual_hours": 123.0,
+   "actual_cost": 1485.1
+  },
+  {
+   "date": "2026-09-13",
+   "venue": "NAS",
+   "sched_hours": 150.29,
+   "sched_cost": 1925.08,
+   "actual_hours": 156.96,
+   "actual_cost": 2010.55
+  },
+  {
+   "date": "2026-09-13",
+   "venue": "YM",
+   "sched_hours": 248.05,
+   "sched_cost": 2958.63,
+   "actual_hours": 252.91,
+   "actual_cost": 3016.59
+  },
+  {
+   "date": "2026-09-13",
+   "venue": "SM",
+   "sched_hours": 64.78,
+   "sched_cost": 848.1,
+   "actual_hours": 71.4,
+   "actual_cost": 934.79
+  },
+  {
+   "date": "2026-09-14",
+   "venue": "JM",
+   "sched_hours": 120.11,
+   "sched_cost": 1505.12,
+   "actual_hours": 114.74,
+   "actual_cost": 1437.79
+  },
+  {
+   "date": "2026-09-14",
+   "venue": "AM",
+   "sched_hours": 178.91,
+   "sched_cost": 2350.28,
+   "actual_hours": 178.97,
+   "actual_cost": 2351.06
+  },
+  {
+   "date": "2026-09-14",
+   "venue": "AC",
+   "sched_hours": 147.05,
+   "sched_cost": 1757.14,
+   "actual_hours": 156.04,
+   "actual_cost": 1864.51
+  },
+  {
+   "date": "2026-09-14",
+   "venue": "AD",
+   "sched_hours": 128.64,
+   "sched_cost": 1542.36,
+   "actual_hours": 121.49,
+   "actual_cost": 1456.6
+  },
+  {
+   "date": "2026-09-14",
+   "venue": "MM",
+   "sched_hours": 108.49,
+   "sched_cost": 1263.38,
+   "actual_hours": 118.57,
+   "actual_cost": 1380.82
+  },
+  {
+   "date": "2026-09-14",
+   "venue": "MC",
+   "sched_hours": 99.34,
+   "sched_cost": 1180.99,
+   "actual_hours": 104.64,
+   "actual_cost": 1244.0
+  },
+  {
+   "date": "2026-09-14",
+   "venue": "NAS",
+   "sched_hours": 120.25,
+   "sched_cost": 1441.58,
+   "actual_hours": 123.74,
+   "actual_cost": 1483.37
+  },
+  {
+   "date": "2026-09-14",
+   "venue": "YM",
+   "sched_hours": 196.53,
+   "sched_cost": 2555.32,
+   "actual_hours": 184.94,
+   "actual_cost": 2404.55
+  },
+  {
+   "date": "2026-09-14",
+   "venue": "SM",
+   "sched_hours": 52.03,
+   "sched_cost": 642.53,
+   "actual_hours": 49.9,
+   "actual_cost": 616.3
+  },
+  {
+   "date": "2026-09-15",
+   "venue": "JM",
+   "sched_hours": 120.22,
+   "sched_cost": 1507.01,
+   "actual_hours": 133.73,
+   "actual_cost": 1676.45
+  },
+  {
+   "date": "2026-09-15",
+   "venue": "AM",
+   "sched_hours": 165.39,
+   "sched_cost": 2182.54,
+   "actual_hours": 162.88,
+   "actual_cost": 2149.48
+  },
+  {
+   "date": "2026-09-15",
+   "venue": "AC",
+   "sched_hours": 141.51,
+   "sched_cost": 1816.36,
+   "actual_hours": 153.44,
+   "actual_cost": 1969.4
+  },
+  {
+   "date": "2026-09-15",
+   "venue": "AD",
+   "sched_hours": 142.59,
+   "sched_cost": 1910.66,
+   "actual_hours": 149.31,
+   "actual_cost": 2000.81
+  },
+  {
+   "date": "2026-09-15",
+   "venue": "MM",
+   "sched_hours": 114.47,
+   "sched_cost": 1481.02,
+   "actual_hours": 120.22,
+   "actual_cost": 1555.48
+  },
+  {
+   "date": "2026-09-15",
+   "venue": "MC",
+   "sched_hours": 100.53,
+   "sched_cost": 1266.29,
+   "actual_hours": 109.53,
+   "actual_cost": 1379.63
+  },
+  {
+   "date": "2026-09-15",
+   "venue": "NAS",
+   "sched_hours": 123.36,
+   "sched_cost": 1535.75,
+   "actual_hours": 132.47,
+   "actual_cost": 1649.18
+  },
+  {
+   "date": "2026-09-15",
+   "venue": "YM",
+   "sched_hours": 186.45,
+   "sched_cost": 2381.93,
+   "actual_hours": 183.56,
+   "actual_cost": 2345.01
+  },
+  {
+   "date": "2026-09-15",
+   "venue": "SM",
+   "sched_hours": 52.0,
+   "sched_cost": 663.15,
+   "actual_hours": 53.76,
+   "actual_cost": 685.58
+  },
+  {
+   "date": "2026-09-16",
+   "venue": "JM",
+   "sched_hours": 121.85,
+   "sched_cost": 1470.92,
+   "actual_hours": 116.24,
+   "actual_cost": 1403.18
+  },
+  {
+   "date": "2026-09-16",
+   "venue": "AM",
+   "sched_hours": 170.53,
+   "sched_cost": 2145.26,
+   "actual_hours": 170.11,
+   "actual_cost": 2140.0
+  },
+  {
+   "date": "2026-09-16",
+   "venue": "AC",
+   "sched_hours": 135.54,
+   "sched_cost": 1746.82,
+   "actual_hours": 133.05,
+   "actual_cost": 1714.72
+  },
+  {
+   "date": "2026-09-16",
+   "venue": "AD",
+   "sched_hours": 137.61,
+   "sched_cost": 1694.69,
+   "actual_hours": 130.94,
+   "actual_cost": 1612.6
+  },
+  {
+   "date": "2026-09-16",
+   "venue": "MM",
+   "sched_hours": 109.45,
+   "sched_cost": 1304.01,
+   "actual_hours": 111.08,
+   "actual_cost": 1323.36
+  },
+  {
+   "date": "2026-09-16",
+   "venue": "MC",
+   "sched_hours": 99.41,
+   "sched_cost": 1259.36,
+   "actual_hours": 109.64,
+   "actual_cost": 1388.91
+  },
+  {
+   "date": "2026-09-16",
+   "venue": "NAS",
+   "sched_hours": 120.24,
+   "sched_cost": 1566.87,
+   "actual_hours": 131.57,
+   "actual_cost": 1714.48
+  },
+  {
+   "date": "2026-09-16",
+   "venue": "YM",
+   "sched_hours": 189.53,
+   "sched_cost": 2312.9,
+   "actual_hours": 178.36,
+   "actual_cost": 2176.58
+  },
+  {
+   "date": "2026-09-16",
+   "venue": "SM",
+   "sched_hours": 51.92,
+   "sched_cost": 696.02,
+   "actual_hours": 56.78,
+   "actual_cost": 761.19
+  },
+  {
+   "date": "2026-09-17",
+   "venue": "JM",
+   "sched_hours": 124.25,
+   "sched_cost": 1564.53,
+   "actual_hours": 133.51,
+   "actual_cost": 1681.17
+  },
+  {
+   "date": "2026-09-17",
+   "venue": "AM",
+   "sched_hours": 178.22,
+   "sched_cost": 2127.72,
+   "actual_hours": 174.6,
+   "actual_cost": 2084.52
+  },
+  {
+   "date": "2026-09-17",
+   "venue": "AC",
+   "sched_hours": 141.13,
+   "sched_cost": 1717.84,
+   "actual_hours": 133.4,
+   "actual_cost": 1623.74
+  },
+  {
+   "date": "2026-09-17",
+   "venue": "AD",
+   "sched_hours": 137.13,
+   "sched_cost": 1622.23,
+   "actual_hours": 138.88,
+   "actual_cost": 1642.95
+  },
+  {
+   "date": "2026-09-17",
+   "venue": "MM",
+   "sched_hours": 108.37,
+   "sched_cost": 1381.17,
+   "actual_hours": 104.36,
+   "actual_cost": 1330.03
+  },
+  {
+   "date": "2026-09-17",
+   "venue": "MC",
+   "sched_hours": 94.2,
+   "sched_cost": 1189.6,
+   "actual_hours": 95.23,
+   "actual_cost": 1202.6
+  },
+  {
+   "date": "2026-09-17",
+   "venue": "NAS",
+   "sched_hours": 109.9,
+   "sched_cost": 1293.67,
+   "actual_hours": 116.02,
+   "actual_cost": 1365.72
+  },
+  {
+   "date": "2026-09-17",
+   "venue": "YM",
+   "sched_hours": 191.59,
+   "sched_cost": 2348.6,
+   "actual_hours": 181.83,
+   "actual_cost": 2228.94
+  },
+  {
+   "date": "2026-09-17",
+   "venue": "SM",
+   "sched_hours": 48.32,
+   "sched_cost": 629.29,
+   "actual_hours": 48.27,
+   "actual_cost": 628.55
+  },
+  {
+   "date": "2026-09-18",
+   "venue": "JM",
+   "sched_hours": 196.28,
+   "sched_cost": 2583.81,
+   "actual_hours": 211.07,
+   "actual_cost": 2778.53
+  },
+  {
+   "date": "2026-09-18",
+   "venue": "AM",
+   "sched_hours": 270.12,
+   "sched_cost": 3116.82,
+   "actual_hours": 257.89,
+   "actual_cost": 2975.76
+  },
+  {
+   "date": "2026-09-18",
+   "venue": "AC",
+   "sched_hours": 227.23,
+   "sched_cost": 2772.23,
+   "actual_hours": 254.5,
+   "actual_cost": 3104.85
+  },
+  {
+   "date": "2026-09-18",
+   "venue": "AD",
+   "sched_hours": 216.98,
+   "sched_cost": 2778.05,
+   "actual_hours": 234.47,
+   "actual_cost": 3002.03
+  },
+  {
+   "date": "2026-09-18",
+   "venue": "MM",
+   "sched_hours": 178.67,
+   "sched_cost": 2125.92,
+   "actual_hours": 198.49,
+   "actual_cost": 2361.75
+  },
+  {
+   "date": "2026-09-18",
+   "venue": "MC",
+   "sched_hours": 149.47,
+   "sched_cost": 1756.63,
+   "actual_hours": 144.6,
+   "actual_cost": 1699.41
+  },
+  {
+   "date": "2026-09-18",
+   "venue": "NAS",
+   "sched_hours": 190.33,
+   "sched_cost": 2271.75,
+   "actual_hours": 198.23,
+   "actual_cost": 2366.06
+  },
+  {
+   "date": "2026-09-18",
+   "venue": "YM",
+   "sched_hours": 313.89,
+   "sched_cost": 3715.12,
+   "actual_hours": 338.39,
+   "actual_cost": 4005.05
+  },
+  {
+   "date": "2026-09-18",
+   "venue": "SM",
+   "sched_hours": 80.91,
+   "sched_cost": 949.05,
+   "actual_hours": 86.95,
+   "actual_cost": 1019.87
+  },
+  {
+   "date": "2026-09-19",
+   "venue": "JM",
+   "sched_hours": 207.87,
+   "sched_cost": 2435.42,
+   "actual_hours": 231.49,
+   "actual_cost": 2712.21
+  },
+  {
+   "date": "2026-09-19",
+   "venue": "AM",
+   "sched_hours": 261.77,
+   "sched_cost": 3364.93,
+   "actual_hours": 260.76,
+   "actual_cost": 3351.98
+  },
+  {
+   "date": "2026-09-19",
+   "venue": "AC",
+   "sched_hours": 239.73,
+   "sched_cost": 3099.68,
+   "actual_hours": 242.46,
+   "actual_cost": 3135.01
+  },
+  {
+   "date": "2026-09-19",
+   "venue": "AD",
+   "sched_hours": 200.85,
+   "sched_cost": 2561.79,
+   "actual_hours": 213.77,
+   "actual_cost": 2726.54
+  },
+  {
+   "date": "2026-09-19",
+   "venue": "MM",
+   "sched_hours": 163.78,
+   "sched_cost": 2162.06,
+   "actual_hours": 176.73,
+   "actual_cost": 2332.96
+  },
+  {
+   "date": "2026-09-19",
+   "venue": "MC",
+   "sched_hours": 161.68,
+   "sched_cost": 2177.52,
+   "actual_hours": 155.51,
+   "actual_cost": 2094.32
+  },
+  {
+   "date": "2026-09-19",
+   "venue": "NAS",
+   "sched_hours": 193.11,
+   "sched_cost": 2386.21,
+   "actual_hours": 193.59,
+   "actual_cost": 2392.16
+  },
+  {
+   "date": "2026-09-19",
+   "venue": "YM",
+   "sched_hours": 300.62,
+   "sched_cost": 3662.27,
+   "actual_hours": 309.96,
+   "actual_cost": 3776.07
+  },
+  {
+   "date": "2026-09-19",
+   "venue": "SM",
+   "sched_hours": 83.47,
+   "sched_cost": 977.48,
+   "actual_hours": 90.81,
+   "actual_cost": 1063.51
+  },
+  {
+   "date": "2026-09-20",
+   "venue": "JM",
+   "sched_hours": 172.41,
+   "sched_cost": 2268.46,
+   "actual_hours": 181.79,
+   "actual_cost": 2391.87
+  },
+  {
+   "date": "2026-09-20",
+   "venue": "AM",
+   "sched_hours": 233.76,
+   "sched_cost": 3031.31,
+   "actual_hours": 238.06,
+   "actual_cost": 3087.05
+  },
+  {
+   "date": "2026-09-20",
+   "venue": "AC",
+   "sched_hours": 195.51,
+   "sched_cost": 2564.4,
+   "actual_hours": 193.28,
+   "actual_cost": 2535.2
+  },
+  {
+   "date": "2026-09-20",
+   "venue": "AD",
+   "sched_hours": 174.23,
+   "sched_cost": 2155.47,
+   "actual_hours": 178.94,
+   "actual_cost": 2213.73
+  },
+  {
+   "date": "2026-09-20",
+   "venue": "MM",
+   "sched_hours": 145.15,
+   "sched_cost": 1916.47,
+   "actual_hours": 143.45,
+   "actual_cost": 1894.07
+  },
+  {
+   "date": "2026-09-20",
+   "venue": "MC",
+   "sched_hours": 135.7,
+   "sched_cost": 1799.76,
+   "actual_hours": 129.67,
+   "actual_cost": 1719.85
+  },
+  {
+   "date": "2026-09-20",
+   "venue": "NAS",
+   "sched_hours": 146.56,
+   "sched_cost": 1864.37,
+   "actual_hours": 150.03,
+   "actual_cost": 1908.46
+  },
+  {
+   "date": "2026-09-20",
+   "venue": "YM",
+   "sched_hours": 245.22,
+   "sched_cost": 3237.44,
+   "actual_hours": 231.78,
+   "actual_cost": 3059.92
+  },
+  {
+   "date": "2026-09-20",
+   "venue": "SM",
+   "sched_hours": 62.28,
+   "sched_cost": 815.6,
+   "actual_hours": 60.92,
+   "actual_cost": 797.81
+  },
+  {
+   "date": "2026-09-21",
+   "venue": "JM",
+   "sched_hours": 122.94,
+   "sched_cost": 1586.23,
+   "actual_hours": 135.05,
+   "actual_cost": 1742.41
+  },
+  {
+   "date": "2026-09-21",
+   "venue": "AM",
+   "sched_hours": 170.63,
+   "sched_cost": 2285.79,
+   "actual_hours": 160.7,
+   "actual_cost": 2152.82
+  },
+  {
+   "date": "2026-09-21",
+   "venue": "AC",
+   "sched_hours": 134.55,
+   "sched_cost": 1678.78,
+   "actual_hours": 143.91,
+   "actual_cost": 1795.64
+  },
+  {
+   "date": "2026-09-21",
+   "venue": "AD",
+   "sched_hours": 138.52,
+   "sched_cost": 1771.98,
+   "actual_hours": 147.43,
+   "actual_cost": 1885.93
+  },
+  {
+   "date": "2026-09-21",
+   "venue": "MM",
+   "sched_hours": 108.71,
+   "sched_cost": 1270.4,
+   "actual_hours": 117.7,
+   "actual_cost": 1375.5
+  },
+  {
+   "date": "2026-09-21",
+   "venue": "MC",
+   "sched_hours": 96.78,
+   "sched_cost": 1172.22,
+   "actual_hours": 103.02,
+   "actual_cost": 1247.85
+  },
+  {
+   "date": "2026-09-21",
+   "venue": "NAS",
+   "sched_hours": 118.48,
+   "sched_cost": 1488.29,
+   "actual_hours": 121.46,
+   "actual_cost": 1525.77
+  },
+  {
+   "date": "2026-09-21",
+   "venue": "YM",
+   "sched_hours": 190.67,
+   "sched_cost": 2318.9,
+   "actual_hours": 204.84,
+   "actual_cost": 2491.12
+  },
+  {
+   "date": "2026-09-21",
+   "venue": "SM",
+   "sched_hours": 51.58,
+   "sched_cost": 619.1,
+   "actual_hours": 51.0,
+   "actual_cost": 612.15
+  },
+  {
+   "date": "2026-09-22",
+   "venue": "JM",
+   "sched_hours": 119.3,
+   "sched_cost": 1400.47,
+   "actual_hours": 116.28,
+   "actual_cost": 1364.99
+  },
+  {
+   "date": "2026-09-22",
+   "venue": "AM",
+   "sched_hours": 176.65,
+   "sched_cost": 2096.94,
+   "actual_hours": 190.29,
+   "actual_cost": 2258.82
+  },
+  {
+   "date": "2026-09-22",
+   "venue": "AC",
+   "sched_hours": 137.0,
+   "sched_cost": 1774.1,
+   "actual_hours": 140.73,
+   "actual_cost": 1822.28
+  },
+  {
+   "date": "2026-09-22",
+   "venue": "AD",
+   "sched_hours": 142.39,
+   "sched_cost": 1718.03,
+   "actual_hours": 147.29,
+   "actual_cost": 1777.19
+  },
+  {
+   "date": "2026-09-22",
+   "venue": "MM",
+   "sched_hours": 103.1,
+   "sched_cost": 1232.61,
+   "actual_hours": 100.52,
+   "actual_cost": 1201.72
+  },
+  {
+   "date": "2026-09-22",
+   "venue": "MC",
+   "sched_hours": 96.22,
+   "sched_cost": 1209.31,
+   "actual_hours": 90.69,
+   "actual_cost": 1139.83
+  },
+  {
+   "date": "2026-09-22",
+   "venue": "NAS",
+   "sched_hours": 113.72,
+   "sched_cost": 1433.68,
+   "actual_hours": 126.84,
+   "actual_cost": 1599.09
+  },
+  {
+   "date": "2026-09-22",
+   "venue": "YM",
+   "sched_hours": 197.58,
+   "sched_cost": 2615.42,
+   "actual_hours": 190.22,
+   "actual_cost": 2517.94
+  },
+  {
+   "date": "2026-09-22",
+   "venue": "SM",
+   "sched_hours": 50.17,
+   "sched_cost": 634.61,
+   "actual_hours": 55.05,
+   "actual_cost": 696.23
+  },
+  {
+   "date": "2026-09-23",
+   "venue": "JM",
+   "sched_hours": 125.08,
+   "sched_cost": 1484.54,
+   "actual_hours": 127.49,
+   "actual_cost": 1513.17
+  },
+  {
+   "date": "2026-09-23",
+   "venue": "AM",
+   "sched_hours": 165.41,
+   "sched_cost": 2060.28,
+   "actual_hours": 183.51,
+   "actual_cost": 2285.66
+  },
+  {
+   "date": "2026-09-23",
+   "venue": "AC",
+   "sched_hours": 148.38,
+   "sched_cost": 1728.39,
+   "actual_hours": 150.18,
+   "actual_cost": 1749.36
+  },
+  {
+   "date": "2026-09-23",
+   "venue": "AD",
+   "sched_hours": 136.25,
+   "sched_cost": 1607.51,
+   "actual_hours": 129.39,
+   "actual_cost": 1526.58
+  },
+  {
+   "date": "2026-09-23",
+   "venue": "MM",
+   "sched_hours": 109.75,
+   "sched_cost": 1480.23,
+   "actual_hours": 109.16,
+   "actual_cost": 1472.37
+  },
+  {
+   "date": "2026-09-23",
+   "venue": "MC",
+   "sched_hours": 95.41,
+   "sched_cost": 1212.92,
+   "actual_hours": 102.81,
+   "actual_cost": 1307.04
+  },
+  {
+   "date": "2026-09-23",
+   "venue": "NAS",
+   "sched_hours": 121.71,
+   "sched_cost": 1526.9,
+   "actual_hours": 119.35,
+   "actual_cost": 1497.32
+  },
+  {
+   "date": "2026-09-23",
+   "venue": "YM",
+   "sched_hours": 191.31,
+   "sched_cost": 2529.18,
+   "actual_hours": 195.08,
+   "actual_cost": 2578.98
+  },
+  {
+   "date": "2026-09-23",
+   "venue": "SM",
+   "sched_hours": 53.48,
+   "sched_cost": 681.49,
+   "actual_hours": 53.21,
+   "actual_cost": 678.07
+  },
+  {
+   "date": "2026-09-24",
+   "venue": "JM",
+   "sched_hours": 127.4,
+   "sched_cost": 1706.61,
+   "actual_hours": 136.73,
+   "actual_cost": 1831.56
+  },
+  {
+   "date": "2026-09-24",
+   "venue": "AM",
+   "sched_hours": 169.04,
+   "sched_cost": 2167.26,
+   "actual_hours": 165.32,
+   "actual_cost": 2119.55
+  },
+  {
+   "date": "2026-09-24",
+   "venue": "AC",
+   "sched_hours": 135.89,
+   "sched_cost": 1583.14,
+   "actual_hours": 131.99,
+   "actual_cost": 1537.68
+  },
+  {
+   "date": "2026-09-24",
+   "venue": "AD",
+   "sched_hours": 125.17,
+   "sched_cost": 1588.08,
+   "actual_hours": 127.81,
+   "actual_cost": 1621.57
+  },
+  {
+   "date": "2026-09-24",
+   "venue": "MM",
+   "sched_hours": 105.84,
+   "sched_cost": 1366.86,
+   "actual_hours": 103.9,
+   "actual_cost": 1341.8
+  },
+  {
+   "date": "2026-09-24",
+   "venue": "MC",
+   "sched_hours": 103.16,
+   "sched_cost": 1328.18,
+   "actual_hours": 105.4,
+   "actual_cost": 1357.04
+  },
+  {
+   "date": "2026-09-24",
+   "venue": "NAS",
+   "sched_hours": 123.77,
+   "sched_cost": 1578.12,
+   "actual_hours": 133.9,
+   "actual_cost": 1707.22
+  },
+  {
+   "date": "2026-09-24",
+   "venue": "YM",
+   "sched_hours": 196.66,
+   "sched_cost": 2428.85,
+   "actual_hours": 217.92,
+   "actual_cost": 2691.32
+  },
+  {
+   "date": "2026-09-24",
+   "venue": "SM",
+   "sched_hours": 50.53,
+   "sched_cost": 672.91,
+   "actual_hours": 53.39,
+   "actual_cost": 710.97
+  },
+  {
+   "date": "2026-09-25",
+   "venue": "JM",
+   "sched_hours": 208.06,
+   "sched_cost": 2461.75,
+   "actual_hours": 198.25,
+   "actual_cost": 2345.68
+  },
+  {
+   "date": "2026-09-25",
+   "venue": "AM",
+   "sched_hours": 272.16,
+   "sched_cost": 3439.63,
+   "actual_hours": 292.52,
+   "actual_cost": 3696.96
+  },
+  {
+   "date": "2026-09-25",
+   "venue": "AC",
+   "sched_hours": 219.75,
+   "sched_cost": 2829.81,
+   "actual_hours": 211.48,
+   "actual_cost": 2723.36
+  },
+  {
+   "date": "2026-09-25",
+   "venue": "AD",
+   "sched_hours": 218.37,
+   "sched_cost": 2729.81,
+   "actual_hours": 242.32,
+   "actual_cost": 3029.22
+  },
+  {
+   "date": "2026-09-25",
+   "venue": "MM",
+   "sched_hours": 172.73,
+   "sched_cost": 2000.12,
+   "actual_hours": 164.86,
+   "actual_cost": 1909.07
+  },
+  {
+   "date": "2026-09-25",
+   "venue": "MC",
+   "sched_hours": 158.14,
+   "sched_cost": 1897.78,
+   "actual_hours": 157.83,
+   "actual_cost": 1894.02
+  },
+  {
+   "date": "2026-09-25",
+   "venue": "NAS",
+   "sched_hours": 176.12,
+   "sched_cost": 2319.89,
+   "actual_hours": 196.05,
+   "actual_cost": 2582.37
+  },
+  {
+   "date": "2026-09-25",
+   "venue": "YM",
+   "sched_hours": 308.88,
+   "sched_cost": 4169.59,
+   "actual_hours": 343.21,
+   "actual_cost": 4633.0
+  },
+  {
+   "date": "2026-09-25",
+   "venue": "SM",
+   "sched_hours": 81.6,
+   "sched_cost": 944.96,
+   "actual_hours": 80.66,
+   "actual_cost": 934.1
+  },
+  {
+   "date": "2026-09-26",
+   "venue": "JM",
+   "sched_hours": 206.21,
+   "sched_cost": 2640.09,
+   "actual_hours": 211.3,
+   "actual_cost": 2705.28
+  },
+  {
+   "date": "2026-09-26",
+   "venue": "AM",
+   "sched_hours": 294.58,
+   "sched_cost": 3732.55,
+   "actual_hours": 286.53,
+   "actual_cost": 3630.53
+  },
+  {
+   "date": "2026-09-26",
+   "venue": "AC",
+   "sched_hours": 230.08,
+   "sched_cost": 2687.89,
+   "actual_hours": 236.64,
+   "actual_cost": 2764.53
+  },
+  {
+   "date": "2026-09-26",
+   "venue": "AD",
+   "sched_hours": 208.49,
+   "sched_cost": 2677.08,
+   "actual_hours": 208.49,
+   "actual_cost": 2677.06
+  },
+  {
+   "date": "2026-09-26",
+   "venue": "MM",
+   "sched_hours": 181.03,
+   "sched_cost": 2332.99,
+   "actual_hours": 180.91,
+   "actual_cost": 2331.5
+  },
+  {
+   "date": "2026-09-26",
+   "venue": "MC",
+   "sched_hours": 155.11,
+   "sched_cost": 2036.15,
+   "actual_hours": 172.19,
+   "actual_cost": 2260.4
+  },
+  {
+   "date": "2026-09-26",
+   "venue": "NAS",
+   "sched_hours": 187.4,
+   "sched_cost": 2272.93,
+   "actual_hours": 191.49,
+   "actual_cost": 2322.64
+  },
+  {
+   "date": "2026-09-26",
+   "venue": "YM",
+   "sched_hours": 298.71,
+   "sched_cost": 3676.61,
+   "actual_hours": 332.95,
+   "actual_cost": 4098.08
+  },
+  {
+   "date": "2026-09-26",
+   "venue": "SM",
+   "sched_hours": 79.94,
+   "sched_cost": 1024.44,
+   "actual_hours": 89.36,
+   "actual_cost": 1145.18
+  },
+  {
+   "date": "2026-09-27",
+   "venue": "JM",
+   "sched_hours": 163.44,
+   "sched_cost": 1940.86,
+   "actual_hours": 165.79,
+   "actual_cost": 1968.78
+  },
+  {
+   "date": "2026-09-27",
+   "venue": "AM",
+   "sched_hours": 223.38,
+   "sched_cost": 2848.33,
+   "actual_hours": 240.4,
+   "actual_cost": 3065.26
+  },
+  {
+   "date": "2026-09-27",
+   "venue": "AC",
+   "sched_hours": 190.52,
+   "sched_cost": 2400.2,
+   "actual_hours": 186.07,
+   "actual_cost": 2344.13
+  },
+  {
+   "date": "2026-09-27",
+   "venue": "AD",
+   "sched_hours": 183.15,
+   "sched_cost": 2361.93,
+   "actual_hours": 186.6,
+   "actual_cost": 2406.48
+  },
+  {
+   "date": "2026-09-27",
+   "venue": "MM",
+   "sched_hours": 133.82,
+   "sched_cost": 1701.85,
+   "actual_hours": 149.23,
+   "actual_cost": 1897.85
+  },
+  {
+   "date": "2026-09-27",
+   "venue": "MC",
+   "sched_hours": 125.55,
+   "sched_cost": 1582.09,
+   "actual_hours": 121.59,
+   "actual_cost": 1532.27
+  },
+  {
+   "date": "2026-09-27",
+   "venue": "NAS",
+   "sched_hours": 152.74,
+   "sched_cost": 2059.57,
+   "actual_hours": 146.13,
+   "actual_cost": 1970.55
+  },
+  {
+   "date": "2026-09-27",
+   "venue": "YM",
+   "sched_hours": 262.79,
+   "sched_cost": 3083.78,
+   "actual_hours": 268.85,
+   "actual_cost": 3154.89
+  },
+  {
+   "date": "2026-09-27",
+   "venue": "SM",
+   "sched_hours": 67.86,
+   "sched_cost": 877.64,
+   "actual_hours": 69.88,
+   "actual_cost": 903.72
+  },
+  {
+   "date": "2026-09-28",
+   "venue": "JM",
+   "sched_hours": 125.73,
+   "sched_cost": 1655.85,
+   "actual_hours": 124.38,
+   "actual_cost": 1638.0
+  },
+  {
+   "date": "2026-09-28",
+   "venue": "AM",
+   "sched_hours": 186.97,
+   "sched_cost": 2356.25,
+   "actual_hours": 183.95,
+   "actual_cost": 2318.25
+  },
+  {
+   "date": "2026-09-28",
+   "venue": "AC",
+   "sched_hours": 140.15,
+   "sched_cost": 1754.13,
+   "actual_hours": 154.99,
+   "actual_cost": 1939.96
+  },
+  {
+   "date": "2026-09-28",
+   "venue": "AD",
+   "sched_hours": 140.67,
+   "sched_cost": 1695.38,
+   "actual_hours": 154.1,
+   "actual_cost": 1857.33
+  },
+  {
+   "date": "2026-09-28",
+   "venue": "MM",
+   "sched_hours": 113.01,
+   "sched_cost": 1510.75,
+   "actual_hours": 114.67,
+   "actual_cost": 1532.95
+  },
+  {
+   "date": "2026-09-28",
+   "venue": "MC",
+   "sched_hours": 100.57,
+   "sched_cost": 1213.48,
+   "actual_hours": 109.39,
+   "actual_cost": 1319.9
+  },
+  {
+   "date": "2026-09-28",
+   "venue": "NAS",
+   "sched_hours": 114.1,
+   "sched_cost": 1540.08,
+   "actual_hours": 119.31,
+   "actual_cost": 1610.38
+  },
+  {
+   "date": "2026-09-28",
+   "venue": "YM",
+   "sched_hours": 192.3,
+   "sched_cost": 2418.64,
+   "actual_hours": 185.91,
+   "actual_cost": 2338.21
+  },
+  {
+   "date": "2026-09-28",
+   "venue": "SM",
+   "sched_hours": 49.21,
+   "sched_cost": 619.38,
+   "actual_hours": 51.14,
+   "actual_cost": 643.75
+  },
+  {
+   "date": "2026-09-29",
+   "venue": "JM",
+   "sched_hours": 124.85,
+   "sched_cost": 1482.85,
+   "actual_hours": 124.59,
+   "actual_cost": 1479.77
+  },
+  {
+   "date": "2026-09-29",
+   "venue": "AM",
+   "sched_hours": 180.41,
+   "sched_cost": 2158.93,
+   "actual_hours": 188.15,
+   "actual_cost": 2251.6
+  },
+  {
+   "date": "2026-09-29",
+   "venue": "AC",
+   "sched_hours": 147.51,
+   "sched_cost": 1916.05,
+   "actual_hours": 139.82,
+   "actual_cost": 1816.14
+  },
+  {
+   "date": "2026-09-29",
+   "venue": "AD",
+   "sched_hours": 137.59,
+   "sched_cost": 1688.51,
+   "actual_hours": 149.43,
+   "actual_cost": 1833.81
+  },
+  {
+   "date": "2026-09-29",
+   "venue": "MM",
+   "sched_hours": 111.19,
+   "sched_cost": 1496.85,
+   "actual_hours": 120.95,
+   "actual_cost": 1628.18
+  },
+  {
+   "date": "2026-09-29",
+   "venue": "MC",
+   "sched_hours": 100.41,
+   "sched_cost": 1255.56,
+   "actual_hours": 95.05,
+   "actual_cost": 1188.59
+  },
+  {
+   "date": "2026-09-29",
+   "venue": "NAS",
+   "sched_hours": 118.61,
+   "sched_cost": 1571.39,
+   "actual_hours": 130.06,
+   "actual_cost": 1723.1
+  },
+  {
+   "date": "2026-09-29",
+   "venue": "YM",
+   "sched_hours": 191.05,
+   "sched_cost": 2371.67,
+   "actual_hours": 197.67,
+   "actual_cost": 2453.9
+  },
+  {
+   "date": "2026-09-29",
+   "venue": "SM",
+   "sched_hours": 51.71,
+   "sched_cost": 662.38,
+   "actual_hours": 52.42,
+   "actual_cost": 671.52
+  },
+  {
+   "date": "2026-09-30",
+   "venue": "JM",
+   "sched_hours": 119.86,
+   "sched_cost": 1610.71,
+   "actual_hours": 122.8,
+   "actual_cost": 1650.18
+  },
+  {
+   "date": "2026-09-30",
+   "venue": "AM",
+   "sched_hours": 172.08,
+   "sched_cost": 2202.52,
+   "actual_hours": 183.21,
+   "actual_cost": 2344.99
+  },
+  {
+   "date": "2026-09-30",
+   "venue": "AC",
+   "sched_hours": 148.94,
+   "sched_cost": 1968.8,
+   "actual_hours": 162.85,
+   "actual_cost": 2152.72
+  },
+  {
+   "date": "2026-09-30",
+   "venue": "AD",
+   "sched_hours": 131.84,
+   "sched_cost": 1705.65,
+   "actual_hours": 131.44,
+   "actual_cost": 1700.53
+  },
+  {
+   "date": "2026-09-30",
+   "venue": "MM",
+   "sched_hours": 112.57,
+   "sched_cost": 1302.62,
+   "actual_hours": 123.49,
+   "actual_cost": 1429.02
+  },
+  {
+   "date": "2026-09-30",
+   "venue": "MC",
+   "sched_hours": 94.75,
+   "sched_cost": 1264.1,
+   "actual_hours": 99.83,
+   "actual_cost": 1331.87
+  },
+  {
+   "date": "2026-09-30",
+   "venue": "NAS",
+   "sched_hours": 124.91,
+   "sched_cost": 1544.88,
+   "actual_hours": 134.21,
+   "actual_cost": 1659.85
+  },
+  {
+   "date": "2026-09-30",
+   "venue": "YM",
+   "sched_hours": 182.36,
+   "sched_cost": 2415.41,
+   "actual_hours": 192.22,
+   "actual_cost": 2546.03
+  },
+  {
+   "date": "2026-09-30",
+   "venue": "SM",
+   "sched_hours": 49.86,
+   "sched_cost": 663.5,
+   "actual_hours": 53.1,
+   "actual_cost": 706.58
+  },
+  {
+   "date": "2026-10-01",
+   "venue": "JM",
+   "sched_hours": 118.06,
+   "sched_cost": 1426.99,
+   "actual_hours": 127.9,
+   "actual_cost": 1545.86
+  },
+  {
+   "date": "2026-10-01",
+   "venue": "AM",
+   "sched_hours": 172.92,
+   "sched_cost": 2172.26,
+   "actual_hours": 167.07,
+   "actual_cost": 2098.84
+  },
+  {
+   "date": "2026-10-01",
+   "venue": "AC",
+   "sched_hours": 143.57,
+   "sched_cost": 1699.88,
+   "actual_hours": 155.44,
+   "actual_cost": 1840.38
+  },
+  {
+   "date": "2026-10-01",
+   "venue": "AD",
+   "sched_hours": 126.52,
+   "sched_cost": 1611.74,
+   "actual_hours": 138.76,
+   "actual_cost": 1767.68
+  },
+  {
+   "date": "2026-10-01",
+   "venue": "MM",
+   "sched_hours": 105.12,
+   "sched_cost": 1238.96,
+   "actual_hours": 116.08,
+   "actual_cost": 1368.2
+  },
+  {
+   "date": "2026-10-01",
+   "venue": "MC",
+   "sched_hours": 99.95,
+   "sched_cost": 1200.52,
+   "actual_hours": 98.53,
+   "actual_cost": 1183.37
+  },
+  {
+   "date": "2026-10-01",
+   "venue": "NAS",
+   "sched_hours": 109.63,
+   "sched_cost": 1458.28,
+   "actual_hours": 118.93,
+   "actual_cost": 1581.99
+  },
+  {
+   "date": "2026-10-01",
+   "venue": "YM",
+   "sched_hours": 197.08,
+   "sched_cost": 2440.55,
+   "actual_hours": 190.86,
+   "actual_cost": 2363.52
+  },
+  {
+   "date": "2026-10-01",
+   "venue": "SM",
+   "sched_hours": 49.21,
+   "sched_cost": 628.81,
+   "actual_hours": 51.46,
+   "actual_cost": 657.59
+  },
+  {
+   "date": "2026-10-02",
+   "venue": "JM",
+   "sched_hours": 197.47,
+   "sched_cost": 2604.75,
+   "actual_hours": 194.51,
+   "actual_cost": 2565.72
+  },
+  {
+   "date": "2026-10-02",
+   "venue": "AM",
+   "sched_hours": 268.16,
+   "sched_cost": 3343.02,
+   "actual_hours": 270.64,
+   "actual_cost": 3373.93
+  },
+  {
+   "date": "2026-10-02",
+   "venue": "AC",
+   "sched_hours": 218.22,
+   "sched_cost": 2760.36,
+   "actual_hours": 227.59,
+   "actual_cost": 2878.91
+  },
+  {
+   "date": "2026-10-02",
+   "venue": "AD",
+   "sched_hours": 226.59,
+   "sched_cost": 3049.03,
+   "actual_hours": 225.04,
+   "actual_cost": 3028.12
+  },
+  {
+   "date": "2026-10-02",
+   "venue": "MM",
+   "sched_hours": 176.48,
+   "sched_cost": 2229.24,
+   "actual_hours": 174.61,
+   "actual_cost": 2205.62
+  },
+  {
+   "date": "2026-10-02",
+   "venue": "MC",
+   "sched_hours": 163.48,
+   "sched_cost": 1896.09,
+   "actual_hours": 175.59,
+   "actual_cost": 2036.48
+  },
+  {
+   "date": "2026-10-02",
+   "venue": "NAS",
+   "sched_hours": 188.78,
+   "sched_cost": 2512.33,
+   "actual_hours": 194.33,
+   "actual_cost": 2586.23
+  },
+  {
+   "date": "2026-10-02",
+   "venue": "YM",
+   "sched_hours": 297.21,
+   "sched_cost": 3778.79,
+   "actual_hours": 322.12,
+   "actual_cost": 4095.44
+  },
+  {
+   "date": "2026-10-02",
+   "venue": "SM",
+   "sched_hours": 78.23,
+   "sched_cost": 996.79,
+   "actual_hours": 82.5,
+   "actual_cost": 1051.2
+  },
+  {
+   "date": "2026-10-03",
+   "venue": "JM",
+   "sched_hours": 204.14,
+   "sched_cost": 2616.77,
+   "actual_hours": 218.38,
+   "actual_cost": 2799.33
+  },
+  {
+   "date": "2026-10-03",
+   "venue": "AM",
+   "sched_hours": 291.72,
+   "sched_cost": 3881.82,
+   "actual_hours": 307.2,
+   "actual_cost": 4087.89
+  },
+  {
+   "date": "2026-10-03",
+   "venue": "AC",
+   "sched_hours": 230.42,
+   "sched_cost": 2853.02,
+   "actual_hours": 229.41,
+   "actual_cost": 2840.49
+  },
+  {
+   "date": "2026-10-03",
+   "venue": "AD",
+   "sched_hours": 214.99,
+   "sched_cost": 2511.19,
+   "actual_hours": 230.44,
+   "actual_cost": 2691.56
+  },
+  {
+   "date": "2026-10-03",
+   "venue": "MM",
+   "sched_hours": 168.19,
+   "sched_cost": 1993.3,
+   "actual_hours": 180.73,
+   "actual_cost": 2141.9
+  },
+  {
+   "date": "2026-10-03",
+   "venue": "MC",
+   "sched_hours": 151.82,
+   "sched_cost": 2040.96,
+   "actual_hours": 157.45,
+   "actual_cost": 2116.66
+  },
+  {
+   "date": "2026-10-03",
+   "venue": "NAS",
+   "sched_hours": 186.92,
+   "sched_cost": 2460.08,
+   "actual_hours": 206.44,
+   "actual_cost": 2716.98
+  },
+  {
+   "date": "2026-10-03",
+   "venue": "YM",
+   "sched_hours": 296.03,
+   "sched_cost": 3689.66,
+   "actual_hours": 322.21,
+   "actual_cost": 4015.99
+  },
+  {
+   "date": "2026-10-03",
+   "venue": "SM",
+   "sched_hours": 83.01,
+   "sched_cost": 1010.88,
+   "actual_hours": 89.19,
+   "actual_cost": 1086.07
+  },
+  {
+   "date": "2026-10-04",
+   "venue": "JM",
+   "sched_hours": 154.27,
+   "sched_cost": 1817.54,
+   "actual_hours": 171.75,
+   "actual_cost": 2023.5
+  },
+  {
+   "date": "2026-10-04",
+   "venue": "AM",
+   "sched_hours": 241.54,
+   "sched_cost": 3127.62,
+   "actual_hours": 264.45,
+   "actual_cost": 3424.19
+  },
+  {
+   "date": "2026-10-04",
+   "venue": "AC",
+   "sched_hours": 195.86,
+   "sched_cost": 2567.59,
+   "actual_hours": 218.21,
+   "actual_cost": 2860.58
+  },
+  {
+   "date": "2026-10-04",
+   "venue": "AD",
+   "sched_hours": 170.29,
+   "sched_cost": 1963.06,
+   "actual_hours": 184.31,
+   "actual_cost": 2124.67
+  },
+  {
+   "date": "2026-10-04",
+   "venue": "MM",
+   "sched_hours": 141.53,
+   "sched_cost": 1818.11,
+   "actual_hours": 144.63,
+   "actual_cost": 1857.86
+  },
+  {
+   "date": "2026-10-04",
+   "venue": "MC",
+   "sched_hours": 132.98,
+   "sched_cost": 1747.97,
+   "actual_hours": 138.99,
+   "actual_cost": 1827.01
+  },
+  {
+   "date": "2026-10-04",
+   "venue": "NAS",
+   "sched_hours": 160.5,
+   "sched_cost": 1920.86,
+   "actual_hours": 154.0,
+   "actual_cost": 1843.07
+  },
+  {
+   "date": "2026-10-04",
+   "venue": "YM",
+   "sched_hours": 233.58,
+   "sched_cost": 2948.48,
+   "actual_hours": 256.75,
+   "actual_cost": 3240.85
+  },
+  {
+   "date": "2026-10-04",
+   "venue": "SM",
+   "sched_hours": 68.57,
+   "sched_cost": 797.26,
+   "actual_hours": 67.19,
+   "actual_cost": 781.19
+  },
+  {
+   "date": "2026-10-05",
+   "venue": "JM",
+   "sched_hours": 130.96,
+   "sched_cost": 1585.13,
+   "actual_hours": 144.53,
+   "actual_cost": 1749.5
+  },
+  {
+   "date": "2026-10-05",
+   "venue": "AM",
+   "sched_hours": 173.69,
+   "sched_cost": 2326.21,
+   "actual_hours": 167.64,
+   "actual_cost": 2245.16
+  },
+  {
+   "date": "2026-10-05",
+   "venue": "AC",
+   "sched_hours": 138.66,
+   "sched_cost": 1621.51,
+   "actual_hours": 142.63,
+   "actual_cost": 1668.01
+  },
+  {
+   "date": "2026-10-05",
+   "venue": "AD",
+   "sched_hours": 140.81,
+   "sched_cost": 1747.03,
+   "actual_hours": 135.8,
+   "actual_cost": 1684.87
+  },
+  {
+   "date": "2026-10-05",
+   "venue": "MM",
+   "sched_hours": 111.29,
+   "sched_cost": 1490.41,
+   "actual_hours": 119.5,
+   "actual_cost": 1600.35
+  },
+  {
+   "date": "2026-10-05",
+   "venue": "MC",
+   "sched_hours": 99.4,
+   "sched_cost": 1173.79,
+   "actual_hours": 106.71,
+   "actual_cost": 1260.19
+  },
+  {
+   "date": "2026-10-05",
+   "venue": "NAS",
+   "sched_hours": 115.9,
+   "sched_cost": 1446.26,
+   "actual_hours": 111.01,
+   "actual_cost": 1385.26
+  },
+  {
+   "date": "2026-10-05",
+   "venue": "YM",
+   "sched_hours": 190.23,
+   "sched_cost": 2200.12,
+   "actual_hours": 211.4,
+   "actual_cost": 2444.93
+  },
+  {
+   "date": "2026-10-05",
+   "venue": "SM",
+   "sched_hours": 49.38,
+   "sched_cost": 661.7,
+   "actual_hours": 50.35,
+   "actual_cost": 674.81
+  },
+  {
+   "date": "2026-10-06",
+   "venue": "JM",
+   "sched_hours": 131.48,
+   "sched_cost": 1692.31,
+   "actual_hours": 125.94,
+   "actual_cost": 1621.04
+  },
+  {
+   "date": "2026-10-06",
+   "venue": "AM",
+   "sched_hours": 176.85,
+   "sched_cost": 2160.69,
+   "actual_hours": 197.37,
+   "actual_cost": 2411.36
+  },
+  {
+   "date": "2026-10-06",
+   "venue": "AC",
+   "sched_hours": 140.42,
+   "sched_cost": 1649.13,
+   "actual_hours": 136.79,
+   "actual_cost": 1606.52
+  },
+  {
+   "date": "2026-10-06",
+   "venue": "AD",
+   "sched_hours": 140.11,
+   "sched_cost": 1797.03,
+   "actual_hours": 143.17,
+   "actual_cost": 1836.29
+  },
+  {
+   "date": "2026-10-06",
+   "venue": "MM",
+   "sched_hours": 110.88,
+   "sched_cost": 1279.83,
+   "actual_hours": 116.14,
+   "actual_cost": 1340.61
+  },
+  {
+   "date": "2026-10-06",
+   "venue": "MC",
+   "sched_hours": 104.27,
+   "sched_cost": 1225.4,
+   "actual_hours": 102.59,
+   "actual_cost": 1205.6
+  },
+  {
+   "date": "2026-10-06",
+   "venue": "NAS",
+   "sched_hours": 118.21,
+   "sched_cost": 1540.37,
+   "actual_hours": 112.58,
+   "actual_cost": 1466.97
+  },
+  {
+   "date": "2026-10-06",
+   "venue": "YM",
+   "sched_hours": 185.12,
+   "sched_cost": 2450.94,
+   "actual_hours": 181.21,
+   "actual_cost": 2399.16
+  },
+  {
+   "date": "2026-10-06",
+   "venue": "SM",
+   "sched_hours": 49.1,
+   "sched_cost": 653.06,
+   "actual_hours": 47.46,
+   "actual_cost": 631.22
+  },
+  {
+   "date": "2026-10-07",
+   "venue": "JM",
+   "sched_hours": 117.35,
+   "sched_cost": 1383.45,
+   "actual_hours": 128.44,
+   "actual_cost": 1514.2
+  },
+  {
+   "date": "2026-10-07",
+   "venue": "AM",
+   "sched_hours": 167.24,
+   "sched_cost": 1981.58,
+   "actual_hours": 164.75,
+   "actual_cost": 1952.09
+  },
+  {
+   "date": "2026-10-07",
+   "venue": "AC",
+   "sched_hours": 145.36,
+   "sched_cost": 1675.94,
+   "actual_hours": 137.31,
+   "actual_cost": 1583.16
+  },
+  {
+   "date": "2026-10-07",
+   "venue": "AD",
+   "sched_hours": 139.09,
+   "sched_cost": 1689.56,
+   "actual_hours": 136.7,
+   "actual_cost": 1660.55
+  },
+  {
+   "date": "2026-10-07",
+   "venue": "MM",
+   "sched_hours": 104.16,
+   "sched_cost": 1352.39,
+   "actual_hours": 98.9,
+   "actual_cost": 1284.01
+  },
+  {
+   "date": "2026-10-07",
+   "venue": "MC",
+   "sched_hours": 100.82,
+   "sched_cost": 1255.41,
+   "actual_hours": 108.3,
+   "actual_cost": 1348.59
+  },
+  {
+   "date": "2026-10-07",
+   "venue": "NAS",
+   "sched_hours": 121.52,
+   "sched_cost": 1423.94,
+   "actual_hours": 125.45,
+   "actual_cost": 1470.05
+  },
+  {
+   "date": "2026-10-07",
+   "venue": "YM",
+   "sched_hours": 192.67,
+   "sched_cost": 2232.36,
+   "actual_hours": 213.89,
+   "actual_cost": 2478.31
+  },
+  {
+   "date": "2026-10-07",
+   "venue": "SM",
+   "sched_hours": 52.11,
+   "sched_cost": 653.65,
+   "actual_hours": 57.12,
+   "actual_cost": 716.43
+  },
+  {
+   "date": "2026-10-08",
+   "venue": "JM",
+   "sched_hours": 124.89,
+   "sched_cost": 1451.45,
+   "actual_hours": 139.07,
+   "actual_cost": 1616.23
+  },
+  {
+   "date": "2026-10-08",
+   "venue": "AM",
+   "sched_hours": 175.33,
+   "sched_cost": 2256.94,
+   "actual_hours": 177.49,
+   "actual_cost": 2284.68
+  },
+  {
+   "date": "2026-10-08",
+   "venue": "AC",
+   "sched_hours": 142.15,
+   "sched_cost": 1655.61,
+   "actual_hours": 156.9,
+   "actual_cost": 1827.38
+  },
+  {
+   "date": "2026-10-08",
+   "venue": "AD",
+   "sched_hours": 126.55,
+   "sched_cost": 1471.93,
+   "actual_hours": 132.81,
+   "actual_cost": 1544.78
+  },
+  {
+   "date": "2026-10-08",
+   "venue": "MM",
+   "sched_hours": 105.61,
+   "sched_cost": 1330.35,
+   "actual_hours": 111.31,
+   "actual_cost": 1402.12
+  },
+  {
+   "date": "2026-10-08",
+   "venue": "MC",
+   "sched_hours": 98.15,
+   "sched_cost": 1232.9,
+   "actual_hours": 109.84,
+   "actual_cost": 1379.65
+  },
+  {
+   "date": "2026-10-08",
+   "venue": "NAS",
+   "sched_hours": 116.5,
+   "sched_cost": 1362.85,
+   "actual_hours": 122.2,
+   "actual_cost": 1429.59
+  },
+  {
+   "date": "2026-10-08",
+   "venue": "YM",
+   "sched_hours": 197.7,
+   "sched_cost": 2530.87,
+   "actual_hours": 216.18,
+   "actual_cost": 2767.51
+  },
+  {
+   "date": "2026-10-08",
+   "venue": "SM",
+   "sched_hours": 52.02,
+   "sched_cost": 620.58,
+   "actual_hours": 55.65,
+   "actual_cost": 663.87
+  },
+  {
+   "date": "2026-10-09",
+   "venue": "JM",
+   "sched_hours": 198.19,
+   "sched_cost": 2413.5,
+   "actual_hours": 194.45,
+   "actual_cost": 2367.95
+  },
+  {
+   "date": "2026-10-09",
+   "venue": "AM",
+   "sched_hours": 277.53,
+   "sched_cost": 3244.42,
+   "actual_hours": 281.66,
+   "actual_cost": 3292.69
+  },
+  {
+   "date": "2026-10-09",
+   "venue": "AC",
+   "sched_hours": 223.87,
+   "sched_cost": 2742.13,
+   "actual_hours": 237.24,
+   "actual_cost": 2905.88
+  },
+  {
+   "date": "2026-10-09",
+   "venue": "AD",
+   "sched_hours": 203.01,
+   "sched_cost": 2361.83,
+   "actual_hours": 224.55,
+   "actual_cost": 2612.51
+  },
+  {
+   "date": "2026-10-09",
+   "venue": "MM",
+   "sched_hours": 180.44,
+   "sched_cost": 2109.87,
+   "actual_hours": 172.64,
+   "actual_cost": 2018.69
+  },
+  {
+   "date": "2026-10-09",
+   "venue": "MC",
+   "sched_hours": 164.6,
+   "sched_cost": 2076.05,
+   "actual_hours": 178.77,
+   "actual_cost": 2254.83
+  },
+  {
+   "date": "2026-10-09",
+   "venue": "NAS",
+   "sched_hours": 188.29,
+   "sched_cost": 2289.47,
+   "actual_hours": 196.03,
+   "actual_cost": 2383.53
+  },
+  {
+   "date": "2026-10-09",
+   "venue": "YM",
+   "sched_hours": 290.59,
+   "sched_cost": 3728.52,
+   "actual_hours": 291.65,
+   "actual_cost": 3742.12
+  },
+  {
+   "date": "2026-10-09",
+   "venue": "SM",
+   "sched_hours": 82.42,
+   "sched_cost": 1066.7,
+   "actual_hours": 90.35,
+   "actual_cost": 1169.37
+  },
+  {
+   "date": "2026-10-10",
+   "venue": "JM",
+   "sched_hours": 211.79,
+   "sched_cost": 2584.57,
+   "actual_hours": 221.97,
+   "actual_cost": 2708.82
+  },
+  {
+   "date": "2026-10-10",
+   "venue": "AM",
+   "sched_hours": 282.12,
+   "sched_cost": 3614.93,
+   "actual_hours": 276.0,
+   "actual_cost": 3536.46
+  },
+  {
+   "date": "2026-10-10",
+   "venue": "AC",
+   "sched_hours": 217.83,
+   "sched_cost": 2873.34,
+   "actual_hours": 209.0,
+   "actual_cost": 2756.92
+  },
+  {
+   "date": "2026-10-10",
+   "venue": "AD",
+   "sched_hours": 209.04,
+   "sched_cost": 2643.99,
+   "actual_hours": 225.19,
+   "actual_cost": 2848.29
+  },
+  {
+   "date": "2026-10-10",
+   "venue": "MM",
+   "sched_hours": 179.88,
+   "sched_cost": 2419.18,
+   "actual_hours": 196.45,
+   "actual_cost": 2642.05
+  },
+  {
+   "date": "2026-10-10",
+   "venue": "MC",
+   "sched_hours": 166.28,
+   "sched_cost": 2125.91,
+   "actual_hours": 174.66,
+   "actual_cost": 2233.14
+  },
+  {
+   "date": "2026-10-10",
+   "venue": "NAS",
+   "sched_hours": 174.53,
+   "sched_cost": 2296.56,
+   "actual_hours": 193.24,
+   "actual_cost": 2542.83
+  },
+  {
+   "date": "2026-10-10",
+   "venue": "YM",
+   "sched_hours": 296.46,
+   "sched_cost": 3825.88,
+   "actual_hours": 288.3,
+   "actual_cost": 3720.57
+  },
+  {
+   "date": "2026-10-10",
+   "venue": "SM",
+   "sched_hours": 77.77,
+   "sched_cost": 895.35,
+   "actual_hours": 77.86,
+   "actual_cost": 896.39
+  },
+  {
+   "date": "2026-10-11",
+   "venue": "JM",
+   "sched_hours": 170.46,
+   "sched_cost": 2096.91,
+   "actual_hours": 177.61,
+   "actual_cost": 2184.85
+  },
+  {
+   "date": "2026-10-11",
+   "venue": "AM",
+   "sched_hours": 216.78,
+   "sched_cost": 2506.27,
+   "actual_hours": 228.48,
+   "actual_cost": 2641.53
+  },
+  {
+   "date": "2026-10-11",
+   "venue": "AC",
+   "sched_hours": 190.18,
+   "sched_cost": 2346.73,
+   "actual_hours": 186.13,
+   "actual_cost": 2296.8
+  },
+  {
+   "date": "2026-10-11",
+   "venue": "AD",
+   "sched_hours": 169.72,
+   "sched_cost": 2196.71,
+   "actual_hours": 170.84,
+   "actual_cost": 2211.23
+  },
+  {
+   "date": "2026-10-11",
+   "venue": "MM",
+   "sched_hours": 146.0,
+   "sched_cost": 1703.82,
+   "actual_hours": 152.16,
+   "actual_cost": 1775.67
+  },
+  {
+   "date": "2026-10-11",
+   "venue": "MC",
+   "sched_hours": 122.34,
+   "sched_cost": 1558.12,
+   "actual_hours": 118.47,
+   "actual_cost": 1508.78
+  },
+  {
+   "date": "2026-10-11",
+   "venue": "NAS",
+   "sched_hours": 155.17,
+   "sched_cost": 1989.92,
+   "actual_hours": 153.46,
+   "actual_cost": 1967.99
+  },
+  {
+   "date": "2026-10-11",
+   "venue": "YM",
+   "sched_hours": 248.73,
+   "sched_cost": 2996.33,
+   "actual_hours": 253.6,
+   "actual_cost": 3054.96
+  },
+  {
+   "date": "2026-10-11",
+   "venue": "SM",
+   "sched_hours": 67.2,
+   "sched_cost": 830.55,
+   "actual_hours": 64.54,
+   "actual_cost": 797.73
+  },
+  {
+   "date": "2026-10-12",
+   "venue": "JM",
+   "sched_hours": 121.99,
+   "sched_cost": 1521.67,
+   "actual_hours": 129.57,
+   "actual_cost": 1616.21
+  },
+  {
+   "date": "2026-10-12",
+   "venue": "AM",
+   "sched_hours": 179.7,
+   "sched_cost": 2208.62,
+   "actual_hours": 170.39,
+   "actual_cost": 2094.16
+  },
+  {
+   "date": "2026-10-12",
+   "venue": "AC",
+   "sched_hours": 144.2,
+   "sched_cost": 1745.21,
+   "actual_hours": 135.75,
+   "actual_cost": 1642.91
+  },
+  {
+   "date": "2026-10-12",
+   "venue": "AD",
+   "sched_hours": 128.85,
+   "sched_cost": 1547.68,
+   "actual_hours": 124.31,
+   "actual_cost": 1493.05
+  },
+  {
+   "date": "2026-10-12",
+   "venue": "MM",
+   "sched_hours": 106.37,
+   "sched_cost": 1382.22,
+   "actual_hours": 100.14,
+   "actual_cost": 1301.21
+  },
+  {
+   "date": "2026-10-12",
+   "venue": "MC",
+   "sched_hours": 96.17,
+   "sched_cost": 1241.3,
+   "actual_hours": 96.98,
+   "actual_cost": 1251.77
+  },
+  {
+   "date": "2026-10-12",
+   "venue": "NAS",
+   "sched_hours": 117.22,
+   "sched_cost": 1537.02,
+   "actual_hours": 127.77,
+   "actual_cost": 1675.36
+  },
+  {
+   "date": "2026-10-12",
+   "venue": "YM",
+   "sched_hours": 181.69,
+   "sched_cost": 2104.83,
+   "actual_hours": 198.97,
+   "actual_cost": 2305.03
+  },
+  {
+   "date": "2026-10-12",
+   "venue": "SM",
+   "sched_hours": 47.04,
+   "sched_cost": 622.12,
+   "actual_hours": 52.02,
+   "actual_cost": 687.95
+  },
+  {
+   "date": "2026-10-13",
+   "venue": "JM",
+   "sched_hours": 126.84,
+   "sched_cost": 1638.69,
+   "actual_hours": 132.32,
+   "actual_cost": 1709.5
+  },
+  {
+   "date": "2026-10-13",
+   "venue": "AM",
+   "sched_hours": 173.91,
+   "sched_cost": 2007.25,
+   "actual_hours": 167.08,
+   "actual_cost": 1928.43
+  },
+  {
+   "date": "2026-10-13",
+   "venue": "AC",
+   "sched_hours": 139.04,
+   "sched_cost": 1770.86,
+   "actual_hours": 150.75,
+   "actual_cost": 1920.03
+  },
+  {
+   "date": "2026-10-13",
+   "venue": "AD",
+   "sched_hours": 139.83,
+   "sched_cost": 1632.69,
+   "actual_hours": 154.59,
+   "actual_cost": 1805.04
+  },
+  {
+   "date": "2026-10-13",
+   "venue": "MM",
+   "sched_hours": 113.79,
+   "sched_cost": 1442.61,
+   "actual_hours": 111.95,
+   "actual_cost": 1419.24
+  },
+  {
+   "date": "2026-10-13",
+   "venue": "MC",
+   "sched_hours": 100.79,
+   "sched_cost": 1221.6,
+   "actual_hours": 101.92,
+   "actual_cost": 1235.33
+  },
+  {
+   "date": "2026-10-13",
+   "venue": "NAS",
+   "sched_hours": 114.73,
+   "sched_cost": 1358.0,
+   "actual_hours": 114.73,
+   "actual_cost": 1357.94
+  },
+  {
+   "date": "2026-10-13",
+   "venue": "YM",
+   "sched_hours": 192.83,
+   "sched_cost": 2414.26,
+   "actual_hours": 185.22,
+   "actual_cost": 2318.96
+  },
+  {
+   "date": "2026-10-13",
+   "venue": "SM",
+   "sched_hours": 52.93,
+   "sched_cost": 685.65,
+   "actual_hours": 53.08,
+   "actual_cost": 687.63
+  },
+  {
+   "date": "2026-10-14",
+   "venue": "JM",
+   "sched_hours": 130.87,
+   "sched_cost": 1566.89,
+   "actual_hours": 142.22,
+   "actual_cost": 1702.75
+  },
+  {
+   "date": "2026-10-14",
+   "venue": "AM",
+   "sched_hours": 167.62,
+   "sched_cost": 2129.56,
+   "actual_hours": 163.51,
+   "actual_cost": 2077.4
+  },
+  {
+   "date": "2026-10-14",
+   "venue": "AC",
+   "sched_hours": 147.22,
+   "sched_cost": 1745.2,
+   "actual_hours": 155.76,
+   "actual_cost": 1846.4
+  },
+  {
+   "date": "2026-10-14",
+   "venue": "AD",
+   "sched_hours": 138.78,
+   "sched_cost": 1805.43,
+   "actual_hours": 142.8,
+   "actual_cost": 1857.68
+  },
+  {
+   "date": "2026-10-14",
+   "venue": "MM",
+   "sched_hours": 112.58,
+   "sched_cost": 1502.69,
+   "actual_hours": 114.92,
+   "actual_cost": 1533.95
+  },
+  {
+   "date": "2026-10-14",
+   "venue": "MC",
+   "sched_hours": 101.33,
+   "sched_cost": 1291.8,
+   "actual_hours": 106.83,
+   "actual_cost": 1362.01
+  },
+  {
+   "date": "2026-10-14",
+   "venue": "NAS",
+   "sched_hours": 122.85,
+   "sched_cost": 1449.86,
+   "actual_hours": 129.35,
+   "actual_cost": 1526.56
+  },
+  {
+   "date": "2026-10-14",
+   "venue": "YM",
+   "sched_hours": 181.6,
+   "sched_cost": 2198.33,
+   "actual_hours": 185.15,
+   "actual_cost": 2241.41
+  },
+  {
+   "date": "2026-10-14",
+   "venue": "SM",
+   "sched_hours": 48.74,
+   "sched_cost": 609.98,
+   "actual_hours": 46.31,
+   "actual_cost": 579.55
+  },
+  {
+   "date": "2026-10-15",
+   "venue": "JM",
+   "sched_hours": 122.45,
+   "sched_cost": 1422.05,
+   "actual_hours": 125.06,
+   "actual_cost": 1452.4
+  },
+  {
+   "date": "2026-10-15",
+   "venue": "AM",
+   "sched_hours": 183.52,
+   "sched_cost": 2427.69,
+   "actual_hours": 175.04,
+   "actual_cost": 2315.56
+  },
+  {
+   "date": "2026-10-15",
+   "venue": "AC",
+   "sched_hours": 149.01,
+   "sched_cost": 1864.69,
+   "actual_hours": 156.56,
+   "actual_cost": 1959.23
+  },
+  {
+   "date": "2026-10-15",
+   "venue": "AD",
+   "sched_hours": 133.3,
+   "sched_cost": 1744.06,
+   "actual_hours": 138.6,
+   "actual_cost": 1813.43
+  },
+  {
+   "date": "2026-10-15",
+   "venue": "MM",
+   "sched_hours": 114.53,
+   "sched_cost": 1502.58,
+   "actual_hours": 116.93,
+   "actual_cost": 1534.06
+  },
+  {
+   "date": "2026-10-15",
+   "venue": "MC",
+   "sched_hours": 102.48,
+   "sched_cost": 1276.05,
+   "actual_hours": 102.27,
+   "actual_cost": 1273.33
+  },
+  {
+   "date": "2026-10-15",
+   "venue": "NAS",
+   "sched_hours": 111.81,
+   "sched_cost": 1309.0,
+   "actual_hours": 106.35,
+   "actual_cost": 1245.04
+  },
+  {
+   "date": "2026-10-15",
+   "venue": "YM",
+   "sched_hours": 202.71,
+   "sched_cost": 2620.78,
+   "actual_hours": 203.08,
+   "actual_cost": 2625.55
+  },
+  {
+   "date": "2026-10-15",
+   "venue": "SM",
+   "sched_hours": 50.27,
+   "sched_cost": 602.96,
+   "actual_hours": 48.81,
+   "actual_cost": 585.51
+  },
+  {
+   "date": "2026-10-16",
+   "venue": "JM",
+   "sched_hours": 197.82,
+   "sched_cost": 2481.8,
+   "actual_hours": 201.6,
+   "actual_cost": 2529.19
+  },
+  {
+   "date": "2026-10-16",
+   "venue": "AM",
+   "sched_hours": 266.67,
+   "sched_cost": 3217.59,
+   "actual_hours": 268.57,
+   "actual_cost": 3240.48
+  },
+  {
+   "date": "2026-10-16",
+   "venue": "AC",
+   "sched_hours": 223.34,
+   "sched_cost": 2835.42,
+   "actual_hours": 223.54,
+   "actual_cost": 2837.99
+  },
+  {
+   "date": "2026-10-16",
+   "venue": "AD",
+   "sched_hours": 220.88,
+   "sched_cost": 2569.25,
+   "actual_hours": 233.36,
+   "actual_cost": 2714.46
+  },
+  {
+   "date": "2026-10-16",
+   "venue": "MM",
+   "sched_hours": 163.62,
+   "sched_cost": 1974.57,
+   "actual_hours": 173.78,
+   "actual_cost": 2097.2
+  },
+  {
+   "date": "2026-10-16",
+   "venue": "MC",
+   "sched_hours": 164.28,
+   "sched_cost": 2187.03,
+   "actual_hours": 173.84,
+   "actual_cost": 2314.28
+  },
+  {
+   "date": "2026-10-16",
+   "venue": "NAS",
+   "sched_hours": 195.34,
+   "sched_cost": 2474.03,
+   "actual_hours": 195.34,
+   "actual_cost": 2474.04
+  },
+  {
+   "date": "2026-10-16",
+   "venue": "YM",
+   "sched_hours": 291.37,
+   "sched_cost": 3914.65,
+   "actual_hours": 292.23,
+   "actual_cost": 3926.27
+  },
+  {
+   "date": "2026-10-16",
+   "venue": "SM",
+   "sched_hours": 81.87,
+   "sched_cost": 1039.0,
+   "actual_hours": 82.74,
+   "actual_cost": 1049.96
+  },
+  {
+   "date": "2026-10-17",
+   "venue": "JM",
+   "sched_hours": 210.99,
+   "sched_cost": 2585.37,
+   "actual_hours": 210.09,
+   "actual_cost": 2574.32
+  },
+  {
+   "date": "2026-10-17",
+   "venue": "AM",
+   "sched_hours": 290.0,
+   "sched_cost": 3723.63,
+   "actual_hours": 315.04,
+   "actual_cost": 4045.25
+  },
+  {
+   "date": "2026-10-17",
+   "venue": "AC",
+   "sched_hours": 235.87,
+   "sched_cost": 3035.87,
+   "actual_hours": 253.09,
+   "actual_cost": 3257.42
+  },
+  {
+   "date": "2026-10-17",
+   "venue": "AD",
+   "sched_hours": 213.5,
+   "sched_cost": 2636.06,
+   "actual_hours": 225.52,
+   "actual_cost": 2784.43
+  },
+  {
+   "date": "2026-10-17",
+   "venue": "MM",
+   "sched_hours": 169.72,
+   "sched_cost": 2012.91,
+   "actual_hours": 170.61,
+   "actual_cost": 2023.51
+  },
+  {
+   "date": "2026-10-17",
+   "venue": "MC",
+   "sched_hours": 153.55,
+   "sched_cost": 1915.17,
+   "actual_hours": 170.53,
+   "actual_cost": 2126.95
+  },
+  {
+   "date": "2026-10-17",
+   "venue": "NAS",
+   "sched_hours": 179.45,
+   "sched_cost": 2091.32,
+   "actual_hours": 173.12,
+   "actual_cost": 2017.63
+  },
+  {
+   "date": "2026-10-17",
+   "venue": "YM",
+   "sched_hours": 319.75,
+   "sched_cost": 4170.04,
+   "actual_hours": 306.38,
+   "actual_cost": 3995.75
+  },
+  {
+   "date": "2026-10-17",
+   "venue": "SM",
+   "sched_hours": 83.31,
+   "sched_cost": 964.4,
+   "actual_hours": 91.57,
+   "actual_cost": 1059.93
+  },
+  {
+   "date": "2026-10-18",
+   "venue": "JM",
+   "sched_hours": 159.02,
+   "sched_cost": 1870.45,
+   "actual_hours": 171.42,
+   "actual_cost": 2016.23
+  },
+  {
+   "date": "2026-10-18",
+   "venue": "AM",
+   "sched_hours": 223.83,
+   "sched_cost": 2946.24,
+   "actual_hours": 216.94,
+   "actual_cost": 2855.51
+  },
+  {
+   "date": "2026-10-18",
+   "venue": "AC",
+   "sched_hours": 190.79,
+   "sched_cost": 2257.2,
+   "actual_hours": 207.12,
+   "actual_cost": 2450.48
+  },
+  {
+   "date": "2026-10-18",
+   "venue": "AD",
+   "sched_hours": 171.93,
+   "sched_cost": 2209.82,
+   "actual_hours": 174.33,
+   "actual_cost": 2240.66
+  },
+  {
+   "date": "2026-10-18",
+   "venue": "MM",
+   "sched_hours": 135.98,
+   "sched_cost": 1641.21,
+   "actual_hours": 138.69,
+   "actual_cost": 1673.96
+  },
+  {
+   "date": "2026-10-18",
+   "venue": "MC",
+   "sched_hours": 134.28,
+   "sched_cost": 1687.7,
+   "actual_hours": 137.08,
+   "actual_cost": 1722.81
+  },
+  {
+   "date": "2026-10-18",
+   "venue": "NAS",
+   "sched_hours": 147.88,
+   "sched_cost": 1839.28,
+   "actual_hours": 160.53,
+   "actual_cost": 1996.64
+  },
+  {
+   "date": "2026-10-18",
+   "venue": "YM",
+   "sched_hours": 260.23,
+   "sched_cost": 3485.55,
+   "actual_hours": 261.84,
+   "actual_cost": 3507.2
+  },
+  {
+   "date": "2026-10-18",
+   "venue": "SM",
+   "sched_hours": 69.17,
+   "sched_cost": 834.39,
+   "actual_hours": 70.76,
+   "actual_cost": 853.67
+  },
+  {
+   "date": "2026-10-19",
+   "venue": "JM",
+   "sched_hours": 123.63,
+   "sched_cost": 1660.66,
+   "actual_hours": 127.95,
+   "actual_cost": 1718.69
+  },
+  {
+   "date": "2026-10-19",
+   "venue": "AM",
+   "sched_hours": 183.18,
+   "sched_cost": 2157.23,
+   "actual_hours": 198.6,
+   "actual_cost": 2338.92
+  },
+  {
+   "date": "2026-10-19",
+   "venue": "AC",
+   "sched_hours": 137.64,
+   "sched_cost": 1823.44,
+   "actual_hours": 145.26,
+   "actual_cost": 1924.48
+  },
+  {
+   "date": "2026-10-19",
+   "venue": "AD",
+   "sched_hours": 134.92,
+   "sched_cost": 1779.89,
+   "actual_hours": 129.32,
+   "actual_cost": 1705.97
+  },
+  {
+   "date": "2026-10-19",
+   "venue": "MM",
+   "sched_hours": 113.89,
+   "sched_cost": 1483.52,
+   "actual_hours": 112.9,
+   "actual_cost": 1470.63
+  },
+  {
+   "date": "2026-10-19",
+   "venue": "MC",
+   "sched_hours": 97.46,
+   "sched_cost": 1149.48,
+   "actual_hours": 107.49,
+   "actual_cost": 1267.82
+  },
+  {
+   "date": "2026-10-19",
+   "venue": "NAS",
+   "sched_hours": 116.25,
+   "sched_cost": 1388.47,
+   "actual_hours": 129.08,
+   "actual_cost": 1541.7
+  },
+  {
+   "date": "2026-10-19",
+   "venue": "YM",
+   "sched_hours": 191.33,
+   "sched_cost": 2210.45,
+   "actual_hours": 191.89,
+   "actual_cost": 2216.91
+  },
+  {
+   "date": "2026-10-19",
+   "venue": "SM",
+   "sched_hours": 47.27,
+   "sched_cost": 565.93,
+   "actual_hours": 48.71,
+   "actual_cost": 583.11
+  },
+  {
+   "date": "2026-10-20",
+   "venue": "JM",
+   "sched_hours": 133.78,
+   "sched_cost": 1546.06,
+   "actual_hours": 134.79,
+   "actual_cost": 1557.63
+  },
+  {
+   "date": "2026-10-20",
+   "venue": "AM",
+   "sched_hours": 185.82,
+   "sched_cost": 2378.48,
+   "actual_hours": 202.74,
+   "actual_cost": 2595.04
+  },
+  {
+   "date": "2026-10-20",
+   "venue": "AC",
+   "sched_hours": 147.81,
+   "sched_cost": 1784.58,
+   "actual_hours": 142.6,
+   "actual_cost": 1721.7
+  },
+  {
+   "date": "2026-10-20",
+   "venue": "AD",
+   "sched_hours": 139.79,
+   "sched_cost": 1646.39,
+   "actual_hours": 148.92,
+   "actual_cost": 1753.89
+  },
+  {
+   "date": "2026-10-20",
+   "venue": "MM",
+   "sched_hours": 111.8,
+   "sched_cost": 1286.82,
+   "actual_hours": 114.11,
+   "actual_cost": 1313.52
+  },
+  {
+   "date": "2026-10-20",
+   "venue": "MC",
+   "sched_hours": 94.89,
+   "sched_cost": 1249.7,
+   "actual_hours": 93.57,
+   "actual_cost": 1232.29
+  },
+  {
+   "date": "2026-10-20",
+   "venue": "NAS",
+   "sched_hours": 117.97,
+   "sched_cost": 1481.18,
+   "actual_hours": 126.33,
+   "actual_cost": 1586.2
+  },
+  {
+   "date": "2026-10-20",
+   "venue": "YM",
+   "sched_hours": 182.69,
+   "sched_cost": 2210.92,
+   "actual_hours": 181.2,
+   "actual_cost": 2192.92
+  },
+  {
+   "date": "2026-10-20",
+   "venue": "SM",
+   "sched_hours": 47.24,
+   "sched_cost": 618.22,
+   "actual_hours": 47.97,
+   "actual_cost": 627.85
+  },
+  {
+   "date": "2026-10-21",
+   "venue": "JM",
+   "sched_hours": 124.88,
+   "sched_cost": 1662.15,
+   "actual_hours": 119.88,
+   "actual_cost": 1595.58
+  },
+  {
+   "date": "2026-10-21",
+   "venue": "AM",
+   "sched_hours": 178.07,
+   "sched_cost": 2231.32,
+   "actual_hours": 167.91,
+   "actual_cost": 2104.04
+  },
+  {
+   "date": "2026-10-21",
+   "venue": "AC",
+   "sched_hours": 137.48,
+   "sched_cost": 1699.1,
+   "actual_hours": 132.79,
+   "actual_cost": 1641.07
+  },
+  {
+   "date": "2026-10-21",
+   "venue": "AD",
+   "sched_hours": 135.99,
+   "sched_cost": 1677.18,
+   "actual_hours": 133.72,
+   "actual_cost": 1649.17
+  },
+  {
+   "date": "2026-10-21",
+   "venue": "MM",
+   "sched_hours": 111.2,
+   "sched_cost": 1495.61,
+   "actual_hours": 106.25,
+   "actual_cost": 1428.92
+  },
+  {
+   "date": "2026-10-21",
+   "venue": "MC",
+   "sched_hours": 94.74,
+   "sched_cost": 1185.61,
+   "actual_hours": 98.02,
+   "actual_cost": 1226.74
+  },
+  {
+   "date": "2026-10-21",
+   "venue": "NAS",
+   "sched_hours": 124.77,
+   "sched_cost": 1532.28,
+   "actual_hours": 129.73,
+   "actual_cost": 1593.19
+  },
+  {
+   "date": "2026-10-21",
+   "venue": "YM",
+   "sched_hours": 191.81,
+   "sched_cost": 2582.14,
+   "actual_hours": 202.25,
+   "actual_cost": 2722.66
+  },
+  {
+   "date": "2026-10-21",
+   "venue": "SM",
+   "sched_hours": 48.6,
+   "sched_cost": 635.57,
+   "actual_hours": 45.83,
+   "actual_cost": 599.29
+  },
+  {
+   "date": "2026-10-22",
+   "venue": "JM",
+   "sched_hours": 123.02,
+   "sched_cost": 1569.24,
+   "actual_hours": 131.86,
+   "actual_cost": 1682.12
+  },
+  {
+   "date": "2026-10-22",
+   "venue": "AM",
+   "sched_hours": 182.12,
+   "sched_cost": 2215.53,
+   "actual_hours": 195.3,
+   "actual_cost": 2375.79
+  },
+  {
+   "date": "2026-10-22",
+   "venue": "AC",
+   "sched_hours": 133.77,
+   "sched_cost": 1756.04,
+   "actual_hours": 138.89,
+   "actual_cost": 1823.26
+  },
+  {
+   "date": "2026-10-22",
+   "venue": "AD",
+   "sched_hours": 128.22,
+   "sched_cost": 1593.62,
+   "actual_hours": 138.5,
+   "actual_cost": 1721.5
+  },
+  {
+   "date": "2026-10-22",
+   "venue": "MM",
+   "sched_hours": 111.65,
+   "sched_cost": 1465.17,
+   "actual_hours": 117.65,
+   "actual_cost": 1543.87
+  },
+  {
+   "date": "2026-10-22",
+   "venue": "MC",
+   "sched_hours": 94.68,
+   "sched_cost": 1175.45,
+   "actual_hours": 102.22,
+   "actual_cost": 1269.15
+  },
+  {
+   "date": "2026-10-22",
+   "venue": "NAS",
+   "sched_hours": 114.02,
+   "sched_cost": 1356.71,
+   "actual_hours": 108.08,
+   "actual_cost": 1286.01
+  },
+  {
+   "date": "2026-10-22",
+   "venue": "YM",
+   "sched_hours": 180.93,
+   "sched_cost": 2267.13,
+   "actual_hours": 200.47,
+   "actual_cost": 2511.99
+  },
+  {
+   "date": "2026-10-22",
+   "venue": "SM",
+   "sched_hours": 53.48,
+   "sched_cost": 642.09,
+   "actual_hours": 55.5,
+   "actual_cost": 666.33
+  },
+  {
+   "date": "2026-10-23",
+   "venue": "JM",
+   "sched_hours": 206.13,
+   "sched_cost": 2517.67,
+   "actual_hours": 200.85,
+   "actual_cost": 2453.21
+  },
+  {
+   "date": "2026-10-23",
+   "venue": "AM",
+   "sched_hours": 289.6,
+   "sched_cost": 3522.63,
+   "actual_hours": 317.35,
+   "actual_cost": 3860.25
+  },
+  {
+   "date": "2026-10-23",
+   "venue": "AC",
+   "sched_hours": 214.85,
+   "sched_cost": 2853.04,
+   "actual_hours": 216.2,
+   "actual_cost": 2870.85
+  },
+  {
+   "date": "2026-10-23",
+   "venue": "AD",
+   "sched_hours": 219.59,
+   "sched_cost": 2695.12,
+   "actual_hours": 241.78,
+   "actual_cost": 2967.42
+  },
+  {
+   "date": "2026-10-23",
+   "venue": "MM",
+   "sched_hours": 183.68,
+   "sched_cost": 2295.03,
+   "actual_hours": 189.06,
+   "actual_cost": 2362.32
+  },
+  {
+   "date": "2026-10-23",
+   "venue": "MC",
+   "sched_hours": 168.51,
+   "sched_cost": 2207.82,
+   "actual_hours": 174.15,
+   "actual_cost": 2281.71
+  },
+  {
+   "date": "2026-10-23",
+   "venue": "NAS",
+   "sched_hours": 191.74,
+   "sched_cost": 2436.09,
+   "actual_hours": 182.96,
+   "actual_cost": 2324.54
+  },
+  {
+   "date": "2026-10-23",
+   "venue": "YM",
+   "sched_hours": 318.85,
+   "sched_cost": 3871.66,
+   "actual_hours": 331.03,
+   "actual_cost": 4019.5
+  },
+  {
+   "date": "2026-10-23",
+   "venue": "SM",
+   "sched_hours": 75.36,
+   "sched_cost": 912.87,
+   "actual_hours": 79.81,
+   "actual_cost": 966.7
+  },
+  {
+   "date": "2026-10-24",
+   "venue": "JM",
+   "sched_hours": 202.16,
+   "sched_cost": 2603.78,
+   "actual_hours": 205.54,
+   "actual_cost": 2647.26
+  },
+  {
+   "date": "2026-10-24",
+   "venue": "AM",
+   "sched_hours": 273.78,
+   "sched_cost": 3624.82,
+   "actual_hours": 259.44,
+   "actual_cost": 3434.96
+  },
+  {
+   "date": "2026-10-24",
+   "venue": "AC",
+   "sched_hours": 221.66,
+   "sched_cost": 2670.79,
+   "actual_hours": 248.18,
+   "actual_cost": 2990.39
+  },
+  {
+   "date": "2026-10-24",
+   "venue": "AD",
+   "sched_hours": 226.24,
+   "sched_cost": 2635.7,
+   "actual_hours": 251.27,
+   "actual_cost": 2927.27
+  },
+  {
+   "date": "2026-10-24",
+   "venue": "MM",
+   "sched_hours": 176.0,
+   "sched_cost": 2306.05,
+   "actual_hours": 176.95,
+   "actual_cost": 2318.49
+  },
+  {
+   "date": "2026-10-24",
+   "venue": "MC",
+   "sched_hours": 163.35,
+   "sched_cost": 1925.15,
+   "actual_hours": 181.56,
+   "actual_cost": 2139.81
+  },
+  {
+   "date": "2026-10-24",
+   "venue": "NAS",
+   "sched_hours": 188.81,
+   "sched_cost": 2184.43,
+   "actual_hours": 204.03,
+   "actual_cost": 2360.58
+  },
+  {
+   "date": "2026-10-24",
+   "venue": "YM",
+   "sched_hours": 288.37,
+   "sched_cost": 3527.58,
+   "actual_hours": 311.48,
+   "actual_cost": 3810.25
+  },
+  {
+   "date": "2026-10-24",
+   "venue": "SM",
+   "sched_hours": 78.55,
+   "sched_cost": 998.4,
+   "actual_hours": 81.86,
+   "actual_cost": 1040.44
+  },
+  {
+   "date": "2026-10-25",
+   "venue": "JM",
+   "sched_hours": 166.37,
+   "sched_cost": 2036.99,
+   "actual_hours": 184.8,
+   "actual_cost": 2262.66
+  },
+  {
+   "date": "2026-10-25",
+   "venue": "AM",
+   "sched_hours": 235.44,
+   "sched_cost": 2956.81,
+   "actual_hours": 245.63,
+   "actual_cost": 3084.86
+  },
+  {
+   "date": "2026-10-25",
+   "venue": "AC",
+   "sched_hours": 181.72,
+   "sched_cost": 2180.45,
+   "actual_hours": 192.06,
+   "actual_cost": 2304.57
+  },
+  {
+   "date": "2026-10-25",
+   "venue": "AD",
+   "sched_hours": 164.52,
+   "sched_cost": 2056.13,
+   "actual_hours": 176.43,
+   "actual_cost": 2205.04
+  },
+  {
+   "date": "2026-10-25",
+   "venue": "MM",
+   "sched_hours": 138.75,
+   "sched_cost": 1668.32,
+   "actual_hours": 144.46,
+   "actual_cost": 1736.89
+  },
+  {
+   "date": "2026-10-25",
+   "venue": "MC",
+   "sched_hours": 125.91,
+   "sched_cost": 1698.82,
+   "actual_hours": 128.47,
+   "actual_cost": 1733.36
+  },
+  {
+   "date": "2026-10-25",
+   "venue": "NAS",
+   "sched_hours": 147.4,
+   "sched_cost": 1839.87,
+   "actual_hours": 162.87,
+   "actual_cost": 2033.0
+  },
+  {
+   "date": "2026-10-25",
+   "venue": "YM",
+   "sched_hours": 236.79,
+   "sched_cost": 2937.21,
+   "actual_hours": 258.94,
+   "actual_cost": 3211.86
+  },
+  {
+   "date": "2026-10-25",
+   "venue": "SM",
+   "sched_hours": 68.43,
+   "sched_cost": 798.97,
+   "actual_hours": 69.81,
+   "actual_cost": 815.04
+  },
+  {
+   "date": "2026-10-26",
+   "venue": "JM",
+   "sched_hours": 128.6,
+   "sched_cost": 1561.13,
+   "actual_hours": 140.46,
+   "actual_cost": 1705.06
+  },
+  {
+   "date": "2026-10-26",
+   "venue": "AM",
+   "sched_hours": 172.28,
+   "sched_cost": 2168.06,
+   "actual_hours": 163.96,
+   "actual_cost": 2063.31
+  },
+  {
+   "date": "2026-10-26",
+   "venue": "AC",
+   "sched_hours": 149.68,
+   "sched_cost": 1934.45,
+   "actual_hours": 163.64,
+   "actual_cost": 2114.83
+  },
+  {
+   "date": "2026-10-26",
+   "venue": "AD",
+   "sched_hours": 141.52,
+   "sched_cost": 1852.06,
+   "actual_hours": 149.27,
+   "actual_cost": 1953.53
+  },
+  {
+   "date": "2026-10-26",
+   "venue": "MM",
+   "sched_hours": 108.97,
+   "sched_cost": 1296.94,
+   "actual_hours": 104.81,
+   "actual_cost": 1247.45
+  },
+  {
+   "date": "2026-10-26",
+   "venue": "MC",
+   "sched_hours": 95.68,
+   "sched_cost": 1105.37,
+   "actual_hours": 103.55,
+   "actual_cost": 1196.3
+  },
+  {
+   "date": "2026-10-26",
+   "venue": "NAS",
+   "sched_hours": 118.05,
+   "sched_cost": 1547.33,
+   "actual_hours": 118.81,
+   "actual_cost": 1557.24
+  },
+  {
+   "date": "2026-10-26",
+   "venue": "YM",
+   "sched_hours": 193.88,
+   "sched_cost": 2263.05,
+   "actual_hours": 203.6,
+   "actual_cost": 2376.55
+  },
+  {
+   "date": "2026-10-26",
+   "venue": "SM",
+   "sched_hours": 48.97,
+   "sched_cost": 633.57,
+   "actual_hours": 54.84,
+   "actual_cost": 709.55
+  },
+  {
+   "date": "2026-10-27",
+   "venue": "JM",
+   "sched_hours": 126.01,
+   "sched_cost": 1656.66,
+   "actual_hours": 135.9,
+   "actual_cost": 1786.62
+  },
+  {
+   "date": "2026-10-27",
+   "venue": "AM",
+   "sched_hours": 165.93,
+   "sched_cost": 2121.38,
+   "actual_hours": 185.02,
+   "actual_cost": 2365.4
+  },
+  {
+   "date": "2026-10-27",
+   "venue": "AC",
+   "sched_hours": 141.39,
+   "sched_cost": 1723.44,
+   "actual_hours": 150.22,
+   "actual_cost": 1831.02
+  },
+  {
+   "date": "2026-10-27",
+   "venue": "AD",
+   "sched_hours": 140.64,
+   "sched_cost": 1797.35,
+   "actual_hours": 151.96,
+   "actual_cost": 1941.94
+  },
+  {
+   "date": "2026-10-27",
+   "venue": "MM",
+   "sched_hours": 104.27,
+   "sched_cost": 1289.37,
+   "actual_hours": 116.15,
+   "actual_cost": 1436.27
+  },
+  {
+   "date": "2026-10-27",
+   "venue": "MC",
+   "sched_hours": 105.92,
+   "sched_cost": 1244.34,
+   "actual_hours": 100.62,
+   "actual_cost": 1182.09
+  },
+  {
+   "date": "2026-10-27",
+   "venue": "NAS",
+   "sched_hours": 111.85,
+   "sched_cost": 1358.42,
+   "actual_hours": 108.45,
+   "actual_cost": 1317.18
+  },
+  {
+   "date": "2026-10-27",
+   "venue": "YM",
+   "sched_hours": 197.89,
+   "sched_cost": 2648.09,
+   "actual_hours": 198.34,
+   "actual_cost": 2654.14
+  },
+  {
+   "date": "2026-10-27",
+   "venue": "SM",
+   "sched_hours": 52.85,
+   "sched_cost": 634.3,
+   "actual_hours": 57.73,
+   "actual_cost": 692.83
+  },
+  {
+   "date": "2026-10-28",
+   "venue": "JM",
+   "sched_hours": 127.83,
+   "sched_cost": 1502.0,
+   "actual_hours": 132.83,
+   "actual_cost": 1560.81
+  },
+  {
+   "date": "2026-10-28",
+   "venue": "AM",
+   "sched_hours": 171.25,
+   "sched_cost": 2141.47,
+   "actual_hours": 177.42,
+   "actual_cost": 2218.62
+  },
+  {
+   "date": "2026-10-28",
+   "venue": "AC",
+   "sched_hours": 136.11,
+   "sched_cost": 1607.21,
+   "actual_hours": 151.01,
+   "actual_cost": 1783.19
+  },
+  {
+   "date": "2026-10-28",
+   "venue": "AD",
+   "sched_hours": 136.77,
+   "sched_cost": 1738.34,
+   "actual_hours": 146.3,
+   "actual_cost": 1859.53
+  },
+  {
+   "date": "2026-10-28",
+   "venue": "MM",
+   "sched_hours": 113.76,
+   "sched_cost": 1496.04,
+   "actual_hours": 118.48,
+   "actual_cost": 1558.05
+  },
+  {
+   "date": "2026-10-28",
+   "venue": "MC",
+   "sched_hours": 94.22,
+   "sched_cost": 1204.36,
+   "actual_hours": 89.33,
+   "actual_cost": 1141.95
+  },
+  {
+   "date": "2026-10-28",
+   "venue": "NAS",
+   "sched_hours": 118.4,
+   "sched_cost": 1543.25,
+   "actual_hours": 125.18,
+   "actual_cost": 1631.53
+  },
+  {
+   "date": "2026-10-28",
+   "venue": "YM",
+   "sched_hours": 190.45,
+   "sched_cost": 2379.85,
+   "actual_hours": 200.93,
+   "actual_cost": 2510.78
+  },
+  {
+   "date": "2026-10-28",
+   "venue": "SM",
+   "sched_hours": 51.08,
+   "sched_cost": 685.13,
+   "actual_hours": 50.68,
+   "actual_cost": 679.74
+  },
+  {
+   "date": "2026-10-29",
+   "venue": "JM",
+   "sched_hours": 125.3,
+   "sched_cost": 1612.67,
+   "actual_hours": 135.94,
+   "actual_cost": 1749.5
+  },
+  {
+   "date": "2026-10-29",
+   "venue": "AM",
+   "sched_hours": 171.12,
+   "sched_cost": 1988.41,
+   "actual_hours": 163.1,
+   "actual_cost": 1895.22
+  },
+  {
+   "date": "2026-10-29",
+   "venue": "AC",
+   "sched_hours": 141.2,
+   "sched_cost": 1681.39,
+   "actual_hours": 145.03,
+   "actual_cost": 1727.07
+  },
+  {
+   "date": "2026-10-29",
+   "venue": "AD",
+   "sched_hours": 135.85,
+   "sched_cost": 1757.4,
+   "actual_hours": 135.34,
+   "actual_cost": 1750.84
+  },
+  {
+   "date": "2026-10-29",
+   "venue": "MM",
+   "sched_hours": 112.21,
+   "sched_cost": 1509.27,
+   "actual_hours": 122.86,
+   "actual_cost": 1652.55
+  },
+  {
+   "date": "2026-10-29",
+   "venue": "MC",
+   "sched_hours": 95.57,
+   "sched_cost": 1206.46,
+   "actual_hours": 96.21,
+   "actual_cost": 1214.54
+  },
+  {
+   "date": "2026-10-29",
+   "venue": "NAS",
+   "sched_hours": 114.42,
+   "sched_cost": 1377.0,
+   "actual_hours": 117.16,
+   "actual_cost": 1410.0
+  },
+  {
+   "date": "2026-10-29",
+   "venue": "YM",
+   "sched_hours": 186.16,
+   "sched_cost": 2248.9,
+   "actual_hours": 178.24,
+   "actual_cost": 2153.16
+  },
+  {
+   "date": "2026-10-29",
+   "venue": "SM",
+   "sched_hours": 49.47,
+   "sched_cost": 593.43,
+   "actual_hours": 51.98,
+   "actual_cost": 623.56
+  },
+  {
+   "date": "2026-10-30",
+   "venue": "JM",
+   "sched_hours": 209.08,
+   "sched_cost": 2541.33,
+   "actual_hours": 202.54,
+   "actual_cost": 2461.9
+  },
+  {
+   "date": "2026-10-30",
+   "venue": "AM",
+   "sched_hours": 282.11,
+   "sched_cost": 3674.84,
+   "actual_hours": 281.06,
+   "actual_cost": 3661.2
+  },
+  {
+   "date": "2026-10-30",
+   "venue": "AC",
+   "sched_hours": 226.01,
+   "sched_cost": 2824.51,
+   "actual_hours": 233.38,
+   "actual_cost": 2916.73
+  },
+  {
+   "date": "2026-10-30",
+   "venue": "AD",
+   "sched_hours": 207.38,
+   "sched_cost": 2776.97,
+   "actual_hours": 195.81,
+   "actual_cost": 2621.93
+  },
+  {
+   "date": "2026-10-30",
+   "venue": "MM",
+   "sched_hours": 172.99,
+   "sched_cost": 2063.84,
+   "actual_hours": 192.71,
+   "actual_cost": 2299.13
+  },
+  {
+   "date": "2026-10-30",
+   "venue": "MC",
+   "sched_hours": 156.47,
+   "sched_cost": 1954.3,
+   "actual_hours": 148.51,
+   "actual_cost": 1854.82
+  },
+  {
+   "date": "2026-10-30",
+   "venue": "NAS",
+   "sched_hours": 195.56,
+   "sched_cost": 2432.98,
+   "actual_hours": 206.86,
+   "actual_cost": 2573.53
+  },
+  {
+   "date": "2026-10-30",
+   "venue": "YM",
+   "sched_hours": 307.32,
+   "sched_cost": 3799.09,
+   "actual_hours": 335.75,
+   "actual_cost": 4150.47
+  },
+  {
+   "date": "2026-10-30",
+   "venue": "SM",
+   "sched_hours": 83.81,
+   "sched_cost": 1091.88,
+   "actual_hours": 89.76,
+   "actual_cost": 1169.35
+  },
+  {
+   "date": "2026-10-31",
+   "venue": "JM",
+   "sched_hours": 195.93,
+   "sched_cost": 2476.71,
+   "actual_hours": 198.31,
+   "actual_cost": 2506.69
+  },
+  {
+   "date": "2026-10-31",
+   "venue": "AM",
+   "sched_hours": 267.99,
+   "sched_cost": 3121.34,
+   "actual_hours": 278.6,
+   "actual_cost": 3244.89
+  },
+  {
+   "date": "2026-10-31",
+   "venue": "AC",
+   "sched_hours": 226.18,
+   "sched_cost": 2727.66,
+   "actual_hours": 243.73,
+   "actual_cost": 2939.3
+  },
+  {
+   "date": "2026-10-31",
+   "venue": "AD",
+   "sched_hours": 226.49,
+   "sched_cost": 2658.5,
+   "actual_hours": 240.64,
+   "actual_cost": 2824.58
+  },
+  {
+   "date": "2026-10-31",
+   "venue": "MM",
+   "sched_hours": 183.71,
+   "sched_cost": 2404.68,
+   "actual_hours": 185.71,
+   "actual_cost": 2430.9
+  },
+  {
+   "date": "2026-10-31",
+   "venue": "MC",
+   "sched_hours": 156.18,
+   "sched_cost": 2031.91,
+   "actual_hours": 173.21,
+   "actual_cost": 2253.41
+  },
+  {
+   "date": "2026-10-31",
+   "venue": "NAS",
+   "sched_hours": 178.77,
+   "sched_cost": 2234.66,
+   "actual_hours": 184.43,
+   "actual_cost": 2305.37
+  },
+  {
+   "date": "2026-10-31",
+   "venue": "YM",
+   "sched_hours": 287.49,
+   "sched_cost": 3497.61,
+   "actual_hours": 277.33,
+   "actual_cost": 3374.03
+  },
+  {
+   "date": "2026-10-31",
+   "venue": "SM",
+   "sched_hours": 79.51,
+   "sched_cost": 1010.75,
+   "actual_hours": 81.28,
+   "actual_cost": 1033.25
+  },
+  {
+   "date": "2026-11-01",
+   "venue": "JM",
+   "sched_hours": 162.86,
+   "sched_cost": 2072.55,
+   "actual_hours": 162.7,
+   "actual_cost": 2070.55
+  },
+  {
+   "date": "2026-11-01",
+   "venue": "AM",
+   "sched_hours": 217.4,
+   "sched_cost": 2821.56,
+   "actual_hours": 243.12,
+   "actual_cost": 3155.38
+  },
+  {
+   "date": "2026-11-01",
+   "venue": "AC",
+   "sched_hours": 179.31,
+   "sched_cost": 2359.16,
+   "actual_hours": 179.41,
+   "actual_cost": 2360.45
+  },
+  {
+   "date": "2026-11-01",
+   "venue": "AD",
+   "sched_hours": 174.1,
+   "sched_cost": 2106.54,
+   "actual_hours": 185.86,
+   "actual_cost": 2248.88
+  },
+  {
+   "date": "2026-11-01",
+   "venue": "MM",
+   "sched_hours": 146.72,
+   "sched_cost": 1885.06,
+   "actual_hours": 147.65,
+   "actual_cost": 1896.95
+  },
+  {
+   "date": "2026-11-01",
+   "venue": "MC",
+   "sched_hours": 138.26,
+   "sched_cost": 1810.24,
+   "actual_hours": 144.49,
+   "actual_cost": 1891.82
+  },
+  {
+   "date": "2026-11-01",
+   "venue": "NAS",
+   "sched_hours": 156.2,
+   "sched_cost": 1804.64,
+   "actual_hours": 166.17,
+   "actual_cost": 1919.86
+  },
+  {
+   "date": "2026-11-01",
+   "venue": "YM",
+   "sched_hours": 248.37,
+   "sched_cost": 3245.15,
+   "actual_hours": 276.7,
+   "actual_cost": 3615.33
+  },
+  {
+   "date": "2026-11-01",
+   "venue": "SM",
+   "sched_hours": 67.38,
+   "sched_cost": 872.08,
+   "actual_hours": 70.34,
+   "actual_cost": 910.43
+  },
+  {
+   "date": "2026-11-02",
+   "venue": "JM",
+   "sched_hours": 126.97,
+   "sched_cost": 1619.91,
+   "actual_hours": 123.25,
+   "actual_cost": 1572.44
+  },
+  {
+   "date": "2026-11-02",
+   "venue": "AM",
+   "sched_hours": 178.6,
+   "sched_cost": 2106.7,
+   "actual_hours": 194.93,
+   "actual_cost": 2299.27
+  },
+  {
+   "date": "2026-11-02",
+   "venue": "AC",
+   "sched_hours": 145.73,
+   "sched_cost": 1952.22,
+   "actual_hours": 137.81,
+   "actual_cost": 1846.19
+  },
+  {
+   "date": "2026-11-02",
+   "venue": "AD",
+   "sched_hours": 127.06,
+   "sched_cost": 1540.94,
+   "actual_hours": 119.87,
+   "actual_cost": 1453.74
+  },
+  {
+   "date": "2026-11-02",
+   "venue": "MM",
+   "sched_hours": 103.84,
+   "sched_cost": 1279.33,
+   "actual_hours": 110.51,
+   "actual_cost": 1361.58
+  },
+  {
+   "date": "2026-11-02",
+   "venue": "MC",
+   "sched_hours": 104.12,
+   "sched_cost": 1379.08,
+   "actual_hours": 115.12,
+   "actual_cost": 1524.84
+  },
+  {
+   "date": "2026-11-02",
+   "venue": "NAS",
+   "sched_hours": 120.86,
+   "sched_cost": 1423.31,
+   "actual_hours": 114.97,
+   "actual_cost": 1353.87
+  },
+  {
+   "date": "2026-11-02",
+   "venue": "YM",
+   "sched_hours": 185.13,
+   "sched_cost": 2374.19,
+   "actual_hours": 184.85,
+   "actual_cost": 2370.65
+  },
+  {
+   "date": "2026-11-02",
+   "venue": "SM",
+   "sched_hours": 50.4,
+   "sched_cost": 597.1,
+   "actual_hours": 50.23,
+   "actual_cost": 595.0
+  },
+  {
+   "date": "2026-11-03",
+   "venue": "JM",
+   "sched_hours": 132.42,
+   "sched_cost": 1616.64,
+   "actual_hours": 132.63,
+   "actual_cost": 1619.26
+  },
+  {
+   "date": "2026-11-03",
+   "venue": "AM",
+   "sched_hours": 182.13,
+   "sched_cost": 2328.88,
+   "actual_hours": 194.84,
+   "actual_cost": 2491.36
+  },
+  {
+   "date": "2026-11-03",
+   "venue": "AC",
+   "sched_hours": 145.96,
+   "sched_cost": 1734.71,
+   "actual_hours": 153.23,
+   "actual_cost": 1821.12
+  },
+  {
+   "date": "2026-11-03",
+   "venue": "AD",
+   "sched_hours": 129.48,
+   "sched_cost": 1547.23,
+   "actual_hours": 134.72,
+   "actual_cost": 1609.83
+  },
+  {
+   "date": "2026-11-03",
+   "venue": "MM",
+   "sched_hours": 115.64,
+   "sched_cost": 1396.65,
+   "actual_hours": 114.89,
+   "actual_cost": 1387.67
+  },
+  {
+   "date": "2026-11-03",
+   "venue": "MC",
+   "sched_hours": 96.59,
+   "sched_cost": 1172.01,
+   "actual_hours": 103.05,
+   "actual_cost": 1250.42
+  },
+  {
+   "date": "2026-11-03",
+   "venue": "NAS",
+   "sched_hours": 114.88,
+   "sched_cost": 1503.82,
+   "actual_hours": 127.29,
+   "actual_cost": 1666.33
+  },
+  {
+   "date": "2026-11-03",
+   "venue": "YM",
+   "sched_hours": 186.81,
+   "sched_cost": 2401.11,
+   "actual_hours": 179.7,
+   "actual_cost": 2309.72
+  },
+  {
+   "date": "2026-11-03",
+   "venue": "SM",
+   "sched_hours": 49.44,
+   "sched_cost": 649.45,
+   "actual_hours": 55.19,
+   "actual_cost": 725.06
+  },
+  {
+   "date": "2026-11-04",
+   "venue": "JM",
+   "sched_hours": 133.12,
+   "sched_cost": 1608.24,
+   "actual_hours": 144.42,
+   "actual_cost": 1744.67
+  },
+  {
+   "date": "2026-11-04",
+   "venue": "AM",
+   "sched_hours": 170.89,
+   "sched_cost": 2083.67,
+   "actual_hours": 182.61,
+   "actual_cost": 2226.5
+  },
+  {
+   "date": "2026-11-04",
+   "venue": "AC",
+   "sched_hours": 141.25,
+   "sched_cost": 1759.72,
+   "actual_hours": 139.3,
+   "actual_cost": 1735.36
+  },
+  {
+   "date": "2026-11-04",
+   "venue": "AD",
+   "sched_hours": 128.69,
+   "sched_cost": 1720.11,
+   "actual_hours": 133.45,
+   "actual_cost": 1783.66
+  },
+  {
+   "date": "2026-11-04",
+   "venue": "MM",
+   "sched_hours": 111.66,
+   "sched_cost": 1421.59,
+   "actual_hours": 107.72,
+   "actual_cost": 1371.42
+  },
+  {
+   "date": "2026-11-04",
+   "venue": "MC",
+   "sched_hours": 101.62,
+   "sched_cost": 1304.78,
+   "actual_hours": 99.96,
+   "actual_cost": 1283.44
+  },
+  {
+   "date": "2026-11-04",
+   "venue": "NAS",
+   "sched_hours": 117.7,
+   "sched_cost": 1365.85,
+   "actual_hours": 124.15,
+   "actual_cost": 1440.74
+  },
+  {
+   "date": "2026-11-04",
+   "venue": "YM",
+   "sched_hours": 190.36,
+   "sched_cost": 2227.47,
+   "actual_hours": 203.52,
+   "actual_cost": 2381.44
+  },
+  {
+   "date": "2026-11-04",
+   "venue": "SM",
+   "sched_hours": 52.03,
+   "sched_cost": 655.62,
+   "actual_hours": 48.96,
+   "actual_cost": 616.89
+  },
+  {
+   "date": "2026-11-05",
+   "venue": "JM",
+   "sched_hours": 132.7,
+   "sched_cost": 1774.21,
+   "actual_hours": 134.46,
+   "actual_cost": 1797.7
+  },
+  {
+   "date": "2026-11-05",
+   "venue": "AM",
+   "sched_hours": 184.6,
+   "sched_cost": 2196.58,
+   "actual_hours": 189.39,
+   "actual_cost": 2253.56
+  },
+  {
+   "date": "2026-11-05",
+   "venue": "AC",
+   "sched_hours": 151.05,
+   "sched_cost": 1932.16,
+   "actual_hours": 150.72,
+   "actual_cost": 1927.93
+  },
+  {
+   "date": "2026-11-05",
+   "venue": "AD",
+   "sched_hours": 141.17,
+   "sched_cost": 1785.59,
+   "actual_hours": 134.98,
+   "actual_cost": 1707.2
+  },
+  {
+   "date": "2026-11-05",
+   "venue": "MM",
+   "sched_hours": 109.35,
+   "sched_cost": 1462.34,
+   "actual_hours": 117.02,
+   "actual_cost": 1564.94
+  },
+  {
+   "date": "2026-11-05",
+   "venue": "MC",
+   "sched_hours": 105.95,
+   "sched_cost": 1405.37,
+   "actual_hours": 102.93,
+   "actual_cost": 1365.33
+  },
+  {
+   "date": "2026-11-05",
+   "venue": "NAS",
+   "sched_hours": 112.2,
+   "sched_cost": 1514.06,
+   "actual_hours": 124.04,
+   "actual_cost": 1673.84
+  },
+  {
+   "date": "2026-11-05",
+   "venue": "YM",
+   "sched_hours": 189.95,
+   "sched_cost": 2540.24,
+   "actual_hours": 195.49,
+   "actual_cost": 2614.33
+  },
+  {
+   "date": "2026-11-05",
+   "venue": "SM",
+   "sched_hours": 53.3,
+   "sched_cost": 706.4,
+   "actual_hours": 58.99,
+   "actual_cost": 781.76
+  },
+  {
+   "date": "2026-11-06",
+   "venue": "JM",
+   "sched_hours": 186.54,
+   "sched_cost": 2185.29,
+   "actual_hours": 194.42,
+   "actual_cost": 2277.58
+  },
+  {
+   "date": "2026-11-06",
+   "venue": "AM",
+   "sched_hours": 297.05,
+   "sched_cost": 4003.68,
+   "actual_hours": 294.44,
+   "actual_cost": 3968.53
+  },
+  {
+   "date": "2026-11-06",
+   "venue": "AC",
+   "sched_hours": 227.35,
+   "sched_cost": 3041.28,
+   "actual_hours": 233.92,
+   "actual_cost": 3129.19
+  },
+  {
+   "date": "2026-11-06",
+   "venue": "AD",
+   "sched_hours": 222.62,
+   "sched_cost": 2645.95,
+   "actual_hours": 228.01,
+   "actual_cost": 2710.1
+  },
+  {
+   "date": "2026-11-06",
+   "venue": "MM",
+   "sched_hours": 164.03,
+   "sched_cost": 2036.9,
+   "actual_hours": 158.99,
+   "actual_cost": 1974.26
+  },
+  {
+   "date": "2026-11-06",
+   "venue": "MC",
+   "sched_hours": 154.46,
+   "sched_cost": 2003.82,
+   "actual_hours": 150.37,
+   "actual_cost": 1950.75
+  },
+  {
+   "date": "2026-11-06",
+   "venue": "NAS",
+   "sched_hours": 193.31,
+   "sched_cost": 2515.83,
+   "actual_hours": 201.47,
+   "actual_cost": 2622.0
+  },
+  {
+   "date": "2026-11-06",
+   "venue": "YM",
+   "sched_hours": 292.74,
+   "sched_cost": 3891.76,
+   "actual_hours": 320.29,
+   "actual_cost": 4258.0
+  },
+  {
+   "date": "2026-11-06",
+   "venue": "SM",
+   "sched_hours": 83.23,
+   "sched_cost": 971.56,
+   "actual_hours": 85.95,
+   "actual_cost": 1003.38
+  },
+  {
+   "date": "2026-11-07",
+   "venue": "JM",
+   "sched_hours": 203.92,
+   "sched_cost": 2402.41,
+   "actual_hours": 198.47,
+   "actual_cost": 2338.17
+  },
+  {
+   "date": "2026-11-07",
+   "venue": "AM",
+   "sched_hours": 272.75,
+   "sched_cost": 3278.84,
+   "actual_hours": 268.56,
+   "actual_cost": 3228.5
+  },
+  {
+   "date": "2026-11-07",
+   "venue": "AC",
+   "sched_hours": 218.17,
+   "sched_cost": 2925.2,
+   "actual_hours": 234.68,
+   "actual_cost": 3146.56
+  },
+  {
+   "date": "2026-11-07",
+   "venue": "AD",
+   "sched_hours": 207.2,
+   "sched_cost": 2387.52,
+   "actual_hours": 221.73,
+   "actual_cost": 2554.93
+  },
+  {
+   "date": "2026-11-07",
+   "venue": "MM",
+   "sched_hours": 176.37,
+   "sched_cost": 2050.21,
+   "actual_hours": 187.78,
+   "actual_cost": 2182.86
+  },
+  {
+   "date": "2026-11-07",
+   "venue": "MC",
+   "sched_hours": 151.53,
+   "sched_cost": 1865.46,
+   "actual_hours": 150.81,
+   "actual_cost": 1856.55
+  },
+  {
+   "date": "2026-11-07",
+   "venue": "NAS",
+   "sched_hours": 186.23,
+   "sched_cost": 2403.65,
+   "actual_hours": 205.06,
+   "actual_cost": 2646.71
+  },
+  {
+   "date": "2026-11-07",
+   "venue": "YM",
+   "sched_hours": 298.21,
+   "sched_cost": 3975.85,
+   "actual_hours": 286.62,
+   "actual_cost": 3821.33
+  },
+  {
+   "date": "2026-11-07",
+   "venue": "SM",
+   "sched_hours": 77.63,
+   "sched_cost": 926.73,
+   "actual_hours": 81.56,
+   "actual_cost": 973.65
+  },
+  {
+   "date": "2026-11-08",
+   "venue": "JM",
+   "sched_hours": 154.67,
+   "sched_cost": 2009.94,
+   "actual_hours": 149.65,
+   "actual_cost": 1944.77
+  },
+  {
+   "date": "2026-11-08",
+   "venue": "AM",
+   "sched_hours": 230.71,
+   "sched_cost": 2906.6,
+   "actual_hours": 234.14,
+   "actual_cost": 2949.77
+  },
+  {
+   "date": "2026-11-08",
+   "venue": "AC",
+   "sched_hours": 183.49,
+   "sched_cost": 2353.79,
+   "actual_hours": 190.23,
+   "actual_cost": 2440.3
+  },
+  {
+   "date": "2026-11-08",
+   "venue": "AD",
+   "sched_hours": 166.92,
+   "sched_cost": 2171.51,
+   "actual_hours": 164.34,
+   "actual_cost": 2137.94
+  },
+  {
+   "date": "2026-11-08",
+   "venue": "MM",
+   "sched_hours": 147.79,
+   "sched_cost": 1831.65,
+   "actual_hours": 141.1,
+   "actual_cost": 1748.75
+  },
+  {
+   "date": "2026-11-08",
+   "venue": "MC",
+   "sched_hours": 133.52,
+   "sched_cost": 1686.09,
+   "actual_hours": 127.38,
+   "actual_cost": 1608.63
+  },
+  {
+   "date": "2026-11-08",
+   "venue": "NAS",
+   "sched_hours": 142.92,
+   "sched_cost": 1788.02,
+   "actual_hours": 148.43,
+   "actual_cost": 1857.0
+  },
+  {
+   "date": "2026-11-08",
+   "venue": "YM",
+   "sched_hours": 251.6,
+   "sched_cost": 3058.46,
+   "actual_hours": 243.29,
+   "actual_cost": 2957.45
+  },
+  {
+   "date": "2026-11-08",
+   "venue": "SM",
+   "sched_hours": 65.18,
+   "sched_cost": 776.4,
+   "actual_hours": 62.64,
+   "actual_cost": 746.06
+  },
+  {
+   "date": "2026-11-09",
+   "venue": "JM",
+   "sched_hours": 126.97,
+   "sched_cost": 1589.71,
+   "actual_hours": 121.43,
+   "actual_cost": 1520.35
+  },
+  {
+   "date": "2026-11-09",
+   "venue": "AM",
+   "sched_hours": 182.99,
+   "sched_cost": 2292.17,
+   "actual_hours": 186.94,
+   "actual_cost": 2341.72
+  },
+  {
+   "date": "2026-11-09",
+   "venue": "AC",
+   "sched_hours": 141.52,
+   "sched_cost": 1758.36,
+   "actual_hours": 134.5,
+   "actual_cost": 1671.14
+  },
+  {
+   "date": "2026-11-09",
+   "venue": "AD",
+   "sched_hours": 139.39,
+   "sched_cost": 1713.32,
+   "actual_hours": 149.17,
+   "actual_cost": 1833.58
+  },
+  {
+   "date": "2026-11-09",
+   "venue": "MM",
+   "sched_hours": 113.39,
+   "sched_cost": 1435.11,
+   "actual_hours": 121.81,
+   "actual_cost": 1541.66
+  },
+  {
+   "date": "2026-11-09",
+   "venue": "MC",
+   "sched_hours": 94.44,
+   "sched_cost": 1098.11,
+   "actual_hours": 94.63,
+   "actual_cost": 1100.32
+  },
+  {
+   "date": "2026-11-09",
+   "venue": "NAS",
+   "sched_hours": 124.86,
+   "sched_cost": 1453.11,
+   "actual_hours": 138.37,
+   "actual_cost": 1610.38
+  },
+  {
+   "date": "2026-11-09",
+   "venue": "YM",
+   "sched_hours": 203.59,
+   "sched_cost": 2507.79,
+   "actual_hours": 192.54,
+   "actual_cost": 2371.65
+  },
+  {
+   "date": "2026-11-09",
+   "venue": "SM",
+   "sched_hours": 52.02,
+   "sched_cost": 699.99,
+   "actual_hours": 56.07,
+   "actual_cost": 754.49
+  },
+  {
+   "date": "2026-11-10",
+   "venue": "JM",
+   "sched_hours": 128.01,
+   "sched_cost": 1726.25,
+   "actual_hours": 130.01,
+   "actual_cost": 1753.29
+  },
+  {
+   "date": "2026-11-10",
+   "venue": "AM",
+   "sched_hours": 173.1,
+   "sched_cost": 2304.51,
+   "actual_hours": 189.8,
+   "actual_cost": 2526.97
+  },
+  {
+   "date": "2026-11-10",
+   "venue": "AC",
+   "sched_hours": 140.0,
+   "sched_cost": 1795.26,
+   "actual_hours": 148.8,
+   "actual_cost": 1908.16
+  },
+  {
+   "date": "2026-11-10",
+   "venue": "AD",
+   "sched_hours": 134.65,
+   "sched_cost": 1642.19,
+   "actual_hours": 142.42,
+   "actual_cost": 1736.84
+  },
+  {
+   "date": "2026-11-10",
+   "venue": "MM",
+   "sched_hours": 104.22,
+   "sched_cost": 1308.81,
+   "actual_hours": 108.05,
+   "actual_cost": 1356.85
+  },
+  {
+   "date": "2026-11-10",
+   "venue": "MC",
+   "sched_hours": 103.49,
+   "sched_cost": 1190.87,
+   "actual_hours": 101.43,
+   "actual_cost": 1167.15
+  },
+  {
+   "date": "2026-11-10",
+   "venue": "NAS",
+   "sched_hours": 109.83,
+   "sched_cost": 1411.01,
+   "actual_hours": 109.14,
+   "actual_cost": 1402.13
+  },
+  {
+   "date": "2026-11-10",
+   "venue": "YM",
+   "sched_hours": 193.7,
+   "sched_cost": 2546.48,
+   "actual_hours": 200.62,
+   "actual_cost": 2637.51
+  },
+  {
+   "date": "2026-11-10",
+   "venue": "SM",
+   "sched_hours": 48.56,
+   "sched_cost": 585.22,
+   "actual_hours": 48.67,
+   "actual_cost": 586.57
+  },
+  {
+   "date": "2026-11-11",
+   "venue": "JM",
+   "sched_hours": 132.84,
+   "sched_cost": 1557.61,
+   "actual_hours": 142.2,
+   "actual_cost": 1667.43
+  },
+  {
+   "date": "2026-11-11",
+   "venue": "AM",
+   "sched_hours": 183.0,
+   "sched_cost": 2384.93,
+   "actual_hours": 185.83,
+   "actual_cost": 2421.81
+  },
+  {
+   "date": "2026-11-11",
+   "venue": "AC",
+   "sched_hours": 149.54,
+   "sched_cost": 1781.36,
+   "actual_hours": 140.99,
+   "actual_cost": 1679.5
+  },
+  {
+   "date": "2026-11-11",
+   "venue": "AD",
+   "sched_hours": 126.9,
+   "sched_cost": 1611.12,
+   "actual_hours": 120.06,
+   "actual_cost": 1524.19
+  },
+  {
+   "date": "2026-11-11",
+   "venue": "MM",
+   "sched_hours": 111.76,
+   "sched_cost": 1450.8,
+   "actual_hours": 106.04,
+   "actual_cost": 1376.46
+  },
+  {
+   "date": "2026-11-11",
+   "venue": "MC",
+   "sched_hours": 99.17,
+   "sched_cost": 1183.6,
+   "actual_hours": 97.41,
+   "actual_cost": 1162.51
+  },
+  {
+   "date": "2026-11-11",
+   "venue": "NAS",
+   "sched_hours": 122.84,
+   "sched_cost": 1536.48,
+   "actual_hours": 116.72,
+   "actual_cost": 1459.9
+  },
+  {
+   "date": "2026-11-11",
+   "venue": "YM",
+   "sched_hours": 187.21,
+   "sched_cost": 2426.83,
+   "actual_hours": 203.47,
+   "actual_cost": 2637.58
+  },
+  {
+   "date": "2026-11-11",
+   "venue": "SM",
+   "sched_hours": 49.03,
+   "sched_cost": 629.85,
+   "actual_hours": 51.37,
+   "actual_cost": 659.85
+  },
+  {
+   "date": "2026-11-12",
+   "venue": "JM",
+   "sched_hours": 122.62,
+   "sched_cost": 1445.2,
+   "actual_hours": 121.92,
+   "actual_cost": 1436.99
+  },
+  {
+   "date": "2026-11-12",
+   "venue": "AM",
+   "sched_hours": 179.54,
+   "sched_cost": 2172.62,
+   "actual_hours": 175.91,
+   "actual_cost": 2128.7
+  },
+  {
+   "date": "2026-11-12",
+   "venue": "AC",
+   "sched_hours": 134.09,
+   "sched_cost": 1777.89,
+   "actual_hours": 148.93,
+   "actual_cost": 1974.76
+  },
+  {
+   "date": "2026-11-12",
+   "venue": "AD",
+   "sched_hours": 141.24,
+   "sched_cost": 1744.89,
+   "actual_hours": 148.68,
+   "actual_cost": 1836.81
+  },
+  {
+   "date": "2026-11-12",
+   "venue": "MM",
+   "sched_hours": 108.78,
+   "sched_cost": 1455.82,
+   "actual_hours": 121.29,
+   "actual_cost": 1623.25
+  },
+  {
+   "date": "2026-11-12",
+   "venue": "MC",
+   "sched_hours": 102.74,
+   "sched_cost": 1247.03,
+   "actual_hours": 111.11,
+   "actual_cost": 1348.59
+  },
+  {
+   "date": "2026-11-12",
+   "venue": "NAS",
+   "sched_hours": 115.92,
+   "sched_cost": 1420.37,
+   "actual_hours": 112.08,
+   "actual_cost": 1373.29
+  },
+  {
+   "date": "2026-11-12",
+   "venue": "YM",
+   "sched_hours": 199.03,
+   "sched_cost": 2626.98,
+   "actual_hours": 204.06,
+   "actual_cost": 2693.27
+  },
+  {
+   "date": "2026-11-12",
+   "venue": "SM",
+   "sched_hours": 48.91,
+   "sched_cost": 641.34,
+   "actual_hours": 52.21,
+   "actual_cost": 684.54
+  },
+  {
+   "date": "2026-11-13",
+   "venue": "JM",
+   "sched_hours": 210.38,
+   "sched_cost": 2826.58,
+   "actual_hours": 219.05,
+   "actual_cost": 2943.12
+  },
+  {
+   "date": "2026-11-13",
+   "venue": "AM",
+   "sched_hours": 281.36,
+   "sched_cost": 3372.29,
+   "actual_hours": 271.27,
+   "actual_cost": 3251.35
+  },
+  {
+   "date": "2026-11-13",
+   "venue": "AC",
+   "sched_hours": 217.21,
+   "sched_cost": 2898.5,
+   "actual_hours": 229.46,
+   "actual_cost": 3062.0
+  },
+  {
+   "date": "2026-11-13",
+   "venue": "AD",
+   "sched_hours": 222.51,
+   "sched_cost": 2881.29,
+   "actual_hours": 212.86,
+   "actual_cost": 2756.36
+  },
+  {
+   "date": "2026-11-13",
+   "venue": "MM",
+   "sched_hours": 165.81,
+   "sched_cost": 2130.16,
+   "actual_hours": 163.87,
+   "actual_cost": 2105.29
+  },
+  {
+   "date": "2026-11-13",
+   "venue": "MC",
+   "sched_hours": 161.74,
+   "sched_cost": 1920.85,
+   "actual_hours": 177.47,
+   "actual_cost": 2107.65
+  },
+  {
+   "date": "2026-11-13",
+   "venue": "NAS",
+   "sched_hours": 192.59,
+   "sched_cost": 2430.1,
+   "actual_hours": 206.15,
+   "actual_cost": 2601.12
+  },
+  {
+   "date": "2026-11-13",
+   "venue": "YM",
+   "sched_hours": 305.01,
+   "sched_cost": 3710.74,
+   "actual_hours": 334.45,
+   "actual_cost": 4068.84
+  },
+  {
+   "date": "2026-11-13",
+   "venue": "SM",
+   "sched_hours": 84.6,
+   "sched_cost": 1131.43,
+   "actual_hours": 79.76,
+   "actual_cost": 1066.67
+  },
+  {
+   "date": "2026-11-14",
+   "venue": "JM",
+   "sched_hours": 211.63,
+   "sched_cost": 2856.78,
+   "actual_hours": 203.4,
+   "actual_cost": 2745.7
+  },
+  {
+   "date": "2026-11-14",
+   "venue": "AM",
+   "sched_hours": 278.47,
+   "sched_cost": 3539.03,
+   "actual_hours": 273.92,
+   "actual_cost": 3481.22
+  },
+  {
+   "date": "2026-11-14",
+   "venue": "AC",
+   "sched_hours": 217.24,
+   "sched_cost": 2738.15,
+   "actual_hours": 239.99,
+   "actual_cost": 3024.89
+  },
+  {
+   "date": "2026-11-14",
+   "venue": "AD",
+   "sched_hours": 220.5,
+   "sched_cost": 2771.04,
+   "actual_hours": 222.37,
+   "actual_cost": 2794.65
+  },
+  {
+   "date": "2026-11-14",
+   "venue": "MM",
+   "sched_hours": 169.66,
+   "sched_cost": 2125.06,
+   "actual_hours": 167.46,
+   "actual_cost": 2097.6
+  },
+  {
+   "date": "2026-11-14",
+   "venue": "MC",
+   "sched_hours": 159.51,
+   "sched_cost": 2147.46,
+   "actual_hours": 152.77,
+   "actual_cost": 2056.73
+  },
+  {
+   "date": "2026-11-14",
+   "venue": "NAS",
+   "sched_hours": 185.42,
+   "sched_cost": 2471.34,
+   "actual_hours": 202.32,
+   "actual_cost": 2696.61
+  },
+  {
+   "date": "2026-11-14",
+   "venue": "YM",
+   "sched_hours": 300.62,
+   "sched_cost": 3795.39,
+   "actual_hours": 304.98,
+   "actual_cost": 3850.45
+  },
+  {
+   "date": "2026-11-14",
+   "venue": "SM",
+   "sched_hours": 76.85,
+   "sched_cost": 923.86,
+   "actual_hours": 74.26,
+   "actual_cost": 892.69
+  },
+  {
+   "date": "2026-11-15",
+   "venue": "JM",
+   "sched_hours": 171.85,
+   "sched_cost": 2119.8,
+   "actual_hours": 179.45,
+   "actual_cost": 2213.6
+  },
+  {
+   "date": "2026-11-15",
+   "venue": "AM",
+   "sched_hours": 217.1,
+   "sched_cost": 2661.54,
+   "actual_hours": 216.96,
+   "actual_cost": 2659.88
+  },
+  {
+   "date": "2026-11-15",
+   "venue": "AC",
+   "sched_hours": 192.3,
+   "sched_cost": 2463.2,
+   "actual_hours": 198.04,
+   "actual_cost": 2536.79
+  },
+  {
+   "date": "2026-11-15",
+   "venue": "AD",
+   "sched_hours": 177.59,
+   "sched_cost": 2334.09,
+   "actual_hours": 175.16,
+   "actual_cost": 2302.16
+  },
+  {
+   "date": "2026-11-15",
+   "venue": "MM",
+   "sched_hours": 149.53,
+   "sched_cost": 1866.28,
+   "actual_hours": 157.83,
+   "actual_cost": 1969.87
+  },
+  {
+   "date": "2026-11-15",
+   "venue": "MC",
+   "sched_hours": 124.33,
+   "sched_cost": 1471.85,
+   "actual_hours": 134.66,
+   "actual_cost": 1594.15
+  },
+  {
+   "date": "2026-11-15",
+   "venue": "NAS",
+   "sched_hours": 156.1,
+   "sched_cost": 2081.42,
+   "actual_hours": 160.46,
+   "actual_cost": 2139.48
+  },
+  {
+   "date": "2026-11-15",
+   "venue": "YM",
+   "sched_hours": 250.59,
+   "sched_cost": 2911.23,
+   "actual_hours": 264.51,
+   "actual_cost": 3072.88
+  },
+  {
+   "date": "2026-11-15",
+   "venue": "SM",
+   "sched_hours": 61.01,
+   "sched_cost": 816.95,
+   "actual_hours": 66.65,
+   "actual_cost": 892.44
+  },
+  {
+   "date": "2026-11-16",
+   "venue": "JM",
+   "sched_hours": 128.38,
+   "sched_cost": 1582.2,
+   "actual_hours": 138.34,
+   "actual_cost": 1704.95
+  },
+  {
+   "date": "2026-11-16",
+   "venue": "AM",
+   "sched_hours": 183.77,
+   "sched_cost": 2373.28,
+   "actual_hours": 180.4,
+   "actual_cost": 2329.75
+  },
+  {
+   "date": "2026-11-16",
+   "venue": "AC",
+   "sched_hours": 133.11,
+   "sched_cost": 1630.14,
+   "actual_hours": 137.24,
+   "actual_cost": 1680.73
+  },
+  {
+   "date": "2026-11-16",
+   "venue": "AD",
+   "sched_hours": 136.04,
+   "sched_cost": 1732.24,
+   "actual_hours": 144.21,
+   "actual_cost": 1836.21
+  },
+  {
+   "date": "2026-11-16",
+   "venue": "MM",
+   "sched_hours": 108.6,
+   "sched_cost": 1250.35,
+   "actual_hours": 111.62,
+   "actual_cost": 1285.13
+  },
+  {
+   "date": "2026-11-16",
+   "venue": "MC",
+   "sched_hours": 101.15,
+   "sched_cost": 1270.39,
+   "actual_hours": 95.3,
+   "actual_cost": 1196.87
+  },
+  {
+   "date": "2026-11-16",
+   "venue": "NAS",
+   "sched_hours": 113.73,
+   "sched_cost": 1311.8,
+   "actual_hours": 126.92,
+   "actual_cost": 1463.9
+  },
+  {
+   "date": "2026-11-16",
+   "venue": "YM",
+   "sched_hours": 200.53,
+   "sched_cost": 2629.37,
+   "actual_hours": 212.82,
+   "actual_cost": 2790.62
+  },
+  {
+   "date": "2026-11-16",
+   "venue": "SM",
+   "sched_hours": 52.95,
+   "sched_cost": 619.15,
+   "actual_hours": 50.79,
+   "actual_cost": 593.92
+  },
+  {
+   "date": "2026-11-17",
+   "venue": "JM",
+   "sched_hours": 119.77,
+   "sched_cost": 1503.44,
+   "actual_hours": 116.72,
+   "actual_cost": 1465.17
+  },
+  {
+   "date": "2026-11-17",
+   "venue": "AM",
+   "sched_hours": 183.14,
+   "sched_cost": 2251.45,
+   "actual_hours": 180.96,
+   "actual_cost": 2224.7
+  },
+  {
+   "date": "2026-11-17",
+   "venue": "AC",
+   "sched_hours": 139.95,
+   "sched_cost": 1767.54,
+   "actual_hours": 141.78,
+   "actual_cost": 1790.67
+  },
+  {
+   "date": "2026-11-17",
+   "venue": "AD",
+   "sched_hours": 142.63,
+   "sched_cost": 1835.34,
+   "actual_hours": 139.87,
+   "actual_cost": 1799.83
+  },
+  {
+   "date": "2026-11-17",
+   "venue": "MM",
+   "sched_hours": 113.84,
+   "sched_cost": 1504.55,
+   "actual_hours": 120.41,
+   "actual_cost": 1591.33
+  },
+  {
+   "date": "2026-11-17",
+   "venue": "MC",
+   "sched_hours": 103.91,
+   "sched_cost": 1273.81,
+   "actual_hours": 99.43,
+   "actual_cost": 1218.82
+  },
+  {
+   "date": "2026-11-17",
+   "venue": "NAS",
+   "sched_hours": 118.03,
+   "sched_cost": 1359.58,
+   "actual_hours": 112.14,
+   "actual_cost": 1291.74
+  },
+  {
+   "date": "2026-11-17",
+   "venue": "YM",
+   "sched_hours": 184.22,
+   "sched_cost": 2278.35,
+   "actual_hours": 189.74,
+   "actual_cost": 2346.64
+  },
+  {
+   "date": "2026-11-17",
+   "venue": "SM",
+   "sched_hours": 52.12,
+   "sched_cost": 688.82,
+   "actual_hours": 54.3,
+   "actual_cost": 717.65
+  },
+  {
+   "date": "2026-11-18",
+   "venue": "JM",
+   "sched_hours": 118.88,
+   "sched_cost": 1377.24,
+   "actual_hours": 123.05,
+   "actual_cost": 1425.54
+  },
+  {
+   "date": "2026-11-18",
+   "venue": "AM",
+   "sched_hours": 169.13,
+   "sched_cost": 2245.17,
+   "actual_hours": 185.41,
+   "actual_cost": 2461.29
+  },
+  {
+   "date": "2026-11-18",
+   "venue": "AC",
+   "sched_hours": 141.87,
+   "sched_cost": 1652.63,
+   "actual_hours": 134.55,
+   "actual_cost": 1567.32
+  },
+  {
+   "date": "2026-11-18",
+   "venue": "AD",
+   "sched_hours": 141.48,
+   "sched_cost": 1786.53,
+   "actual_hours": 155.9,
+   "actual_cost": 1968.53
+  },
+  {
+   "date": "2026-11-18",
+   "venue": "MM",
+   "sched_hours": 102.13,
+   "sched_cost": 1238.76,
+   "actual_hours": 113.08,
+   "actual_cost": 1371.53
+  },
+  {
+   "date": "2026-11-18",
+   "venue": "MC",
+   "sched_hours": 106.59,
+   "sched_cost": 1386.14,
+   "actual_hours": 111.46,
+   "actual_cost": 1449.44
+  },
+  {
+   "date": "2026-11-18",
+   "venue": "NAS",
+   "sched_hours": 120.51,
+   "sched_cost": 1404.36,
+   "actual_hours": 121.91,
+   "actual_cost": 1420.78
+  },
+  {
+   "date": "2026-11-18",
+   "venue": "YM",
+   "sched_hours": 183.99,
+   "sched_cost": 2423.0,
+   "actual_hours": 180.91,
+   "actual_cost": 2382.5
+  },
+  {
+   "date": "2026-11-18",
+   "venue": "SM",
+   "sched_hours": 49.5,
+   "sched_cost": 602.09,
+   "actual_hours": 54.52,
+   "actual_cost": 663.13
+  },
+  {
+   "date": "2026-11-19",
+   "venue": "JM",
+   "sched_hours": 129.82,
+   "sched_cost": 1749.64,
+   "actual_hours": 125.31,
+   "actual_cost": 1688.73
+  },
+  {
+   "date": "2026-11-19",
+   "venue": "AM",
+   "sched_hours": 181.02,
+   "sched_cost": 2434.53,
+   "actual_hours": 186.48,
+   "actual_cost": 2507.91
+  },
+  {
+   "date": "2026-11-19",
+   "venue": "AC",
+   "sched_hours": 133.95,
+   "sched_cost": 1765.09,
+   "actual_hours": 136.45,
+   "actual_cost": 1798.05
+  },
+  {
+   "date": "2026-11-19",
+   "venue": "AD",
+   "sched_hours": 131.14,
+   "sched_cost": 1758.57,
+   "actual_hours": 141.43,
+   "actual_cost": 1896.48
+  },
+  {
+   "date": "2026-11-19",
+   "venue": "MM",
+   "sched_hours": 107.36,
+   "sched_cost": 1240.99,
+   "actual_hours": 115.87,
+   "actual_cost": 1339.32
+  },
+  {
+   "date": "2026-11-19",
+   "venue": "MC",
+   "sched_hours": 97.46,
+   "sched_cost": 1216.47,
+   "actual_hours": 109.03,
+   "actual_cost": 1360.83
+  },
+  {
+   "date": "2026-11-19",
+   "venue": "NAS",
+   "sched_hours": 114.98,
+   "sched_cost": 1421.63,
+   "actual_hours": 127.56,
+   "actual_cost": 1577.17
+  },
+  {
+   "date": "2026-11-19",
+   "venue": "YM",
+   "sched_hours": 197.13,
+   "sched_cost": 2300.83,
+   "actual_hours": 208.75,
+   "actual_cost": 2436.4
+  },
+  {
+   "date": "2026-11-19",
+   "venue": "SM",
+   "sched_hours": 51.02,
+   "sched_cost": 659.51,
+   "actual_hours": 55.29,
+   "actual_cost": 714.68
+  },
+  {
+   "date": "2026-11-20",
+   "venue": "JM",
+   "sched_hours": 188.46,
+   "sched_cost": 2435.53,
+   "actual_hours": 182.38,
+   "actual_cost": 2357.01
+  },
+  {
+   "date": "2026-11-20",
+   "venue": "AM",
+   "sched_hours": 284.18,
+   "sched_cost": 3448.09,
+   "actual_hours": 304.97,
+   "actual_cost": 3700.27
+  },
+  {
+   "date": "2026-11-20",
+   "venue": "AC",
+   "sched_hours": 214.32,
+   "sched_cost": 2596.8,
+   "actual_hours": 201.66,
+   "actual_cost": 2443.42
+  },
+  {
+   "date": "2026-11-20",
+   "venue": "AD",
+   "sched_hours": 208.83,
+   "sched_cost": 2456.85,
+   "actual_hours": 206.44,
+   "actual_cost": 2428.74
+  },
+  {
+   "date": "2026-11-20",
+   "venue": "MM",
+   "sched_hours": 165.74,
+   "sched_cost": 2089.84,
+   "actual_hours": 169.18,
+   "actual_cost": 2133.29
+  },
+  {
+   "date": "2026-11-20",
+   "venue": "MC",
+   "sched_hours": 157.63,
+   "sched_cost": 1924.36,
+   "actual_hours": 148.92,
+   "actual_cost": 1818.0
+  },
+  {
+   "date": "2026-11-20",
+   "venue": "NAS",
+   "sched_hours": 176.17,
+   "sched_cost": 2140.22,
+   "actual_hours": 184.56,
+   "actual_cost": 2242.2
+  },
+  {
+   "date": "2026-11-20",
+   "venue": "YM",
+   "sched_hours": 301.21,
+   "sched_cost": 3697.53,
+   "actual_hours": 298.96,
+   "actual_cost": 3669.92
+  },
+  {
+   "date": "2026-11-20",
+   "venue": "SM",
+   "sched_hours": 75.41,
+   "sched_cost": 1003.76,
+   "actual_hours": 83.12,
+   "actual_cost": 1106.35
+  },
+  {
+   "date": "2026-11-21",
+   "venue": "JM",
+   "sched_hours": 212.05,
+   "sched_cost": 2510.5,
+   "actual_hours": 221.16,
+   "actual_cost": 2618.33
+  },
+  {
+   "date": "2026-11-21",
+   "venue": "AM",
+   "sched_hours": 274.85,
+   "sched_cost": 3326.33,
+   "actual_hours": 265.23,
+   "actual_cost": 3209.88
+  },
+  {
+   "date": "2026-11-21",
+   "venue": "AC",
+   "sched_hours": 225.85,
+   "sched_cost": 2793.65,
+   "actual_hours": 214.87,
+   "actual_cost": 2657.84
+  },
+  {
+   "date": "2026-11-21",
+   "venue": "AD",
+   "sched_hours": 210.54,
+   "sched_cost": 2453.65,
+   "actual_hours": 216.26,
+   "actual_cost": 2520.3
+  },
+  {
+   "date": "2026-11-21",
+   "venue": "MM",
+   "sched_hours": 167.2,
+   "sched_cost": 2131.84,
+   "actual_hours": 164.59,
+   "actual_cost": 2098.56
+  },
+  {
+   "date": "2026-11-21",
+   "venue": "MC",
+   "sched_hours": 161.55,
+   "sched_cost": 1892.34,
+   "actual_hours": 157.54,
+   "actual_cost": 1845.4
+  },
+  {
+   "date": "2026-11-21",
+   "venue": "NAS",
+   "sched_hours": 181.37,
+   "sched_cost": 2206.21,
+   "actual_hours": 201.46,
+   "actual_cost": 2450.63
+  },
+  {
+   "date": "2026-11-21",
+   "venue": "YM",
+   "sched_hours": 310.69,
+   "sched_cost": 3777.75,
+   "actual_hours": 337.02,
+   "actual_cost": 4097.86
+  },
+  {
+   "date": "2026-11-21",
+   "venue": "SM",
+   "sched_hours": 78.04,
+   "sched_cost": 1031.68,
+   "actual_hours": 84.82,
+   "actual_cost": 1121.21
+  },
+  {
+   "date": "2026-11-22",
+   "venue": "JM",
+   "sched_hours": 172.7,
+   "sched_cost": 2096.77,
+   "actual_hours": 166.57,
+   "actual_cost": 2022.34
+  },
+  {
+   "date": "2026-11-22",
+   "venue": "AM",
+   "sched_hours": 240.97,
+   "sched_cost": 2922.53,
+   "actual_hours": 235.22,
+   "actual_cost": 2852.84
+  },
+  {
+   "date": "2026-11-22",
+   "venue": "AC",
+   "sched_hours": 195.49,
+   "sched_cost": 2362.07,
+   "actual_hours": 217.85,
+   "actual_cost": 2632.22
+  },
+  {
+   "date": "2026-11-22",
+   "venue": "AD",
+   "sched_hours": 177.82,
+   "sched_cost": 2249.74,
+   "actual_hours": 182.87,
+   "actual_cost": 2313.59
+  },
+  {
+   "date": "2026-11-22",
+   "venue": "MM",
+   "sched_hours": 136.07,
+   "sched_cost": 1786.96,
+   "actual_hours": 137.11,
+   "actual_cost": 1800.7
+  },
+  {
+   "date": "2026-11-22",
+   "venue": "MC",
+   "sched_hours": 128.18,
+   "sched_cost": 1618.65,
+   "actual_hours": 123.12,
+   "actual_cost": 1554.72
+  },
+  {
+   "date": "2026-11-22",
+   "venue": "NAS",
+   "sched_hours": 153.54,
+   "sched_cost": 1975.0,
+   "actual_hours": 159.4,
+   "actual_cost": 2050.48
+  },
+  {
+   "date": "2026-11-22",
+   "venue": "YM",
+   "sched_hours": 250.85,
+   "sched_cost": 3116.41,
+   "actual_hours": 278.83,
+   "actual_cost": 3464.01
+  },
+  {
+   "date": "2026-11-22",
+   "venue": "SM",
+   "sched_hours": 66.8,
+   "sched_cost": 807.1,
+   "actual_hours": 68.06,
+   "actual_cost": 822.37
+  },
+  {
+   "date": "2026-11-23",
+   "venue": "JM",
+   "sched_hours": 128.78,
+   "sched_cost": 1685.95,
+   "actual_hours": 140.04,
+   "actual_cost": 1833.32
+  },
+  {
+   "date": "2026-11-23",
+   "venue": "AM",
+   "sched_hours": 173.71,
+   "sched_cost": 2217.75,
+   "actual_hours": 178.9,
+   "actual_cost": 2284.01
+  },
+  {
+   "date": "2026-11-23",
+   "venue": "AC",
+   "sched_hours": 137.49,
+   "sched_cost": 1777.76,
+   "actual_hours": 145.54,
+   "actual_cost": 1881.87
+  },
+  {
+   "date": "2026-11-23",
+   "venue": "AD",
+   "sched_hours": 139.07,
+   "sched_cost": 1874.87,
+   "actual_hours": 132.58,
+   "actual_cost": 1787.34
+  },
+  {
+   "date": "2026-11-23",
+   "venue": "MM",
+   "sched_hours": 108.54,
+   "sched_cost": 1358.24,
+   "actual_hours": 109.86,
+   "actual_cost": 1374.73
+  },
+  {
+   "date": "2026-11-23",
+   "venue": "MC",
+   "sched_hours": 106.04,
+   "sched_cost": 1334.81,
+   "actual_hours": 112.89,
+   "actual_cost": 1420.92
+  },
+  {
+   "date": "2026-11-23",
+   "venue": "NAS",
+   "sched_hours": 121.71,
+   "sched_cost": 1617.68,
+   "actual_hours": 122.29,
+   "actual_cost": 1625.31
+  },
+  {
+   "date": "2026-11-23",
+   "venue": "YM",
+   "sched_hours": 193.51,
+   "sched_cost": 2258.2,
+   "actual_hours": 204.12,
+   "actual_cost": 2382.11
+  },
+  {
+   "date": "2026-11-23",
+   "venue": "SM",
+   "sched_hours": 52.02,
+   "sched_cost": 635.14,
+   "actual_hours": 55.05,
+   "actual_cost": 672.21
+  },
+  {
+   "date": "2026-11-24",
+   "venue": "JM",
+   "sched_hours": 128.02,
+   "sched_cost": 1724.13,
+   "actual_hours": 121.36,
+   "actual_cost": 1634.43
+  },
+  {
+   "date": "2026-11-24",
+   "venue": "AM",
+   "sched_hours": 179.94,
+   "sched_cost": 2340.2,
+   "actual_hours": 182.09,
+   "actual_cost": 2368.12
+  },
+  {
+   "date": "2026-11-24",
+   "venue": "AC",
+   "sched_hours": 151.08,
+   "sched_cost": 1740.62,
+   "actual_hours": 153.72,
+   "actual_cost": 1771.05
+  },
+  {
+   "date": "2026-11-24",
+   "venue": "AD",
+   "sched_hours": 129.69,
+   "sched_cost": 1626.06,
+   "actual_hours": 133.83,
+   "actual_cost": 1677.96
+  },
+  {
+   "date": "2026-11-24",
+   "venue": "MM",
+   "sched_hours": 110.0,
+   "sched_cost": 1363.06,
+   "actual_hours": 114.79,
+   "actual_cost": 1422.41
+  },
+  {
+   "date": "2026-11-24",
+   "venue": "MC",
+   "sched_hours": 99.03,
+   "sched_cost": 1255.38,
+   "actual_hours": 106.85,
+   "actual_cost": 1354.58
+  },
+  {
+   "date": "2026-11-24",
+   "venue": "NAS",
+   "sched_hours": 117.22,
+   "sched_cost": 1353.81,
+   "actual_hours": 117.47,
+   "actual_cost": 1356.65
+  },
+  {
+   "date": "2026-11-24",
+   "venue": "YM",
+   "sched_hours": 182.52,
+   "sched_cost": 2450.01,
+   "actual_hours": 185.23,
+   "actual_cost": 2486.46
+  },
+  {
+   "date": "2026-11-24",
+   "venue": "SM",
+   "sched_hours": 47.69,
+   "sched_cost": 561.94,
+   "actual_hours": 52.9,
+   "actual_cost": 623.38
+  },
+  {
+   "date": "2026-11-25",
+   "venue": "JM",
+   "sched_hours": 122.47,
+   "sched_cost": 1459.07,
+   "actual_hours": 125.16,
+   "actual_cost": 1491.11
+  },
+  {
+   "date": "2026-11-25",
+   "venue": "AM",
+   "sched_hours": 175.43,
+   "sched_cost": 2171.13,
+   "actual_hours": 179.94,
+   "actual_cost": 2226.95
+  },
+  {
+   "date": "2026-11-25",
+   "venue": "AC",
+   "sched_hours": 146.03,
+   "sched_cost": 1767.02,
+   "actual_hours": 145.65,
+   "actual_cost": 1762.44
+  },
+  {
+   "date": "2026-11-25",
+   "venue": "AD",
+   "sched_hours": 139.44,
+   "sched_cost": 1840.43,
+   "actual_hours": 133.97,
+   "actual_cost": 1768.13
+  },
+  {
+   "date": "2026-11-25",
+   "venue": "MM",
+   "sched_hours": 110.97,
+   "sched_cost": 1312.61,
+   "actual_hours": 117.84,
+   "actual_cost": 1393.84
+  },
+  {
+   "date": "2026-11-25",
+   "venue": "MC",
+   "sched_hours": 106.89,
+   "sched_cost": 1266.49,
+   "actual_hours": 105.17,
+   "actual_cost": 1246.1
+  },
+  {
+   "date": "2026-11-25",
+   "venue": "NAS",
+   "sched_hours": 111.96,
+   "sched_cost": 1502.12,
+   "actual_hours": 116.52,
+   "actual_cost": 1563.37
+  },
+  {
+   "date": "2026-11-25",
+   "venue": "YM",
+   "sched_hours": 185.75,
+   "sched_cost": 2204.68,
+   "actual_hours": 188.15,
+   "actual_cost": 2233.14
+  },
+  {
+   "date": "2026-11-25",
+   "venue": "SM",
+   "sched_hours": 51.17,
+   "sched_cost": 591.4,
+   "actual_hours": 52.08,
+   "actual_cost": 601.92
+  },
+  {
+   "date": "2026-11-26",
+   "venue": "JM",
+   "sched_hours": 127.48,
+   "sched_cost": 1616.99,
+   "actual_hours": 124.36,
+   "actual_cost": 1577.41
+  },
+  {
+   "date": "2026-11-26",
+   "venue": "AM",
+   "sched_hours": 173.24,
+   "sched_cost": 2063.6,
+   "actual_hours": 184.82,
+   "actual_cost": 2201.55
+  },
+  {
+   "date": "2026-11-26",
+   "venue": "AC",
+   "sched_hours": 147.07,
+   "sched_cost": 1709.74,
+   "actual_hours": 159.66,
+   "actual_cost": 1856.04
+  },
+  {
+   "date": "2026-11-26",
+   "venue": "AD",
+   "sched_hours": 126.92,
+   "sched_cost": 1507.03,
+   "actual_hours": 139.22,
+   "actual_cost": 1653.14
+  },
+  {
+   "date": "2026-11-26",
+   "venue": "MM",
+   "sched_hours": 106.34,
+   "sched_cost": 1278.74,
+   "actual_hours": 108.72,
+   "actual_cost": 1307.33
+  },
+  {
+   "date": "2026-11-26",
+   "venue": "MC",
+   "sched_hours": 105.28,
+   "sched_cost": 1345.27,
+   "actual_hours": 108.96,
+   "actual_cost": 1392.34
+  },
+  {
+   "date": "2026-11-26",
+   "venue": "NAS",
+   "sched_hours": 118.72,
+   "sched_cost": 1504.6,
+   "actual_hours": 124.66,
+   "actual_cost": 1579.88
+  },
+  {
+   "date": "2026-11-26",
+   "venue": "YM",
+   "sched_hours": 188.7,
+   "sched_cost": 2403.07,
+   "actual_hours": 206.1,
+   "actual_cost": 2624.62
+  },
+  {
+   "date": "2026-11-26",
+   "venue": "SM",
+   "sched_hours": 52.32,
+   "sched_cost": 632.75,
+   "actual_hours": 55.82,
+   "actual_cost": 675.19
+  },
+  {
+   "date": "2026-11-27",
+   "venue": "JM",
+   "sched_hours": 202.48,
+   "sched_cost": 2382.72,
+   "actual_hours": 193.42,
+   "actual_cost": 2276.11
+  },
+  {
+   "date": "2026-11-27",
+   "venue": "AM",
+   "sched_hours": 265.16,
+   "sched_cost": 3146.46,
+   "actual_hours": 263.83,
+   "actual_cost": 3130.63
+  },
+  {
+   "date": "2026-11-27",
+   "venue": "AC",
+   "sched_hours": 231.83,
+   "sched_cost": 2859.95,
+   "actual_hours": 239.24,
+   "actual_cost": 2951.32
+  },
+  {
+   "date": "2026-11-27",
+   "venue": "AD",
+   "sched_hours": 202.59,
+   "sched_cost": 2405.06,
+   "actual_hours": 204.43,
+   "actual_cost": 2426.87
+  },
+  {
+   "date": "2026-11-27",
+   "venue": "MM",
+   "sched_hours": 175.96,
+   "sched_cost": 2250.61,
+   "actual_hours": 187.36,
+   "actual_cost": 2396.49
+  },
+  {
+   "date": "2026-11-27",
+   "venue": "MC",
+   "sched_hours": 170.1,
+   "sched_cost": 2122.7,
+   "actual_hours": 176.88,
+   "actual_cost": 2207.36
+  },
+  {
+   "date": "2026-11-27",
+   "venue": "NAS",
+   "sched_hours": 177.33,
+   "sched_cost": 2199.21,
+   "actual_hours": 176.73,
+   "actual_cost": 2191.79
+  },
+  {
+   "date": "2026-11-27",
+   "venue": "YM",
+   "sched_hours": 287.82,
+   "sched_cost": 3315.49,
+   "actual_hours": 289.16,
+   "actual_cost": 3330.83
+  },
+  {
+   "date": "2026-11-27",
+   "venue": "SM",
+   "sched_hours": 75.96,
+   "sched_cost": 1019.93,
+   "actual_hours": 82.55,
+   "actual_cost": 1108.4
+  }
+ ]
+}
